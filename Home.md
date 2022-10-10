@@ -3,9 +3,13 @@
 ### Blocking the light!
 Won't work
   * Sunglasses, darken everything else too
-    * LCD screen, same problem. The minimum transmissibility is too low. Although they can make the light go black! ![image](https://user-images.githubusercontent.com/377502/194918979-e56f8390-7ff5-4e31-ac7c-a3fe4976dc4d.png)
+    * LCD screen, same problem. The minimum transmissibility is too low. Although they can make the light go black! 
+
+![image](https://user-images.githubusercontent.com/377502/194918979-e56f8390-7ff5-4e31-ac7c-a3fe4976dc4d.png)
 
 Something physical blocking just the headlights would work though. As long as you can move it fairly quickly
+![eye_blocking](https://user-images.githubusercontent.com/377502/194919454-6c598661-0a5c-40ba-b79f-1eb6560aff26.jpg)
+
 
 ### Computer Vision
 Current plan is to have just one camera facing the driver, detecting when the obstacle is no longer blocking the face and moving it to keep it on the eyes.
@@ -14,6 +18,8 @@ Current plan is to have just one camera facing the driver, detecting when the ob
   * Will it fail with super dark skin? I can still detect the whites of the eyes, but I really need to detect the car motion. Maybe need a front-facing camera too for better control.
   * Tracking: Most do some kind of optical flow. Might want to implement LK tracking by hand using this? https://github.com/tovask/ESP32-CAM. Eyes and mouth would be good
     * ESP-DL image functions: https://github.com/espressif/esp-dl/blob/9fe4b60f4d0bbf6b702d7a053edd00ab81b18a4a/include/image/dl_image.hpp. Might want ESP-WHO.
+
+
 
 ### Mounting
 Won't work
