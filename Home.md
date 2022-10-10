@@ -3,7 +3,7 @@
 ### Blocking the light!
 Won't work
   * Sunglasses, darken everything else too
-    * LCD screen, same problem. The minimum transmissibility is too low. Although they can make the light go black! 
+    * LCD screen, same problem. The minimum transmissibility is too low, even with a monochrome screen (below). Although they can make the light go black! 
 
 ![image](https://user-images.githubusercontent.com/377502/194918979-e56f8390-7ff5-4e31-ac7c-a3fe4976dc4d.png)
 
