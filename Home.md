@@ -4,7 +4,7 @@
 Won't work
   * Sunglasses, darken everything else too
     * LCD screen, same problem. The minimum transmissibility is too low, even with a monochrome screen (below). Although they can make the light go black! 
-    * Electrochromic/photochromic (color) and polymer dispersed liquid crystal (smart film, diffuses) might work, but need an addressable display form in mass quantities. I don't have the budget yet. From Dynamic Eye and "Chris Mullin": https://www.dyneye.com/night-glasses
+    * Electrochromic/photochromic (color) and polymer dispersed liquid crystal (smart film, diffuses) might work due to much higher transmissivity, but need an addressable display form in mass quantities. I don't have the budget yet. From Dynamic Eye and "Chris Mullin": https://www.dyneye.com/night-glasses
 ![image](https://user-images.githubusercontent.com/377502/195386036-9b4d682c-42bf-4f81-9dad-5ee2a0fe4e36.png)
 
 
