@@ -6,6 +6,7 @@ Won't work
     * LCD screen, same problem. The minimum transmissibility is too low, even with a monochrome screen (below). Although they can make the light go black! 
     * Electrochromic/photochromic (color) and polymer dispersed liquid crystal (smart film, diffuses) might work due to much higher transmissivity, but need an addressable display form in mass quantities. I don't have the budget yet. From Dynamic Eye and "Chris Mullin": https://www.dyneye.com/night-glasses
 ![image](https://user-images.githubusercontent.com/377502/195386036-9b4d682c-42bf-4f81-9dad-5ee2a0fe4e36.png)
+    * Another one is welding-helmet-style? Not sure why this one is $250, other than it's portable and maybe higher resting transmissivity. https://e-tintproducts.com/product/ctrl-ts3/
 
 
 ![image](https://user-images.githubusercontent.com/377502/194918979-e56f8390-7ff5-4e31-ac7c-a3fe4976dc4d.png)
