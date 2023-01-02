@@ -1,6 +1,8 @@
 ## Contacts
   * Let Chris Mullin know how it goes!
 
+## Motor
+Need velocity control and a homing sequence for power up. Sorta similar to notes here: https://github.com/nolanhergert/realistic-roller-coaster/wiki#motor
 
 ## CV Algorithm
 Don't really need initial training, since it's kind of hard to set up. Just train/learn on the fly.
