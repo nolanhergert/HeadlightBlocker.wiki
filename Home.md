@@ -3,6 +3,8 @@
 
 ## Motor
 Need velocity control and a homing sequence for power up. Sorta similar to notes here: https://github.com/nolanhergert/realistic-roller-coaster/wiki#motor
+### Homing
+I think I can get away with intentionally skipping steps to get the lines initially taut and then move it around from there so I am aligned on the user's face? Maybe...requires darkness, and an oncoming headlight! Seems like traditional homing would be easier.
 
 ## CV Algorithm
 Don't really need initial training, since it's kind of hard to set up. Just train/learn on the fly.
