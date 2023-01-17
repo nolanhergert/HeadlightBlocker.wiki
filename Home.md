@@ -3,6 +3,9 @@
 
 ## Motor
 Need velocity control and a homing sequence for power up. Sorta similar to notes here: https://github.com/nolanhergert/realistic-roller-coaster/wiki#motor
+### Determining Lengths
+Need to know exact distances of motors. How to make that process as simple as possible for the end user? Connecting once to wifi on phone all to enter a few numbers doesn't make that much sense. However, can't detect skipped steps using current very easily. Or at least not without an expensive chip. Can I use some switches reliably?
+
 ### Homing
 I think I can get away with intentionally skipping steps to get the lines initially taut and then move it around from there so I am aligned on the user's face? Maybe...requires darkness, and an oncoming headlight! Seems like traditional homing would be easier.
 
