@@ -1,6 +1,9 @@
 ## Contacts
   * Let Chris Mullin know how it goes!
 
+## Applications
+  * With driver facing camera, you can do drowsiness detection, align light blocker, and align side view mirrors automatically
+
 ## Motor
 Need velocity control and a homing sequence for power up. Sorta similar to notes here: https://github.com/nolanhergert/realistic-roller-coaster/wiki#motor
 ### Determining Lengths
