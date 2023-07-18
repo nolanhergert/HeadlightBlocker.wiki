@@ -1,4 +1,22 @@
-## Chris M. (founder of 
+## Bob 
+Asked about this fancy tech they have that has 85% transmissibility. Turns out they can't do displays, but they will do the normal stuff custom!
+http://www.liquidcrystaltechnologies.com/Tech_Support/OAS_Cell.htm
+
+Doesn't block light, but sends light to 10 to left or right.
+
+Make domains and pyramids
+
+TN or might need an STN (super twisted nematic).
+Can do pixelated shutter, chip on glass.
+The more you multiplex you give up contrast. 
+30mm x 30mm, 64 x 64. Comes with flex circuit and zif connector.
+Did 2" x 2" prototype for university.
+$5K-6K to tool up samples.
+
+Bob Calenz
+sales@liquidcrystaltechnologies.com
+
+## Chris M. (founder of Dynamic Eye)
 Similar to me, had fun working on the prototype.
 
 Raised friends and family money. NIH grants for SBIR. Potential concern might have been inexperience in forming the company.
