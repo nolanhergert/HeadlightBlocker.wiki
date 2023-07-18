@@ -1,0 +1,55 @@
+## Chris M. (founder of 
+Similar to me, had fun working on the prototype.
+
+Raised friends and family money. NIH grants for SBIR. Potential concern might have been inexperience in forming the company.
+
+DARPA contracts.
+
+Air Force call for proposals, SBIR grants.
+Army paid $1.5 million. But contracts wanted really fast response times.
+
+Got tired spending time and money preparing for nuclear war / military stuff.
+
+Paid a networking group to get a talk with sunglasses companies.
+
+Presented to Oakley in person in California. Also went to a vision/glasses show in Las Vegas. They were concerned about cost and difficulty to manufacture. Their solution was several laminated layers that were only adhered on the edges. Standard sunglasses are injection molded and vapor coated and cost 10 bucks, even if they sell for $300. Plus people are paying for the fashion statement really, not for fancy features (think Google Glass).
+
+Can only have curvature in one dimension.
+
+Has there been more progress in plastic LCDs. Fashion might have also come closer to cylindrical.
+
+Never got in front of angel investors. Wrote into Shark Tank, never got a response.
+
+There often is local entrepreneurship development folks that will help with advice, ideas, funding.
+
+Prototypes never got to the actual selling to someone stage. They were glass LCDs. He was worried about liability.
+
+Do a follow up email about LED strip controller. Have a generic multiple choice interview. Give me a hand by just answering 2-3 questions.
+
+Kickstarter is a good way to test the more wide market and get marketing.
+
+Hardware: Have to actually manufacture, ship, has to feel right. Lots of things that software doesn't have to do. Tech bubble companies were just a website in the end.
+
+Took Mark Rober's course online. 3 prototypes in 4 weeks.
+  * He tends to think in his head vs doing a prototype. So runs out of "making the thing" steam easily.
+ 
+Investors are going to want to know the product market fit. Is this all "worth it" in the end. They don't know your technical hurdles, don't care about them really.
+
+One-person shop in Rochester designed and made the PCB.
+
+Liquid crystals are like pencils, they align with an electric field, but otherwise go back to a standard orientation / lay down. There are transparent electrodes that you can coat the glass with to get the electric field to each pixel.
+  * A passive display does a scanning (one pixel at a time). Suffers from cross talk.
+  * An active matrix display puts a few more layers on the glass, and builds a few transistors *at each pixel*. More complicated.
+ 
+Calculator displays are passive. Don't have nearly the same contrast ratio.
+LCD screens
+
+Super twisted nematics overcomes the problem in passive LCD (think the original game boy), lacks blocking ability.
+
+Scattering mode:
+  * Doesn't have the voltage tightness of super twisted, so you have to make active displays.
+  * Also If you press on it, it can permanently stay in one mode (I think scattering). So it is quite fragile, and didn't end up working well for the army, who wanted it to be plastic and able to be accidentally stepped on.
+
+With the army contract, he was able to hire a few people at Kent State and have access to their clean room, where they could make prototypes. Has since "gone to pot" and the tools and clean room environment aren't maintained well according to his former employee.
+
+Don't assume you have to do everything yourself. There are companies out there that are willing to work with small timers (that could become big timers).
