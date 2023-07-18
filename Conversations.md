@@ -1,3 +1,8 @@
+## Flexible plastic LCD from EM Microelectronic
+https://www.emmicroelectronic.com/product/flexible-plastic-lcd/flexible-plastic-lcd
+
+Basically, is it able to be optically transparent?
+
 ## Bob 
 Asked about this fancy tech they have that has 85% transmissibility. Turns out they can't do displays, but they will do the normal stuff custom!
 http://www.liquidcrystaltechnologies.com/Tech_Support/OAS_Cell.htm
