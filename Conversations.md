@@ -1,3 +1,7 @@
+## Orient Display
+  * You said (I think) that we can customize the contrast to optimize it for head-on? (and not 25 degree). Is that right?
+  * Great set of documentation and insights!
+
 ## Flexible plastic LCD from EM Microelectronic
 https://www.emmicroelectronic.com/product/flexible-plastic-lcd/flexible-plastic-lcd
 
