@@ -1,3 +1,15 @@
+## Steve Taylor
+Patent guy from HHH. modernipgroup@gmail.com, his phone is in your email.
+
+He wanted an alternative way to turn off other than taking off of head. But can't take hands of of steering wheel...hmm...
+
+### CYA Liability
+"Look judge..."
+
+Disclaim everything: This product will not do .... Scary thing
+
+Don't hide risks
+
 ## Orient Display
   * You said (I think) that we can customize the contrast to optimize it for head-on? (and not 25 degree). Is that right?
   * Great set of documentation and insights!
