@@ -4,6 +4,18 @@
 ## Applications
   * With driver facing camera, you can do drowsiness detection, align light blocker, and align side view mirrors automatically
 
+## LCD
+Don't need full 128x128. For fun do hexagons?
+
+### Substrate
+#### Plastic
+  * Allow to more easily bend into place (assuming thin sheet). However not as scratch proof (although can put covers on it).
+  * People will believe it has no shards.
+  * Lighter, maybe cheaper?
+
+Can do ITO onto PET film and others (used for capacitive touch sensors). 
+
+
 ## Motor
 Need velocity control and a homing sequence for power up. Sorta similar to notes here: https://github.com/nolanhergert/realistic-roller-coaster/wiki#motor
 ### Determining Lengths
