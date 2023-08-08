@@ -15,6 +15,9 @@ Don't need full 128x128. For fun do hexagons?
 
 Can do ITO onto PET film and others (used for capacitive touch sensors). 
 
+### Shatter protection (if glass)
+  * Security film is pretty scratcheable
+  * Hydrogel is self-healing and seems to grip glass well (prevent glass shards)
 
 ## Motor
 Need velocity control and a homing sequence for power up. Sorta similar to notes here: https://github.com/nolanhergert/realistic-roller-coaster/wiki#motor
