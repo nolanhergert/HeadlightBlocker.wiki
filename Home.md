@@ -4,6 +4,11 @@
 ## Applications
   * With driver facing camera, you can do drowsiness detection, align light blocker, and align side view mirrors automatically
 
+## Design
+Cazal sunglasses look pretty similar and somehow stylish in the right light.
+
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/c55038fb-c0a4-4a61-a176-70ec949dbd08)
+
 ## LCD
 Don't need full 128x128. For fun do hexagons?
 
