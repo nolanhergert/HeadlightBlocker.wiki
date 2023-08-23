@@ -10,7 +10,15 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/c55038fb-c0a4-4a61-a176-70ec949dbd08)
 
 ## LCD
+
 Don't need full 128x128. For fun do hexagons?
+### Increasing Darkness
+  * Welding helmets use 2 LC sections? And sometimes more than two polarizers?!
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f0310f36-4279-4287-8187-dab057ccc6da)
+    * So normal TN/STN can't do full 90 degree twist? Seems incorrect thinking, but also potentially possible to work around just by adding 2nd LC layer.
+    * Unfortunately ronbo displays have polarizer on the **inside** of the glass 👎 
+  * Multiplexing lowers effective contrast? What does my 128x128 do? Can I make it better?
+    * Lowering the multiplexing (making a display with larger pixels) would increase darkness. Great!
 
 ### Substrate
 #### Plastic
