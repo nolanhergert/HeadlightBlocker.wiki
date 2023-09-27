@@ -14,6 +14,7 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
   * Darkness required
 ### One-time
   * Width of blocking patch required (size of blurring/bokeh effect)
+  * Idle time
 
 ## LCD
 Don't work:
