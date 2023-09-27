@@ -11,6 +11,7 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
 
 ## Potential Adjustments
 ### Maybe automatic?
+  * Darkness required
 ### One-time
   * Width of blocking patch required (size of blurring/bokeh effect)
 
