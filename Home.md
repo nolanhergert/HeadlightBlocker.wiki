@@ -10,8 +10,11 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/c55038fb-c0a4-4a61-a176-70ec949dbd08)
 
 ## LCD
+Don't work:
+  * Large patches of passive LCD, it's chunky visually and requires a much larger visual field than necessary to work
+  * 128x128 passive LCD. Too low contrast since you can't correctly passively drive them (there are weird edge cases when you try and block multiple things at once)
 
-Don't need full 128x128. For fun do hexagons?
+I guess I need active TFT LCD display then. Good thing they are fairly cheap nowadays if you can leverage a pre-existing design, right?
 ### Increasing Darkness
 
 
