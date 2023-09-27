@@ -23,6 +23,13 @@ Don't work:
 
 I guess I need active TFT LCD display then. Good thing they are fairly cheap nowadays if you can leverage a pre-existing design, right?
 
+  * Normally white, whatever the term is
+  * No diffuser
+  * high optical clarity
+  * size?
+  * Resolution >= 128x128
+  * Ideally monochrome, then rgb with mot filters, then rgb.
+  * Prioritize off the shelf samples with/with easy breakout boards for now, they probably have those breakout pcb boards for testing
 
 
 
