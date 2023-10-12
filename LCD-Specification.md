@@ -12,7 +12,7 @@
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through) |
 | Tolerance | ± 0.20mm |
-| Connector | FPC, not very long |
+| Connector | FPC, not very long. Standard pinouts and voltages are fine |
 
 ![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/b083b028-c935-4068-9cb3-db4d2287458a)
 
