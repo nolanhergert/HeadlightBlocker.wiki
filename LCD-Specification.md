@@ -4,12 +4,14 @@
 | Viewing Direction | 12:00 |
 | Display Mode | Transmissive, **normally white** / positive mode |
 | Dot Arrangement / Resolution | >128x128 |
-| Module Size | Circle or rectangle, >35mm and <60mm viewing dimension on each side, thickness doesn't matter for now |
+| Module Size | Circle or rectangle, >30mm and <60mm viewing dimension on each side, thickness doesn't matter for now |
 | Color | Ideal is monochrome, however RGB without pigment is acceptable |
 | Driver IC | Don't care |
 | Operating Temp | -20C - 70C |
 | Storage Temp | -30C - 80C |
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through) |
-| Tolerance | ± 0.20 |
+| Tolerance | ± 0.20mm |
+
+![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/b083b028-c935-4068-9cb3-db4d2287458a)
 
