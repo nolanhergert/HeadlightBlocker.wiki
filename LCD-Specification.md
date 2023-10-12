@@ -4,7 +4,7 @@
 | Viewing Direction | 12:00 |
 | Display Mode | Transmissive, **normally white** / positive mode |
 | Dot Arrangement / Resolution | >128x128 |
-| Module Size | Circle or rectangle, 
+| Module Size | Circle or rectangle, >35mm and <60mm viewing dimension on each side, thickness doesn't matter for now |
 | Color | Ideal is monochrome, however RGB without pigment is acceptable |
 | Driver IC | Don't care |
 | Operating Temp | -20C - 70C |
