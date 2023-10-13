@@ -2,7 +2,7 @@
 |-----|-----|
 | Display Type | TFT LCD, >2" and <3" |
 | Viewing Direction | 12:00 |
-| Display Mode | Transmissive, **normally white** / positive mode |
+| Display Mode | Transmissive, **normally white** / positive mode|
 | Dot Arrangement / Resolution | >128x128 |
 | Module Size | Circle or rectangle, >30mm and <60mm viewing dimension on each side, thickness doesn't matter for now |
 | Color | Ideal is monochrome, however RGB without pigment is acceptable |
@@ -10,7 +10,7 @@
 | Operating Temp | -20C - 70C |
 | Storage Temp | -30C - 80C |
 | Back Light | None |
-| Film |  No diffusion film, should have high optical clarity (see-through) |
+| Film |  No diffusion film, should have high optical clarity (see-through). High transparency |
 | Tolerance | ± 0.20mm |
 | Connector | FPC, not very long. Standard pinouts and voltages are fine |
 
