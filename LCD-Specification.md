@@ -11,8 +11,10 @@
 | Storage Temp | -30C - 80C |
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through). High transparency |
+| Lens Material | Needs to not yellow over time. Glass for prototype is fine, would be interested in looking at PC/PMMA |
 | Tolerance | ± 0.20mm |
 | Connector | FPC, not very long. Standard pinouts and voltages are fine |
+
 
 ![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f1dfbe25-e709-439e-987a-d9bef47478ed)
 
