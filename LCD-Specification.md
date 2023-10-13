@@ -14,5 +14,6 @@
 | Tolerance | ± 0.20mm |
 | Connector | FPC, not very long. Standard pinouts and voltages are fine |
 
-[![Dynamic Eye](http://img.youtube.com/vi/cSOoYN_iOBY/0.jpg)](http://www.youtube.com/watch?v=cSOoYN_iOBY)
+![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f1dfbe25-e709-439e-987a-d9bef47478ed)
 
+http://www.youtube.com/watch?v=cSOoYN_iOBY
