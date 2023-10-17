@@ -18,6 +18,6 @@
 
 ![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f1dfbe25-e709-439e-987a-d9bef47478ed)
 
-View of prototype: http://www.youtube.com/watch?v=cSOoYN_iOBY
+View of Dyneye prototype: http://www.youtube.com/watch?v=cSOoYN_iOBY
 
-View of blocking sun: https://www.youtube.com/watch?v=PTG62q7hMcY
+View of Dyneye blocking sun: https://www.youtube.com/watch?v=PTG62q7hMcY
