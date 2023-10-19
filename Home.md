@@ -1,9 +1,6 @@
 ## Contacts
   * Let Chris Mullin know how it goes!
 
-## Applications
-  * With driver facing camera, you can do drowsiness detection, align light blocker, and align side view mirrors automatically
-
 ## Design
 Cazal sunglasses look pretty similar and somehow stylish in the right light.
 
@@ -17,20 +14,23 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
   * Idle time
 
 ## LCD
+Need really dark pixels. Need duty cycle of ... 1/4 or less? Somewhere around there. 
+  * Passive matrix LCD (lots of pixels) as drivers aren't really set up to support that and there are too many connections to do it by hand. 
+  * TFT might work, but the RGB TFT LCD I tried corrupted the view and was too dark. Could try monochrome, but to get an order from Hanstar is 400,000 MOQ, no off the shelf parts. Could try 3d resin printer LCD screens, but they are too big and expensive.
+  * Cheap TN displays. Just might work...
+
+https://github.com/nolanhergert/HeadlightBlocker/wiki/LCD-Specification
+
+### Cool design ideas ###
+  * Different grayscale levels for different patches. "Sunglasses" partially on mode as well as dark patches in spots. Not sure entirely, but standard segment drivers don't support this
+  * Lower BOM and LCD costs by:
+     * Having the same or inverted ITO connections on both sides of the same LCD design. So you have right-hand-drive and left-hand-drive and left eye / right eye on the same design!
+     * I think I can get away with same LCDs for left and right side of head and drive with the same signal too. This is tricky, might need to adjust LCD design a bit. Definitely need IPD adjustment by customer. Maybe is easier to do different designs.
+  * C
+### Driving with 
 Don't work:
   * Large patches of passive LCD, it's chunky visually and requires a much larger visual field than necessary to work
   * 128x128 passive LCD. Too low contrast since you can't correctly passively drive them (there are weird edge cases when you try and block multiple things at once)
-
-I guess I need active TFT LCD display then. Good thing they are fairly cheap nowadays if you can leverage a pre-existing design, right?
-
-  * Normally white, whatever the term is
-  * No diffuser
-  * high optical clarity
-  * size?
-  * Resolution >= 128x128
-  * Ideally monochrome, then rgb with mot filters, then rgb.
-  * Prioritize off the shelf samples with/with easy breakout boards for now, they probably have those breakout pcb boards for testing
-
 
 
 ### Substrate
