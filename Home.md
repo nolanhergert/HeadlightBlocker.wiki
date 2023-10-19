@@ -26,7 +26,7 @@ https://github.com/nolanhergert/HeadlightBlocker/wiki/LCD-Specification
   * Lower BOM and LCD costs by:
      * Having the same or inverted ITO connections on both sides of the same LCD design. So you have right-hand-drive and left-hand-drive and left eye / right eye on the same design!
      * I think I can get away with same LCDs for left and right side of head and drive with the same signal too. This is tricky, might need to adjust LCD design a bit. Definitely need IPD adjustment by customer. Maybe is easier to do different designs.
-  * C
+  * "Clip on sunglasses" design allows for IPD adjustment by customer unlike sunglasses frames and can flip them out of the way easily if needed. Simpler to design tooling too
 ### Driving with 
 Don't work:
   * Large patches of passive LCD, it's chunky visually and requires a much larger visual field than necessary to work
