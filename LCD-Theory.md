@@ -20,6 +20,8 @@ DSTN (Double STN): One way to compensate for this is to add another liquid cryst
 
 FSTN (Film STN) instead adds a film to do this birefringence correction. It's not quite perfect but cheaper! Not sure if I need a 2nd film or not and how that would affect transparency.
 
+WVTN (Wide View Twisted Nematic) might be an option too if I want more grayscale without duty cycling the display?
+
 Other things that are also important:
   * Polarizer film: I have had some bad film that wasn't very dark. Gotta have good film that goes completely dark when twisted against each other with no color changes. Apparently you can flip the polarizer and get weird color changes.
   * Duty cycle: Want to be as close to static mode (high duty cycle) as possible for maximum darkness. If you go less, then it starts turning off on you. This requires some special sauce if you want a high resolution display still, or you go for a TFT screen.
