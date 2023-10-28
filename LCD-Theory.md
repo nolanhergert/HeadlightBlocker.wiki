@@ -1,6 +1,25 @@
 # Light Blocking Ability
 
+I should make a video about this...
+
 ## Transparency
 Not much you can do about this for segmented displays apparently, other than keep it at the "two-polarizer" limit of 50% light loss.
 
 ## Opacity
+To summarize from this excellent article: https://www.newvisiondisplay.com/types-of-lcd-technology/
+
+TN will do a decent job for cheap things. However viewing angle sucks (maybe 40 degree cone) and the imperfect rotation (birefringence) of the liquid crystal material shows through and is based on light frequency. So you get a blue light shining through.
+
+STN: Rotates the liquid crystal material more so it's twitchier / easier to turn on at middle voltages. That's about it.
+
+DSTN (Double STN): One way to compensate for this is to add another liquid crystal layer that apparently is non-driven and flipped upside down from the first. So it sorta rotates the light backwards a little bit and somehow compensates for this imperfection without affecting the overall rotation of the light significantly. It's also more consistent across temperatures. Only problem is it's heavier (another piece of substrate) and maybe more expensive? 
+  * This is what welding helmets do!! I've been trying to understand why there is a 2nd LCD for a while now!
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/170bccbc-a267-46f8-9a88-be2fb046455f)
+
+
+
+FSTN (Film STN) instead adds a film to do this birefringence correction. It's not quite perfect but cheaper! Not sure if I need a 2nd film or not and how that would affect transparency.
+
+Other things that are also important:
+  * Polarizer film: I have had some bad film that wasn't very dark. Gotta have good film that goes completely dark when twisted against each other with no color changes. Apparently you can flip the polarizer and get weird color changes.
+  * Duty cycle: Want to be as close to static mode (high duty cycle) as possible for maximum darkness. If you go less, then it starts turning off on you. This requires some special sauce if you want a high resolution display still, or you go for a TFT screen.
