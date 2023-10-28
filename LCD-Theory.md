@@ -12,7 +12,7 @@ TN will do a decent job for cheap things. However viewing angle sucks (maybe 40 
 
 STN: Rotates the liquid crystal material more so it's twitchier / easier to turn on at middle voltages. That's about it.
 
-DSTN (Double STN): One way to compensate for this is to add another liquid crystal layer that apparently is non-driven and flipped upside down from the first. So it sorta rotates the light backwards a little bit and somehow compensates for this imperfection without affecting the overall rotation of the light significantly. It's also more consistent across temperatures. Only problem is it's heavier (another piece of substrate) and maybe more expensive? 
+DSTN (Double STN): One way to compensate for this is to add another liquid crystal layer that apparently is non-driven and flipped upside down from the first. So it sorta rotates the light backwards a little bit and somehow compensates for this imperfection without affecting the overall rotation of the light significantly. It's also more consistent across temperatures. Only problem is it's heavier (another piece of substrate) and more expensive than FSTN (below)? 
   * This is what welding helmets do!! I've been trying to understand why there is a 2nd LCD for a while now!
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/170bccbc-a267-46f8-9a88-be2fb046455f)
 
