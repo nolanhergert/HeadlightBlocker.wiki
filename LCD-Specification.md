@@ -1,6 +1,6 @@
 | | |
 |-----|-----|
-| Display Type | LCD, >2" and <3" |
+| Display Type | LCD, >2" and <3" <br>Likely FSTN or DSTN and not TFT (too high MOQ) |
 | Viewing Direction | 12:00 |
 | Display Mode | Transmissive, **normally white** / positive mode|
 | Dot Arrangement / Resolution | Probably need custom design to minimize pin count? Close-up only needs coarse, horizon could use more resolution. Sun needs minimal. |
