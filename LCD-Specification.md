@@ -1,6 +1,6 @@
 | | |
 |-----|-----|
-| Display Type | LCD, >2" and <3" <br>Likely FSTN or DSTN. Not: TFT (too high MOQ, maybe display artifacts) and TN (too low contrast) |
+| Display Type | LCD, >2" and <3" <br>Likely FSTN or DSTN. <br> Not: TFT (too high MOQ, maybe display artifacts) and TN (too low contrast) <br> See https://github.com/nolanhergert/HeadlightBlocker/wiki/LCD-Theory |
 | Viewing Direction | 12:00 |
 | Display Mode | Transmissive, **normally white** / positive mode|
 | Dot Arrangement / Resolution | Probably need custom design to minimize pin count? Close-up only needs coarse, horizon could use more resolution. Sun needs minimal. |
