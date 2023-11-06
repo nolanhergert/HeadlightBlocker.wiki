@@ -7,7 +7,7 @@
 | Module Size | Rectangle/circle for now, >30mm and <60mm viewing dimension on each side. Eventually custom per screen maybe? |
 | Color | Monochrome |
 | Driver IC | One that is "smart", otherwise none |
-| Operating Temp | -20C - 70C |
+| Operating Temp | -10C - 60C |
 | Storage Temp | -30C - 80C |
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through). High transparency |
