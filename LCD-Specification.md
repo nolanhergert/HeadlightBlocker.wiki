@@ -11,7 +11,7 @@
 | Storage Temp | -30C - 80C |
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through). High transparency |
-| Lens Material | Needs to not yellow over time. Glass for prototype is fine, would be interested in looking at PC/PMMA |
+| Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term |
 | Tolerance | ± 0.20mm |
 | Connector | FFC probably, not very long. Does not need FPC. Standard pinouts and voltages are fine |
 
