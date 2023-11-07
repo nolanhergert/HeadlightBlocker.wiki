@@ -3,10 +3,14 @@
 I should make a video about this...
 
 ## Transparency
-Not much you can do about this for segmented displays apparently, other than keep it at the "two-polarizer" limit of 50% light loss.
+Not much you can do about this for segmented displays apparently, other than keep it at the "two-polarizer" limit of 50% light loss and don't add additional filters if not needed.
 
 ## Opacity
 To summarize from this excellent article: https://www.newvisiondisplay.com/types-of-lcd-technology/
+
+Make sure you have good polarizers to start with. Should look like this when looking at a phone LED:
+
+https://github.com/nolanhergert/HeadlightBlocker/assets/377502/698b0836-1481-4268-8af9-a9b950a00b4d
 
 TN will do a decent job for cheap things. However viewing angle sucks (maybe 40 degree cone) and the imperfect rotation (birefringence) of the liquid crystal material shows through and is based on light frequency. So you get a blue light shining through.
 
@@ -19,6 +23,9 @@ DSTN (Double STN): One way to compensate for this is to add another liquid cryst
 
 
 FSTN (Film STN) instead adds a film to do this birefringence correction. It's not quite perfect but cheaper! Not sure if I need a 2nd film or not and how that would affect transparency.
+
+https://github.com/nolanhergert/HeadlightBlocker/assets/377502/1592ed03-2c4c-41c0-8665-acad14dc87c2
+
 
 WVTN (Wide View Twisted Nematic) might be an option too if I want more grayscale without duty cycling the display?
 
