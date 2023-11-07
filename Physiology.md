@@ -1,0 +1,15 @@
+# Glare
+
+# Night vision
+  * How do yellow eyeglasses help / improve performance?
+    * 
+# Pain
+  * Some light frequencies are a bit more painful as glaring point light sources than others! Paper is "Discomfort glare and brightness as functions of wavelength". 
+    * It's U shaped. 
+    * Yellow/green is least painful. 
+    * 10 degrees offset didn't matter.
+    * Don't really have conclusions, other than try to concentrate light in least painful frequencies.
+
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/85ab9b9c-23c2-413e-a247-d7e8c29d25aa)
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/eaaa6c3e-9e60-407d-9023-9d35cdbc1883)
+
