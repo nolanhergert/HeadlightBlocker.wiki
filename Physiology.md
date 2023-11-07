@@ -4,6 +4,9 @@
   * How do yellow eyeglasses help / improve performance?
     * 
 # Pain
+## Personal Anecdotes
+  * Point light sources don't cause my eyes to shrink. They are continually painful, but on the plus side allow me to recover night vision fairly quickly. Would be nice to just block the light source!
+## Studies
   * Some light frequencies are a bit more painful as glaring point light sources than others! Paper is "Discomfort glare and brightness as functions of wavelength". 
     * It's U shaped. 
     * Yellow/green is least painful. 
