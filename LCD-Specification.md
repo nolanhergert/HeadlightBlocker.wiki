@@ -23,6 +23,3 @@ View of Dyneye prototype: http://www.youtube.com/watch?v=cSOoYN_iOBY
 View of Dyneye blocking sun: https://www.youtube.com/watch?v=PTG62q7hMcY
 
 
-https://github.com/nolanhergert/HeadlightBlocker/assets/377502/698b0836-1481-4268-8af9-a9b950a00b4d
-
-
