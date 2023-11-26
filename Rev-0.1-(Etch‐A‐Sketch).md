@@ -6,7 +6,8 @@ Original idea was a computer screen LCD. However, they are pretty dark.
 Won't work
   * Sunglasses, darken everything else too
     * LCD screen, same problem. The minimum transmissibility is too low, even with a monochrome screen (below). Although they can make the light go black! 
-    * Electrochromic/photochromic (color) and polymer dispersed liquid crystal (smart film, diffuses) might work due to much higher transmissivity, but need an addressable display form in mass quantities. <strikethrough>I don't have the budget yet.</strikethrough> It's actually not that expensive, found a supplier on Alibaba. From Dynamic Eye and "Chris Mullin": https://www.dyneye.com/night-glasses
+    * Electrochromic/photochromic (color) and polymer dispersed liquid crystal (smart film, diffuses) might work due to much higher transmissivity, but need an addressable display form in mass quantities. <strikethrough>I don't have the budget yet.</strikethrough> It's actually not that expensive, found a supplier on Alibaba. From Dynamic Eye and "Chris Mullin": 
+https://www.dyneye.com/night-glasses
 ![image](https://user-images.githubusercontent.com/377502/195386036-9b4d682c-42bf-4f81-9dad-5ee2a0fe4e36.png)
     * Another one is welding-helmet-style? Not sure why this one is $250, other than it's portable and maybe higher resting transmissivity. https://e-tintproducts.com/product/ctrl-ts3/
 
