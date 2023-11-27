@@ -1,6 +1,5 @@
 Excellent, very detailed analysis from 2001. This is *not* a new problem, although it is worsening with more intense headlights. 
 
-Copied here for posterity:
 [HeadlightGlare.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13469667/HeadlightGlare.pdf)
 
 
