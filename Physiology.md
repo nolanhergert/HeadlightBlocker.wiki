@@ -4,6 +4,9 @@
 
 *Very* detailed analysis from 2001. Unfortunately most of the authors have died :/ [HeadlightGlare.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13469667/HeadlightGlare.pdf)
 
+Another detailed analysis. 2017, with a full car simulation in a lab! I'm impressed!
+[Friedlandetal2017FullJournalArticle.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13481755/Friedlandetal2017FullJournalArticle.pdf)
+
 ## Instrument Spacing
 Glasses-distance won't work for nighttime. To block glare requires to block full pupil, which is field-of-view prohibitive that close to your eyes.
 
