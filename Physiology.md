@@ -1,5 +1,7 @@
 # Glare
 
+*Very* detailed analysis from 2001. Unfortunately most of the authors have died :/ [HeadlightGlare.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13469667/HeadlightGlare.pdf)
+
 # Night vision
   * How do yellow eyeglasses help / improve performance?
     * 
