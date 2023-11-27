@@ -1,6 +1,16 @@
+
+
 # Glare
 
 *Very* detailed analysis from 2001. Unfortunately most of the authors have died :/ [HeadlightGlare.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13469667/HeadlightGlare.pdf)
+
+## Instrument Spacing
+Glasses-distance won't work for nighttime. To block glare requires to block full pupil, which is field-of-view prohibitive that close to your eyes.
+
+Needs to be VR headset distance or more, which starts getting a little bulky looking. Works as a visor though, just not curved (at least cheaply). 
+
+
+If it's on the windshield, then that's ok actually. I thought it would block parts of the rest of your field of view, but it doesn't. Just 
 
 # Night vision
   * How do yellow eyeglasses help / improve performance?
