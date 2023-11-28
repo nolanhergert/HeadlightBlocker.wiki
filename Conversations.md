@@ -92,3 +92,28 @@ Scattering mode:
 With the army contract, he was able to hire a few people at Kent State and have access to their clean room, where they could make prototypes. Has since "gone to pot" and the tools and clean room environment aren't maintained well according to his former employee.
 
 Don't assume you have to do everything yourself. There are companies out there that are willing to work with small timers (that could become big timers).
+
+### Oct / Nov 2023
+Best to have 3:1 voltage difference between dark and light pixels.
+
+*Why did they use ski goggles??! Did they know about scattering close up?*
+  * They were looking into a cylindrical type display for the army / football.
+  * He appreciated my description of why a blocking medium really close to the eye would block too much of FOV. 
+  * However, he didn't have a problem with sunglasses lens distance for nighttime driving.
+
+#### TFT
+  * Prototype screen cost is exhorbitant
+  * They were looking for no significant gap in pixels with a bright light behind it. Even 10 microns will let a bright light source in. You need 4 lines to go down each row/column (power ground, data, what else?). Becomes expensive if you want high resolution feature sizes on litho. Don't need high res, but making a one-off TFT display is not cheap
+  * He agreed that the transistors added visual artifacts, at least at high resolutions.
+  * Great blocking ability though! Due to static driving, but I feel some other magic too. Although monitors are not like bright light sources.
+
+#### Dynamic Scattering mode
+They needed a way to drive the required voltage (>15V, my research) to each column/row with at least two bias levels. Can no longer drive using microcontroller. Thought they needed analog switches (I think he means demultiplexer?). I was trying to understand why they couldn't use mosfets, didn't quite get there in my own understanding or his.
+
+#### Twisted Nematic mode
+  * Used an off the shelf LCD driver from EM microelectronics. Probably segment. Maybe with 4 backplanes, not as big of an issue as I think. Ahh, but want to reduce the transmission, so static driving if possible.
+
+#### Power
+They used two watch batteries and lasted "hundreds of hours". At 235 mAh for CR2032, that checks out to having the camera running most of the time.
+
+What is transparency of OLED? 50% apparently from googling, not great, interesting.
