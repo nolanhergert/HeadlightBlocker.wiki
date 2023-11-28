@@ -96,8 +96,8 @@ Don't assume you have to do everything yourself. There are companies out there t
 ### Oct / Nov 2023
 Best to have 3:1 voltage difference between dark and light pixels.
 
-*Why did they use ski goggles??! Did they know about scattering close up?*
-  * They were looking into a cylindrical type display for the army / football.
+*Why did they use ski goggles for dynamic mode / nighttime??! Did they know about scattering close up?*
+  * They were looking into a cylindrical type display for the army, and it was a convenient housing for the lens and the 3 square inch PCB they needed. 
   * He appreciated my description of why a blocking medium really close to the eye would block too much of FOV. 
   * However, he didn't have a problem with sunglasses lens distance for nighttime driving.
 
