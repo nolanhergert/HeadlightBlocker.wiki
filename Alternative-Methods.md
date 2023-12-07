@@ -2,6 +2,8 @@ Excellent, very detailed analysis from 2001. This is *not* a new problem, althou
 
 [HeadlightGlare.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13469667/HeadlightGlare.pdf)
 
+## Dynamic Scattering Mode
+I wonder if I could get a film as a final form? Here's a good video explaining some of the failure modes of it. https://www.youtube.com/watch?v=OHsYb7c6rys
 
 ## Attachment to sun visor
 Could be attached with velcro, opaque thing. However, requires user to flip it down and up constantly, which is not great. Also blocks vision of rest of road on left side.
