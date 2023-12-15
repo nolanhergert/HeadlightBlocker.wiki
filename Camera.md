@@ -10,3 +10,4 @@ I *think* I can get away with a pinhole camera (no lens) as I don't have big lig
 
 ## Reball
 Use dry solder paste and a stencil. Not too hard to do, and don't need solder balls! https://www.youtube.com/watch?v=IrvnWPoGU5s
+  * Also tape chip onto back of stencil so it can't deform easily. 
