@@ -1,5 +1,5 @@
 ## Contacts
-  * Let Chris Mullin know how it goes!
+  * Let Chris Mullin know how it goes! (previous founder of DynEye). Spent a million or two working on the prototype, even got into PopSci top 10 inventions. https://www.popsci.com/diy/article/2011-05/2011-invention-awards-glare-killer/
 
 ## Design
 Cazal sunglasses look pretty similar and somehow stylish in the right light.
