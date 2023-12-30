@@ -6,7 +6,7 @@ Maybe this one if pricing is good? https://www.pixart.com/products-detail/61/PAS
 ## Lens 
 I *think* I can get away with a pinhole camera (no lens) as I don't have big light or focus requirements. That reduces a good bit of costs. However...
   * There could be too much blurring on the side of the view
-  * To get greater than 90 degree field of view, I need a very thin pinhole. but I am thinking that I will still need a lens 
+  * To get greater than 90 degree field of view, I need a very thin pinhole. but I am thinking that I will still need a lens. Huaqiangbei lens vendors agree :-)
 
 ## Reball
 Use dry solder paste and a stencil. Not too hard to do, and don't need solder balls! https://www.youtube.com/watch?v=IrvnWPoGU5s
