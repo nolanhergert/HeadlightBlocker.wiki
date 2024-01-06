@@ -1,3 +1,47 @@
+## Aunt Sarah
+First user interview trying to follow "Continuous Discovery Habits", great book!
+
+
+  * Lane keep assist is really nice to have. 
+  * Start at dusk, becomes very dark very fast in the country.
+  * Sarah is sleepy too, busy.
+  * Headlights are very important for seeing farm animals. Critters can come out at any point around me. 
+  * Headlights in your eyes and you're trying to stay in your lane! It's very difficult to see your lane. Have to look down at the lane, lots of things. 
+  * Not sure how lane keep assist is going to work when it's snowy. Snow reflects more light so it's not as dark at night.
+  * If someone is in your lane, there is nowhere to go. Safety wise. 
+  * Reflecting surfaces, giving you feedback of where you are in your lane. Super important. Rain doesn't help the situation either.
+  * "I'm ready for self-driving cars". On her car she sets "eyesight" adaptive cruise control, just need to steer.
+    * She never relies on it totally.
+    * Today she was a little too close to the car in front, got a rock chip from the trucks in front. Corn and onion semi trucks, the produce will fall off and hit you.
+    * She needed a windshield replacement to fix the dime sized chip, and it would cost $1000 because of the optical system. Need to buy a $3000 tool to recalibrate the sensor?!
+    * It does have the ability to be closer/further back, she just had it closer for some reason <unknown to me>. There are 3 distances, sufficiently far back.
+    * The distances on the van are different. Also 3.
+  * It's hard to stay focused for that long of a drive. It's even harder as you get older.
+  * Country driving, detecting things further out is super important. Left hand exit. 
+    * Slowing down in the shoulder to make a sorta blind 20mph curve. Very dangerous!
+    * Farm equipment: Country songs about being behind them on the freeway. 
+  * Her Subaru is a 2014 Outback. Headlights are not even. Choose not to do LEDs because they are too expensive and don't last. She believes LED lights would probably give her more visibility.
+    * However her car is notorious for being very difficult to changing the headlight bulb. Current is pointed down too much and needs expertise to adjust more.
+  * Her neighborhood is really dark (no streetlights). She puts the brights on in order to see anything that might come up! 
+  * Dense fog in her neighborhood too. Good lights don't help with that.
+  * People in the country get forgotten. We like living there because it is the country! Less busy. Less lighting in the neighborhood. More natural. Very quiet! No light pollution.
+### Started talking about solution
+  * "That's a huge thing for me! I can't see!" 
+    * You can't tell where the oncoming bright car or the car behind it is, because it's so bright. 
+  * The plastic on her 2007 Honda Pilot headlights aged and made her visibility much worse.
+  * She would prefer a windshield type device, $200 is too cheap. $400 - $500. It would need to have good reviews and be reliable.
+  * If it's helpful, she could get used to wearing them on eyes, she already wears sunglasses during the day!
+    * As she gets older, her eyes are more sensitive to the bright sun and even cloudy days.
+  
+  
+  Next interview:
+  * Focus on pain points of driving overall. Can be daytime or nighttime.
+
+### Great!
+  * People want to be in on new stuff, that's cool. Tell them you don't want to bias them towards the product you are developing, we'll talk about it at the end.
+  * It wasn't perfect! That's ok, you remembered to do it and got a decent interview still! :)
+
+
 ## Steve Taylor
 Patent guy from HHH. modernipgroup@gmail.com, his phone is in your email.
 
