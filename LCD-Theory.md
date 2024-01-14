@@ -3,6 +3,7 @@ A tradeoff of number of things:
   * Number of backplanes / data lines to route and control (especially if driving manually)
   * How big of a blob is needed to block a particular bright spot that is right at the intersection of, say, 4 pixels
   * Smoothness of the display (shouldn't look too pixely)
+  * Density required in different regions of the lens. Want smaller for far distances vs. can be larger when close up (cars moving quickly) and sides and sky. However, exploiting this one requires mechanical IPD and vertical alignment so the eye is centered in the same area *across users*, so might not be able to take advantage of this much.
 
 In my experimenting today (Jan 14 2024) based on the existing Ronboe LCD I have, I think between /2 and /3 is ok visually. So about 1mm per pixel, which lines up with my previous thoughts.
 
