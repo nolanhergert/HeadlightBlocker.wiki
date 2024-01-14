@@ -1,5 +1,18 @@
+# Pixel Density
+A tradeoff of number of things:
+  * Number of backplanes / data lines to route and control (especially if driving manually)
+  * How big of a blob is needed to block a particular bright spot that is right at the intersection of, say, 4 pixels
+  * Smoothness of the display (shouldn't look too pixely)
+
+In my experimenting today (Jan 14 2024) based on the existing Ronboe LCD I have, I think between /2 and /3 is ok visually. So about 1mm per pixel, which lines up with my previous thoughts.
+
 # Clarity
 I don't *want* high res TFT screen, as it introduces visual artifacts like repeated prism thing and sorta astigmatism. I want a low resolution TFT screen to address this, which starts at a million dollars easy. So...go with FSTN for now, with maybe active addressing scheme if it helps / is necessary (since low information content).
+
+## Refractive Error
+A related phenomena is the shape of the pixel. If you have a square pixel with horizontal and vertical lines for the "gaps" (I'm not entirely sure why these gaps are needed), then you will get astigmatism looking patterns. If you rotate them 45 degrees, then it looks like this:
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/30a8f027-9a8c-47b7-9c31-a2c14584c2ac)
+. End result is we want to avoid the lines if possible, but if not, then we want them to be at diagonals so it obstructs as little of our vision as possible (and not horizontal lines). Hence a hexagon! (vertical and both diagonal lines, but no horizontal lines, which would come from vertical lines on the pixels). Plus it looks cool/unique and takes the least amount of "line" space.
 
 # Light Blocking Ability
 
