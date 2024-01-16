@@ -55,7 +55,7 @@ Other things that are also important:
 
 ## Addressing
 ### Dynamic Scattering Mode LCD
-Need a multiplexer or something that can write to 60-70 different lines at roughly the same time at up to 12-18V. I looked through some TI switches and there are some like TPL9202 or ULN2803C or CD40000 series. They are relatively cheap, however don't come in that small of packages. Would be nice to have QFN or BGA for this application...
+Need a multiplexer or something that can write to 60-70 different lines at roughly the same time at up to 12-18V. I looked through some TI switches and there are some like TPL9202 or ULN2803C or CD4000 series. They are relatively cheap, however don't come in that small of packages. Would be nice to have QFN or BGA for this application...
 
 ### Binary Addressing Technique by Ruckmongathan
 [Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
