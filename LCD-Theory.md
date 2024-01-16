@@ -5,7 +5,7 @@ A tradeoff of number of things:
   * Smoothness of the display (shouldn't look too pixely)
   * Density required in different regions of the lens. Want smaller for far distances vs. can be larger when close up (cars moving quickly) and sides and sky. However, exploiting this one requires mechanical IPD and vertical alignment so the eye is centered in the same area *across users*, so might not be able to take advantage of this much since IPD variation is a thing and glasses can have different shapes.
 
-In my experimenting today (Jan 14 2024) based on the existing Ronboe LCD I have, I think between /2 and /3 is ok visually. So about 1mm per pixel, which lines up with my previous thoughts.
+In my experimenting today (Jan 14 2024) based on the existing Ronboe LCD I have, I think even up to 2mm is ok visually.
 
 # Clarity
 I don't *want* high res TFT screen, as it introduces visual artifacts like repeated prism thing and sorta astigmatism. I want a low resolution TFT screen to address this, which starts at a million dollars easy. So...go with FSTN for now, with maybe active addressing scheme if it helps / is necessary (since low information content).
