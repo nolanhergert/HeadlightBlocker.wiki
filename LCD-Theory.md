@@ -1,3 +1,6 @@
+# Connector Placement
+LCD module needs to ideally be the same for both sides, just flipped left to right to keep the cutout and rows the same. Columns flip, and zif connector is now on the bottom side of the LCD instead of the top.
+
 # Pixel Density
 A tradeoff of number of things:
   * Number of backplanes / data lines to route and control (especially if driving manually)
