@@ -57,5 +57,5 @@ Other things that are also important:
 ### Binary Addressing Technique by Ruckmongathan
 [Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
   * Very readable paper! However didn't compare the contrast of his results to other methods. It should do much better than standard multiplex algorithms though. 
-  * Able to be driven by simple microcontroller, pretty simple algorithm.
+  * Able to be driven by simple microcontroller, pretty simple algorithm. Rows can be the same waveforms!
   * Is just on or off for each pixel, with maybe a grayscale overall. Fine with me actually. 
