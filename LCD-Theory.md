@@ -52,3 +52,10 @@ WVTN (Wide View Twisted Nematic) might be an option too if I want more grayscale
 Other things that are also important:
   * Polarizer film: I have had some bad film that wasn't very dark. Gotta have good film that goes completely dark when twisted against each other with no color changes. Apparently you can flip the polarizer and get weird color changes.
   * Duty cycle: Want to be as close to static mode (high duty cycle) as possible for maximum darkness. If you go less, then it starts turning off on you. This requires some special sauce if you want a high resolution display still, or you go for a TFT screen.
+
+## Addressing
+### Binary Addressing Technique by Ruckmongathan
+[Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
+  * Very readable paper! However didn't compare the contrast of his results to other methods. It should do much better than standard multiplex algorithms though. 
+  * Able to be driven by simple microcontroller, pretty simple algorithm.
+  * Is just on or off for each pixel, with maybe a grayscale overall. Fine with me actually. 
