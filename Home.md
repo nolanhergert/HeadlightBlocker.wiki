@@ -10,6 +10,10 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/85b3fe49-3f25-4c7e-b015-7a3ae1eed0c4)
 
+I think the trick is to have the lens extend up above the eyes (you want to do that anyways) and then magically you get more space! However not sure current clip on design will support it. Maybe...
+
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/64d183a6-69b3-4a05-8711-af88c0994e39)
+
 
 
 ## Potential Adjustments
