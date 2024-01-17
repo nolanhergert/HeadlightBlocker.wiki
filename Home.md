@@ -8,6 +8,9 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/b55e3ceb-a4c7-45c8-946e-e5b4091d1281)
 
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/85b3fe49-3f25-4c7e-b015-7a3ae1eed0c4)
+
+
 
 ## Potential Adjustments
 ### Maybe automatic?
