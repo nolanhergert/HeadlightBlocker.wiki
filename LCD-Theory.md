@@ -53,12 +53,18 @@ Other things that are also important:
   * Polarizer film: I have had some bad film that wasn't very dark. Gotta have good film that goes completely dark when twisted against each other with no color changes. Apparently you can flip the polarizer and get weird color changes.
   * Duty cycle: Want to be as close to static mode (high duty cycle) as possible for maximum darkness. If you go less, then it starts turning off on you. This requires some special sauce if you want a high resolution display still, or you go for a TFT screen.
 
+## Driving Scattering Mode LCD
+Want tiny chips that are shift registers that handle high ish voltages. 
+
+Here is one example that is 7X7 mm but drives 36 pins! $10 though. HV5623K7. https://www.digikey.com/en/products/detail/microchip-technology/HV5623K7-G/4902503
+
 ## Addressing
 Great basic diagram from New Vision Display:
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/fc8e2789-44e8-4a70-aaa1-b40679e14cb9)
 https://www.newvisiondisplay.com/multiplex-addressing/
 
+Really just need shift registers in the end. Which the CH32V003 and similar are really cheap for that!
 
 ### Dynamic Scattering Mode LCD
 Need a multiplexer or something that can write to 60-70 different lines at roughly the same time at up to 12-18V. I looked through some TI switches and there are some like TPL9202 or ULN2803C or CD4000 series. They are relatively cheap, however don't come in that small of packages. Would be nice to have QFN or BGA for this application...
