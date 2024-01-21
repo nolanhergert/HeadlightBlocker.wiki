@@ -64,11 +64,11 @@ Really just need shift registers in the end. Which the CH32V003 and similar are 
 ### Driving Scattering Mode LCD
 THIS ISN'T IMPORTANT RIGHT NOW!! But it's interesting...
 Want tiny chips that are shift registers that handle high ish voltages.
-  * CD4014 and CD4094 are sorta small, $.30 each.
+  * CD4014 and CD4094 are sorta small (5x5mm) only 8 outputs though, $.30 each.
 
 Here is one example that is 7X7 mm but drives 36 pins! $10 though. HV5623K7. https://www.digikey.com/en/products/detail/microchip-technology/HV5623K7-G/4902503
 
-Could do transistor array, but that requires a bunch of pins to drive them...TPL9202 or ULN2803C or CD4000 series. 
+Could do transistor array, but that requires a bunch of pins to drive them...all cheap QFN: TPL9202 or ULN2803C or CD4000 series. 
 
 
 ### Binary Addressing Technique by Ruckmongathan
