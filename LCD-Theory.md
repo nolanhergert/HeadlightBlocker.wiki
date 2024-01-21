@@ -66,6 +66,16 @@ THIS ISN'T IMPORTANT RIGHT NOW!! But it's interesting...
 Want tiny chips that are shift registers that handle high ish voltages.
   * CD4014 and CD4094 are sorta small (5x5mm) only 8 outputs though, $.30 each.
   * QFN with 8 outputs: NPIC6C595BQ. Discontinued :-(
+  * QFN LED controllers if you're ok with multiplexing. In stock at digikey. [IS31FL3748A-QFLS4-TR](https://www.lcsc.com/product-detail/LED-Drivers_ISSI-Integrated-Silicon-Solution-IS31FL3748A-QFLS4-TR_C3189678.html). https://www.lcsc.com/product-detail/LED-Drivers_RENESAS-IW7038-00-QFN4_C6577894.html
+<body>
+<!--StartFragment-->
+IW7038-00-QFN4
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 Here is one example that is 7X7 mm but drives 36 pins! $10 though. HV5623K7. https://www.digikey.com/en/products/detail/microchip-technology/HV5623K7-G/4902503
 
