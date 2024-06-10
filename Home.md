@@ -2,6 +2,8 @@
   * Let Chris Mullin know how it goes! (previous founder of DynEye). Spent a million or two working on the prototype, even got into PopSci top 10 inventions. https://www.popsci.com/diy/article/2011-05/2011-invention-awards-glare-killer/
 
 ## Design
+I think the trick is to have the lens extend up above the eyes (you want to do that anyways) and then magically you get more space! However not sure current clip on design will support it. Maybe...
+
 Cazal sunglasses look pretty similar and somehow stylish in the right light.
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/c55038fb-c0a4-4a61-a176-70ec949dbd08)
@@ -10,7 +12,6 @@ Cazal sunglasses look pretty similar and somehow stylish in the right light.
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/85b3fe49-3f25-4c7e-b015-7a3ae1eed0c4)
 
-I think the trick is to have the lens extend up above the eyes (you want to do that anyways) and then magically you get more space! However not sure current clip on design will support it. Maybe...
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/64d183a6-69b3-4a05-8711-af88c0994e39)
 
