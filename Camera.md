@@ -15,4 +15,4 @@ Use dry solder paste and a stencil. Not too hard to do, and don't need solder ba
 ## Motion sensing 
 Use an LED in reverse polarity or forward polarity? I have notes and tests somewhere on this based on the Mitsubishi paper and the arduino sensor project (red is a decent color to use)
 
-Lightly scratch surface of LED in order to get better dispersion of light? (you want a hash function of sorts so you can detect motion between different pixel regions)
+Scratch surface of LED once (up down once and left right once) in order to get alternating clear and scratched (diffused) lens that would hopefully give alternating amounts of light to led surface?
