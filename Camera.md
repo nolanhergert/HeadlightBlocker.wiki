@@ -11,3 +11,8 @@ I *think* I can get away with a pinhole camera (no lens) as I don't have big lig
 ## Reball
 Use dry solder paste and a stencil. Not too hard to do, and don't need solder balls! https://www.youtube.com/watch?v=IrvnWPoGU5s
   * Also tape chip onto back of stencil so it can't deform easily. 
+
+## Motion sensing 
+Use an LED in reverse polarity or forward polarity? I have notes and tests somewhere on this based on the Mitsubishi paper and the arduino sensor project (red is a decent color to use)
+
+Lightly scratch surface of LED in order to get better dispersion of light? (you want a hash function of sorts so you can detect motion between different pixel regions)
