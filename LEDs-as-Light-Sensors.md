@@ -2,8 +2,9 @@ If you set up your code right, LEDs work as photodiodes.
 
 A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
 
+If you want to also emit light, then some people add a current limiting resistor, although it should be fine if you just blink for a short time.
 
-If you want to also emit light, then you might want a current limiting resistor, although it should be fine if you just blink for a short time.
+Be sure to not plug in the microcontroller into a breadboard! (or touch it) It adds ... capacitance? Something...it thinks there is light when there isn't.
 
 
 
