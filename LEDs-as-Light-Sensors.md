@@ -8,7 +8,8 @@ If you want to also emit light, then you might want a current limiting resistor,
 
 
 I'm observing with a red 0805 led:
-|
+| Situation | Time to GPIO toggle |
+| -------- | ------- |
 | Pitch black | 300ms |
 | Pitch black with simulated headlight  | 150ms |
 | Cloudy day inside  | 100ms  |
