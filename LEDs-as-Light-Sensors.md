@@ -4,7 +4,7 @@ A cheap way to implement it is to reverse bias the LED and wait for the floating
 
 If you want to also emit light, then some people add a current limiting resistor, although it should be fine if you just blink for a short time.
 
-Be sure to not plug in the microcontroller into a breadboard! (or touch it) It adds ... capacitance? Something...it thinks there is light when there isn't.
+**Don't plug in the microcontroller into a breadboard or have extra wires!** (or touch it) It adds ... capacitance? Something...it thinks there is light when there isn't.
 
 
 
