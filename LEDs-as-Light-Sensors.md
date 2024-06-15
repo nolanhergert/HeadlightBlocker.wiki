@@ -1,13 +1,14 @@
 If you set up your code right, LEDs work as photodiodes. 
 
-A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication
-Using Bidirectional LEDs. 
+A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
+
 
 If you want to also emit light, then you might want a current limiting resistor, although it should be fine if you just blink for a short time.
 
 
 
 I'm observing with a red 0805 led:
+|
 | Pitch black | 300ms |
 | Pitch black with simulated headlight  | 150ms |
 | Cloudy day inside  | 100ms  |
