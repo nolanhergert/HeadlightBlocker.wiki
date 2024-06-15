@@ -1,0 +1,25 @@
+If you set up your code right, LEDs work as photodiodes. 
+
+A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication
+Using Bidirectional LEDs. 
+
+If you want to also emit light, then you might want a current limiting resistor, although it should be fine if you just blink for a short time.
+
+
+
+I'm observing with a red 0805 led:
+| Pitch black | 300ms |
+| Pitch black with simulated headlight  | 150ms |
+| Cloudy day inside  | 100ms  |
+| Simulated sun | 17ms |
+
+I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
+
+## Detecting position change of point light source
+The use case is to continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change. 
+
+It is theoretically possible to do this by having surface variations on the LED lens, which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
+
+I did some tests by shining my phone LED onto the led and slightly rotating the microcontroller, to keep the source lighting constant. It didn't look like there was significant change.
+
+I think I will need either a bigger diode surface, some kind of checkerboard aperture, a special lens, or fall back to periodically updating the camera.
