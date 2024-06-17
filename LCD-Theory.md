@@ -62,7 +62,7 @@ https://www.newvisiondisplay.com/multiplex-addressing/
 
 Really just need shift registers in the end. Which the CH32V003 and similar are really cheap for that!
   * Cheap microcontroller like CH32V003 or PY32F* are $.20 and work, but have 6uA off current best case. Could put onto flexible pcb connector.
-  * Just found a potentially better option though, the ML1001 and ML2002 are COG that are designed for running static LCDs! You just shift the data in, and if you provide your own clock <100Khz, it'll take only .1uA! And supports up to 120 pins! And is COG! And you can kill power externally when you don't want to drive stuff. Here is at least one Alibaba supplier that knows about it (Dongguan Team Source Display), and there are others in the US. https://www.alibaba.com/product-detail/Custom-Size-Lcd-Screen-7-segment_1600309167857.html
+  * Just found a potentially better option though, the ML1001 and ML2002 are COG that are designed for running static LCDs! You just shift the data in, and if you provide your own clock <100Khz, it'll take only .1uA! And supports up to 120 pins! And is COG! And you can kill power externally when you don't want to drive stuff. Here is at least one Alibaba supplier that knows about it (Dongguan Team Source Display, and the one I've been talking with, Shenzhen Hexing Optoelectronic), and there are others in the US. https://www.alibaba.com/product-detail/Custom-Size-Lcd-Screen-7-segment_1600309167857.html
     * Hopefully the cost isn't much higher.
 
 ### Driving Scattering Mode LCD
