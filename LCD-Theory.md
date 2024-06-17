@@ -7,13 +7,14 @@ A tradeoff of number of things:
   * How big of a blob is needed to block a particular bright spot that is right at the intersection of, say, 4 pixels
   * Smoothness of the display (shouldn't look too pixely)
   * Density required in different regions of the lens. Want smaller for far distances vs. can be larger when close up (cars moving quickly) and sides and sky. However, exploiting this one requires mechanical IPD and vertical alignment so the eye is centered in the same area *across users*, so might not be able to take advantage of this much since IPD variation is a thing and glasses can have different shapes.
+  * How much light is let through (not a big issue) and refracted (see below) from ITO gaps. My 120X120 ronboe LCD is pretty ok, but could be better.
 
 In my experimenting today (Jan 14 2024) based on the existing Ronboe LCD I have, I think even up to 2mm is ok visually.
 
 # Clarity
 I don't *want* high res TFT screen, as it introduces visual artifacts like repeated prism thing and sorta astigmatism. I want a low resolution TFT screen to address this, which starts at a million dollars easy. So...go with FSTN for now, with maybe active addressing scheme if it helps / is necessary (since low information content).
 
-## Refractive Error
+## Refraction 
 A related phenomena is the shape of the pixel. If you have a square pixel with horizontal and vertical lines for the "gaps" (I'm not entirely sure why these gaps are needed), then you will get astigmatism looking patterns. If you rotate them 45 degrees, then it looks like this:
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/30a8f027-9a8c-47b7-9c31-a2c14584c2ac)
 . End result is we want to avoid the lines if possible, but if not, then we want them to be at diagonals so it obstructs as little of our vision as possible (and not horizontal lines). Hence a hexagon! (vertical and both diagonal lines, but no horizontal lines, which would come from vertical lines on the pixels). Plus it looks cool/unique and takes the least amount of "line" space.
@@ -60,6 +61,9 @@ Great basic diagram from New Vision Display:
 https://www.newvisiondisplay.com/multiplex-addressing/
 
 Really just need shift registers in the end. Which the CH32V003 and similar are really cheap for that!
+  * Cheap microcontroller like CH32V003 or PY32F* are $.20 and work, but have 6uA off current best case. Could put onto flexible pcb connector.
+  * Just found a potentially better option though, the ML1001 and ML2002 are COG that are designed for running static LCDs! You just shift the data in, and if you provide your own clock <100Khz, it'll take only .1uA! And supports up to 120 pins! And is COG! And you can kill power externally when you don't want to drive stuff. Here is at least one Alibaba supplier that knows about it (Dongguan Team Source Display), and there are others in the US. https://www.alibaba.com/product-detail/Custom-Size-Lcd-Screen-7-segment_1600309167857.html
+    * Hopefully the cost isn't much higher.
 
 ### Driving Scattering Mode LCD
 THIS ISN'T IMPORTANT RIGHT NOW!! But it's interesting...
