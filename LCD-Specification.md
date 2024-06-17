@@ -14,6 +14,7 @@
 | Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term for impact resistance|
 | Tolerance | ± 0.20mm |
 | Connector | ~.3mm, FFC probably, quite short. I don't think it needs FPC, and zebra elastomer strip disallows bending, which will happen in this form factor. Standard pinouts and voltages are fine |
+| Voltage | Nominally 3.3V, but I think ideally lower so I can still do good on a low battery without boosting |
 
 
 ![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f1dfbe25-e709-439e-987a-d9bef47478ed)
