@@ -11,7 +11,7 @@
 | Storage Temp | -30C - 80C |
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through). High transparency |
-| Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term |
+| Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term for impact resistance|
 | Tolerance | ± 0.20mm |
 | Connector | ~.3mm, FFC probably, quite short. I don't think it needs FPC, and zebra elastomer strip disallows bending, which will happen in this form factor. Standard pinouts and voltages are fine |
 
