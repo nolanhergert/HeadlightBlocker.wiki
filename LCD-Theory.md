@@ -17,7 +17,8 @@ I don't *want* high res TFT screen, as it introduces visual artifacts like repea
 ## Refraction 
 A related phenomena is the shape of the pixel. If you have a square pixel with horizontal and vertical lines for the "gaps" (I'm not entirely sure why these gaps are needed), then you will get astigmatism looking patterns. If you rotate them 45 degrees, then it looks like this:
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/30a8f027-9a8c-47b7-9c31-a2c14584c2ac)
-. End result is we want to avoid the lines if possible, but if not, then we want them to be at diagonals so it obstructs as little of our vision as possible (and not horizontal lines). Hence a hexagon! (vertical and both diagonal lines, but no horizontal lines, which would come from vertical lines on the pixels). Plus it looks cool/unique and takes the least amount of "line" space.
+. End result is we want to avoid the lines if possible, but if not, then we want them to be at diagonals so it obstructs as little of our vision as possible (and not horizontal lines). Hence a hexagon! (vertical and both diagonal lines, but no horizontal lines, which would come from vertical lines on the pixels). Plus it looks cool/unique and takes the least amount of "line" space, so there's technically less refraction too.
+* June 2024 Nolan: I'm not sure I agree with horizontal lines being that bad. Vertical line sounds bad though. Which should I try to get rid of?
 
 # Light Blocking Ability
 
@@ -54,18 +55,28 @@ Other things that are also important:
   * Polarizer film: I have had some bad film that wasn't very dark. Gotta have good film that goes completely dark when twisted against each other with no color changes. Apparently you can flip the polarizer and get weird color changes.
   * Duty cycle: Want to be as close to static mode (high duty cycle) as possible for maximum darkness. If you go less, then it starts turning off on you. This requires some special sauce if you want a high resolution display still, or you go for a TFT screen.
 
-## Addressing
+# Addressing
 Great basic diagram from New Vision Display:
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/fc8e2789-44e8-4a70-aaa1-b40679e14cb9)
 https://www.newvisiondisplay.com/multiplex-addressing/
 
+Because my information density is pretty low (only a few big blocks), I can get a high resolution display with only a duty cycle for each "rectangle" I draw. So I need basically a static display driver with a large amount of outputs...
+
+### Binary Addressing Technique by Ruckmongathan
+[Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
+  * Very readable paper! However didn't compare the contrast of his results to other methods. It should do much better than standard multiplex algorithms though. 
+  * Able to be driven by simple microcontroller, pretty simple algorithm. Rows can be the same waveforms!
+  * Is just on or off for each pixel, with maybe a grayscale overall. Fine with me actually. 
+
+## Drivers
 Really just need shift registers in the end. Which the CH32V003 and similar are really cheap for that!
   * Cheap microcontroller like CH32V003 or PY32F* are $.20 and work, but have 6uA off current best case. Could put onto flexible pcb connector.
   * Just found a potentially better option though, the ML1001 and ML2002 are COG that are designed for running static LCDs! You just shift the data in, and if you provide your own clock <100Khz, it'll take only .1uA! And supports up to 120 pins! And is COG! And you can kill power externally when you don't want to drive stuff. Here is at least one Alibaba supplier that knows about it (Dongguan Team Source Display, and the one I've been talking with, Shenzhen Hexing Optoelectronic), and there are others in the US. https://www.alibaba.com/product-detail/Custom-Size-Lcd-Screen-7-segment_1600309167857.html
     * <strikethrough>Hopefully the cost isn't much higher.</strikethrough> It's not! Around $1 and around the same setup cost, which is awesome!
+    * Other options from datasheet search: https://www.google.com/search?q=site%3Ahttps%3A%2F%2Fwww.orientdisplay.com%2Fwp-content%2Fuploads%2F+pdf+static. All others are square-ish, much bigger, and don't look to have gold bonding pad. Maybe all designed for COB and wire bonding instead of COG? KS0035, SBN1661G, HD66100F, ST7065C. 
 
-### Driving Scattering Mode LCD
+### Drivers for Scattering Mode LCD
 THIS ISN'T IMPORTANT RIGHT NOW!! But it's interesting...
 Want tiny chips that are shift registers that handle high ish voltages.
   * CD4014 and CD4094 are sorta small (5x5mm) only 8 outputs though, $.30 each.
@@ -85,9 +96,3 @@ Here is one example that is 7X7 mm but drives 36 pins! $10 though. HV5623K7. htt
 
 Could do transistor array, but that requires a bunch of pins to drive them...all cheap QFN: TPL9202 or ULN2803C or CD4000 series. Or G2061Q is mosfet QFN cheap (3 high and 3 low)
 
-
-### Binary Addressing Technique by Ruckmongathan
-[Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
-  * Very readable paper! However didn't compare the contrast of his results to other methods. It should do much better than standard multiplex algorithms though. 
-  * Able to be driven by simple microcontroller, pretty simple algorithm. Rows can be the same waveforms!
-  * Is just on or off for each pixel, with maybe a grayscale overall. Fine with me actually. 
