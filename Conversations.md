@@ -1,7 +1,13 @@
 * Keep it chill. Don't mention the fact that you have an invention already.  "I'm an inventor..."  (more here)
 * "What have you done about it?" Measures hair-on-fire-ness somewhat, although can dig into learned helplessness too.
 
-## Jay L from work
+
+Big 3 scary questions:
+Is it a hair on fire problem? What have they tried to do about it?  Will people actually want it? Pay up to $100 for it?
+Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to installing on windshield)
+Is this the "right" solution?
+
+# Jay L from work
 Commutes in daily from outside of Banks. Mostly countryside driving.
 
 Cars are coming at each other at 120 mph. More interruptions nowadays with a phone or watch buzz with no warning. People can easily turn into your lane slightly.
@@ -22,7 +28,7 @@ Uber and Lyft drivers, policemen, pilots. Policemen especially drive a lot on al
 
 Insurance might be willing to discount if you have them. Or a tracker. 
 
-## Aunt Sarah
+# Aunt Sarah
 First user interview trying to follow "Continuous Discovery Habits", great book!
 
 
