@@ -2,6 +2,25 @@
 * "What have you done about it?" Measures hair-on-fire-ness somewhat, although can dig into learned helplessness too.
 
 ## Jay L from work
+Commutes in daily from outside of Banks. Mostly countryside driving.
+
+Cars are coming at each other at 120 mph. More interruptions nowadays with a phone or watch buzz with no warning. People can easily turn into your lane slightly.
+
+Conditions of roads are not all that great.
+
+Has road rage occasionally. 10 minutes standup routine. Others often have road rage too to him, when he is going 63 in a 55.
+
+Almost blinded while driving at night.
+
+Lack of governance around aftermarket headlights. No enforcement from cops. No legislation right now.
+
+The elderly and his wife have a painful time driving at night. She just avoids it. They saw an ad on tv about night driving glasses (yellow) but didn't look into it more. She just avoids it. 
+
+Making driving at night a bit *nicer* is worth it for a lot of people too. 
+
+Uber and Lyft drivers, policemen, pilots. Policemen especially drive a lot on all roads.
+
+Insurance might be willing to discount if you have them. Or a tracker. 
 
 ## Aunt Sarah
 First user interview trying to follow "Continuous Discovery Habits", great book!
