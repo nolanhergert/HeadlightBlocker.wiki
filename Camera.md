@@ -3,7 +3,7 @@ Maybe OV2640 is still good pricing wise for bare CMOS.
 
 Maybe this one if pricing is good? https://www.pixart.com/products-detail/61/PAS6329LT
 
-## Lens 
+## Pinhole Lens
 I *think* I can get away with a pinhole camera (no lens) as I don't have big light or focus requirements. That reduces a good bit of costs. However...
   * There could be too much blurring on the side of the view
   * To get greater than 90 degree field of view, I need a very thin pinhole. but I am thinking that I will still need a lens. Huaqiangbei lens vendors agree :-)
@@ -15,6 +15,7 @@ I *think* I can get away with a pinhole camera (no lens) as I don't have big lig
 
 ![focallength2](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/5f221599-0851-4495-8282-defef1f6c39f)
 
+  * Richardson Lucy deconvolution would work pretty well, but hopefully overkill for this as it has a bad runtime probably.  https://colab.research.google.com/drive/10uyKOHHd76sWMLA4pzvPKAMPy6P-95jy?usp=sharing
 
 ## Reball
 Use dry solder paste and a stencil. Not too hard to do, and don't need solder balls! https://www.youtube.com/watch?v=IrvnWPoGU5s
