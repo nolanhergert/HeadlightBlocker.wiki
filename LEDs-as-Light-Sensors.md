@@ -8,13 +8,13 @@ If you want to also emit light, then some people add a current limiting resistor
 
 
 
-I'm observing with a red 0805 led:
+I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.0V, although can be higher with aperture.
 | Situation | Time to GPIO toggle |
 | -------- | ------- |
 | Pitch black | 300ms |
 | Pitch black with simulated headlight  | 150ms |
-| Cloudy day inside  | 100ms  |
-| Simulated sun | 17ms |
+| Sunny/cloudy day inside  | 80ms +/- 2ms  |
+| Direct sun | 0.3 ms +/- .01ms |
 
 I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
 
