@@ -1,7 +1,7 @@
 | | |
 |-----|-----|
 | Display Type | LCD, >2" and <3" <br>Likely FSTN or DSTN. <br> Not: TFT (MOQ from Hannstar is 400K for custom size monochrome TFT, there may be display artifacts too) and TN (too low contrast without corrective film) <br> See https://github.com/nolanhergert/HeadlightBlocker/wiki/LCD-Theory |
-| Viewing Direction | 12:00 |
+| Viewing Direction | 6:00, with ~15 degree bias (draw). What is view angle? (range) ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/ea450fc0-f784-4426-954c-5a59c665a0b9) |
 | Display Mode | Transmissive, **normally white** / positive mode|
 | Dot Arrangement / Resolution | "Easy" answer is a graphical display with one pixel per square mm. Probably 10 backplanes and 20 segments. <br> However can optimize portions other than directly ahead gradually down to one pixel per 5 square mm. <br> Trying to balance requirements of density, pin count, pupil distance compensation, and cost. |
 | Module Size | Rectangle/circle for now, >30mm and <60mm viewing dimension on each side. Eventually custom per screen maybe? |
@@ -14,7 +14,7 @@
 | Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term for impact resistance|
 | Tolerance | ± 0.20mm |
 | Connector | ~.3mm, FFC probably, quite short. I don't think it needs FPC, and zebra elastomer strip disallows bending, which will happen in this form factor. Standard pinouts and voltages are fine |
-| Voltage | Nominally 3.3V, but I think ideally lower so I can still do good on a low battery without boosting |
+| Voltage | ~2.7V ideally. > 2.6V. |
 
 
 ![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f1dfbe25-e709-439e-987a-d9bef47478ed)
