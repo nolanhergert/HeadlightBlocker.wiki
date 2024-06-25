@@ -6,14 +6,14 @@
 | Dot Arrangement / Resolution | "Easy" answer is a graphical display with one pixel per square mm. Probably 10 backplanes and 20 segments. <br> However can optimize portions other than directly ahead gradually down to one pixel per 5 square mm. <br> Trying to balance requirements of density, pin count, pupil distance compensation, and cost. |
 | Module Size | Rectangle/circle for now, >30mm and <60mm viewing dimension on each side. Eventually custom per screen maybe? |
 | Color | Monochrome |
-| Driver IC | One that is "smart", otherwise none |
+| Driver IC | ML1001 preferable, ML2002 is possible too |
 | Operating Temp | -10C - 60C |
 | Storage Temp | -30C - 80C |
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through). High transparency |
 | Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term for impact resistance|
 | Tolerance | ± 0.20mm |
-| Connector | ~.3mm, FFC probably, quite short. I don't think it needs FPC, and zebra elastomer strip disallows bending, which will happen in this form factor. Standard pinouts and voltages are fine |
+| Connector | ~.3mm pitch is ideal, but .5mm ok. FFC probably, quite short. I don't think it needs FPC, and zebra elastomer strip disallows bending, which will happen in this form factor. Standard pinouts and voltages are fine |
 | Voltage | ~2.7V ideally. > 2.6V. |
 
 
