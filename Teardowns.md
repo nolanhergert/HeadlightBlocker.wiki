@@ -1,0 +1,5 @@
+# $15 LCD sunglasses
+Turns out they are only running 1/2 duty cycle! I tried running these myself with full power and they had no problems blocking tesla headlights head on. Powerful but dangerous.
+
+Here is RC curve from running current through 20 ohm resistor. Top value corresponds to 5mA and it takes 275us to settle. Tau is 55us
+![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/b3efff3d-446d-4d16-9073-97e3bf190fee)
