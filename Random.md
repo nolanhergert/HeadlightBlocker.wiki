@@ -1,4 +1,4 @@
-# Naming
+# Names
 Eclipse, eyeclipse
 
 iPatch
