@@ -1,3 +1,8 @@
+# Naming
+Eclipse, eyeclipse
+
+iPatch
+
 ## Calibration
 Need to calibrate IPD, vertical position, and prescription strength (curvedness of side view) for each user. https://en.wikipedia.org/wiki/Eyeglass_prescription
 
