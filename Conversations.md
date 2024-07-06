@@ -3,9 +3,10 @@
 
 
 Big 3 scary questions:
-Is it a hair on fire problem? What have they tried to do about it?  Will people actually want it? Pay up to $100 for it?
-Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to installing on windshield)
-Is this the "right" solution?
+  * Is it a hair on fire problem? What have they tried to do about it?
+  * Will people actually want it? Pay up to $100 for it?
+  * Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to other form factors)
+  * Is this the "right" solution?
 
 # Jay L from work
 Commutes in daily from outside of Banks. Mostly countryside driving.
@@ -51,10 +52,10 @@ First user interview trying to follow "Continuous Discovery Habits", great book!
     * Slowing down in the shoulder to make a sorta blind 20mph curve. Very dangerous!
     * Farm equipment: Country songs about being behind them on the freeway. 
   * Her Subaru is a 2014 Outback. Headlights are not even. Choose not to do LEDs because they are too expensive and don't last. She believes LED lights would probably give her more visibility.
-    * However her car is notorious for being very difficult to changing the headlight bulb. Current is pointed down too much and needs expertise to adjust more.
+    * However her car is notorious for being very difficult to changing the headlight bulb. Currently it's pointed down too much and needs expertise to adjust more.
   * Her neighborhood is really dark (no streetlights). She puts the brights on in order to see anything that might come up! 
   * Dense fog in her neighborhood too. Good lights don't help with that.
-  * People in the country get forgotten. We like living there because it is the country! Less busy. Less lighting in the neighborhood. More natural. Very quiet! No light pollution.
+  * People in the country get forgotten. They like living there because it is the country! Less busy. Less lighting in the neighborhood. More natural. Very quiet! No light pollution.
 ### Started talking about solution
   * "That's a huge thing for me! I can't see!" 
     * You can't tell where the oncoming bright car or the car behind it is, because it's so bright. 
