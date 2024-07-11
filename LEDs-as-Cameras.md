@@ -1,4 +1,4 @@
-If you set up your code right, LEDs work as photodiodes. 
+If you set up your code right, LEDs work as photodiodes.
 
 A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
 
@@ -9,17 +9,17 @@ If you want to also emit light, then some people add a current limiting resistor
 
 
 I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.0V, although can be higher with aperture.
-| Situation | Time to GPIO toggle |
-| -------- | ------- |
-| Pitch black | 250ms +/- .5ms |
-| Pitch black with simulated headlight  | 150ms |
-| Sunny/cloudy day inside  | 80ms +/- 2ms  |
-| Direct sun | 0.3 ms +/- .01ms |
+| Situation | Lux | Time to GPIO toggle |
+| -------- | ----- | ------- |
+| Pitch black | .0001 | 250ms +/- .5ms |
+| Pitch black with simulated headlight  | ?? | 150ms |
+| Sunny/cloudy day inside  | 30 | 80ms +/- 2ms  |
+| Direct sun | 100000 | 0.3 ms +/- .01ms |
 
 I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
 
 # Detecting rotation / position change of point light source
-The use case is to continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change. 
+The use case is to continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change.
 
 It is theoretically possible to do this by having surface variations on the LED lens, which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
 
