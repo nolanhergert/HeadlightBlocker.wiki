@@ -1,5 +1,7 @@
 # Sunglasses design and testing
-Awesome video introducing Oakley and their design and tests: https://www.youtube.com/watch?v=FiIaaMM8rms
+Awesome video introducing Oakley and their design and test requirements: 
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/FiIaaMM8rms/0.jpg)](http://www.youtube.com/watch?v=FiIaaMM8rms "Oakley tour")
 
 # Names
 Eclipse, eyeclipse
