@@ -3,6 +3,18 @@ Maybe OV2640 is still good pricing wise for bare CMOS.
 
 Maybe this one if pricing is good? https://www.pixart.com/products-detail/61/PAS6329LT
 
+I have no clue on pricing. Others that might be low cost:
+
+| Camera  | GC0308 | OV7675 | Endoscope (fds) |
+|------------|-------------|----|----|
+| Cost  | ?? | ?? | ?? |
+| Size  | 3x2 mm  | 3x3 mm | 1x1mm |
+| Standby current | 10 uA | 20 uA | ?? |
+| Wakeup time | ?? | ?? | ?? |
+| Link | | | |
+
+  * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html
+
 ## Pinhole Lens
 I *think* I can get away with a pinhole camera (no lens) as I don't have big light or focus requirements. That reduces a good bit of costs. However...
   * There could be too much blurring on the side of the view
@@ -19,9 +31,9 @@ I *think* I can get away with a pinhole camera (no lens) as I don't have big lig
 
 ## Reball
 Use dry solder paste and a stencil. Not too hard to do, and don't need solder balls! https://www.youtube.com/watch?v=IrvnWPoGU5s
-  * Also tape chip onto back of stencil so it can't deform easily. 
+  * Also tape chip onto back of stencil so it can't deform easily.
 
-## Motion sensing 
+## Motion sensing
 Use an LED in reverse polarity or forward polarity? I have notes and tests somewhere on this based on the Mitsubishi paper and the arduino sensor project (red is a decent color to use)
 
 Scratch surface of LED once (up down once and left right once) in order to get alternating clear and scratched (diffused) lens that would hopefully give alternating amounts of light to led surface?
