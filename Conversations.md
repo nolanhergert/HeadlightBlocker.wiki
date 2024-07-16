@@ -8,6 +8,115 @@ Big 3 scary questions:
   * Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to other form factors)
   * Is this the "right" solution?
 
+# Jason Z from Virtual Visor
+Contacted him over linkedin.
+
+Glasses, the buyer is frequent drivers and inconvenience/safety. Visor the buyer is car companies
+
+The market, form factor
+They looked at a lot of different form factors, started with visor, ended with visor.
+
+Primarily because Bosch is an automotive company. There were established customers.
+
+Didn't like glasses:
+  * Some existing intellectual property (patents)
+  * Existing company dyneye
+  * Failure mode, person is blinded (assuming negative mode for VA). ISO 26262 covers these failure cases.
+  * If not for a driving accessory, then it's fine.
+
+Driver specific market studies
+  * Showed proportional interest to how much you are on the road. Uber driver, commercial,
+  * Very strong interest from pretty wide section of demographics. Shorter individuals especially, visor doesn't help them
+
+Meta's smart glasses:
+  * Form factor looks like a regular pair of glasses, they are successful because of that
+  * Light enough and power efficient enough
+
+Market size:
+  * Can't map onto people happy with existing sunglasses, that would be an over estimate. What reason would they have to switch?
+
+ISO 26262 standards:
+  * Severity * likelihood = factor.
+  * How easily can the user adapt to the situation?
+  * Runaway engine on vehicle, very severe. But user can overcome engine torque by stomping on the brakes.
+  * Work around for glasses, Take glasses off, press button, etc
+  * They evaluated PNLC, but found the most opaqie state was not enough. They set Visor default as opaque.
+  * failure states
+  * -- No power. Default to clear lens with uv protection is probably fine.
+  * -- Firmware bug. Is it possible to have the LCD be in an unsafe state? (All black while at daytime/nighttime) Need to prove/show.
+
+
+Public prototype was passive LCD, but they also investigated vertically aligned LCD.
+
+As soon as people had a prototype, people would instinctively stare at the sun (ooh cool solar eclipse!!!) and it'd be a problem since it wasn't dark enough to be safe. Needed it dark, so pursued VA instead.
+
+A lot of people were interested in night-time use case. Were never able to get a solution for that. Tradeoff of transparency vs max darkness, with different demands for day and night.
+
+Hot swappable polarizers could be an option.
+
+Orientation and distance alignment of polarizer is important. Need to test more.
+
+If you measure the optical transmittance, nits of brightness, will see nonlinear responses based on driver characteristics. Important to have configurability on how you drive it.
+
+Hexagon pixels:
+  * When you have two dimensions (rectangular pixels) the amount of change to go diagonal looks more jarring. Hexagons give you more flexibility in dimensions, 3 instead of 2. But not strictly necessary, made graphics more difficult.
+  * Was good algorithm for non-straight-line edge
+  * Would go for smaller pixels much more than hexagonal pixels
+
+Definitely not multiplexed:
+  * Direct drive to each pixel!!!
+  * Tradeoff between thickness of traces and how many traces you have and the space they take up
+
+Decisions were centered around eye safety. As dark as possible.
+
+Was at Bosch for a long time, 18 years. Contacted by recruiter at Meta. Had a history of AR things. Timing worked out just right, in between projects at Bosch. At a point in career where he didn't have more upward mobility at Bosch.
+His recruiter ended up leaving. Big delay before getting contacted again.
+6 interviews over a period of a month, then technical test.
+Accepted, there are 6 different teams interested. So more interviews, took 6 months in
+
+His team is centered in Burlingame in SF. Almost two years. Layoffs started 3-4 months after he joined. AR was deemed a growth area.
+
+Would definitely choose Meta 9/10 times. Bosch is extremely stable, waterfall, requirements, but also:
+  * They were experimenting a lot with intrapreneurship. Innovation framework, entrepreneur boot camp. Really gravitated towards that. Before that he was really technical engineer.
+  * Entrepreneurship gives you a different way of viewing things. Like the matrix.
+  * I can help the customer!
+  * 99% of the time these intrapreneurship projects will get squashed / treated like a virus. Even if promising, you need money to grow and properly fund things, and the executive making budget decisions for the org is much more inclined to support existing people than to spend more of his budget on something unproven.
+  * Much much more capability in manufacturing, since they continue to supply a lot of parts.
+
+Nothing is happening with Bosch's patents right now.
+
+Meta is much more technically focused. Engineers are in the trenches and making implementation decisions too
+
+Paid a lot of money at Meta. 400K vs 125K from what I can tell.
+
+First season of "masters of scale", Reid Hoffman. One of the podcast series that he really enjoyed. Talks about the very early steps that they went through and their rules of thumb. Really related to the stories.
+
+Zero to One, another good book.
+
+Can bring on a cofounder, who is more familiar with the business side of things.
+
+Could go into YCombinator. Might have better luck as a first company, because glasses are very much a fashion item.
+
+Putting on VC hat:
+  * Not expensive to build prototype
+  * Things that need to happen to get sales:
+    * If you're sharp on who your customer is and what value you are creating value for them.
+    * Really zoom in and verify you have first customers, and then expand to other markets later
+    * The more you sell, the fixed costs can be amortize more
+  * Uber driver could be less concerned about style and more about design. Customize the first ones for the target market.
+
+Virtual Visor:
+  * Prototype LCDs were inexpensive
+  * Designed everything within their team
+  * Manufacturing, they were getting their hands dirty
+  * When it comes to manufacturing, they have costs
+
+How money money to go to production?
+  * Do as realistic of a simulation as you possibly can of a kickstarter and costs. Where does time go,
+  * He hasn't been through it himself
+
+Cap the downside risk with a high minimum number of orders.
+
 # Jay L from work
 Commutes in daily from outside of Banks. Mostly countryside driving.
 
@@ -21,25 +130,25 @@ Almost blinded while driving at night.
 
 Lack of governance around aftermarket headlights. No enforcement from cops. No legislation right now.
 
-The elderly and his wife have a painful time driving at night. She just avoids it. They saw an ad on tv about night driving glasses (yellow) but didn't look into it more. She just avoids it. 
+The elderly and his wife have a painful time driving at night. She just avoids it. They saw an ad on tv about night driving glasses (yellow) but didn't look into it more. She just avoids it.
 
-Making driving at night a bit *nicer* is worth it for a lot of people too. 
+Making driving at night a bit *nicer* is worth it for a lot of people too.
 
 Uber and Lyft drivers, policemen, pilots. Policemen especially drive a lot on all roads.
 
-Insurance might be willing to discount if you have them. Or a tracker. 
+Insurance might be willing to discount if you have them. Or a tracker.
 
 # Aunt Sarah
 First user interview trying to follow "Continuous Discovery Habits", great book!
 
 
-  * Lane keep assist is really nice to have. 
+  * Lane keep assist is really nice to have.
   * Start at dusk, becomes very dark very fast in the country.
   * Sarah is sleepy too, busy.
-  * Headlights are very important for seeing farm animals. Critters can come out at any point around me. 
-  * Headlights in your eyes and you're trying to stay in your lane! It's very difficult to see your lane. Have to look down at the lane, lots of things. 
+  * Headlights are very important for seeing farm animals. Critters can come out at any point around me.
+  * Headlights in your eyes and you're trying to stay in your lane! It's very difficult to see your lane. Have to look down at the lane, lots of things.
   * Not sure how lane keep assist is going to work when it's snowy. Snow reflects more light so it's not as dark at night.
-  * If someone is in your lane, there is nowhere to go. Safety wise. 
+  * If someone is in your lane, there is nowhere to go. Safety wise.
   * Reflecting surfaces, giving you feedback of where you are in your lane. Super important. Rain doesn't help the situation either.
   * "I'm ready for self-driving cars". On her car she sets "eyesight" adaptive cruise control, just need to steer.
     * She never relies on it totally.
@@ -48,23 +157,23 @@ First user interview trying to follow "Continuous Discovery Habits", great book!
     * It does have the ability to be closer/further back, she just had it closer for some reason <unknown to me>. There are 3 distances, sufficiently far back.
     * The distances on the van are different. Also 3.
   * It's hard to stay focused for that long of a drive. It's even harder as you get older.
-  * Country driving, detecting things further out is super important. Left hand exit. 
+  * Country driving, detecting things further out is super important. Left hand exit.
     * Slowing down in the shoulder to make a sorta blind 20mph curve. Very dangerous!
-    * Farm equipment: Country songs about being behind them on the freeway. 
+    * Farm equipment: Country songs about being behind them on the freeway.
   * Her Subaru is a 2014 Outback. Headlights are not even. Choose not to do LEDs because they are too expensive and don't last. She believes LED lights would probably give her more visibility.
     * However her car is notorious for being very difficult to changing the headlight bulb. Currently it's pointed down too much and needs expertise to adjust more.
-  * Her neighborhood is really dark (no streetlights). She puts the brights on in order to see anything that might come up! 
+  * Her neighborhood is really dark (no streetlights). She puts the brights on in order to see anything that might come up!
   * Dense fog in her neighborhood too. Good lights don't help with that.
   * People in the country get forgotten. They like living there because it is the country! Less busy. Less lighting in the neighborhood. More natural. Very quiet! No light pollution.
 ### Started talking about solution
-  * "That's a huge thing for me! I can't see!" 
-    * You can't tell where the oncoming bright car or the car behind it is, because it's so bright. 
+  * "That's a huge thing for me! I can't see!"
+    * You can't tell where the oncoming bright car or the car behind it is, because it's so bright.
   * The plastic on her 2007 Honda Pilot headlights aged and made her visibility much worse.
   * She would prefer a windshield type device, $200 is too cheap. $400 - $500. It would need to have good reviews and be reliable.
   * If it's helpful, she could get used to wearing them on eyes, she already wears sunglasses during the day!
     * As she gets older, her eyes are more sensitive to the bright sun and even cloudy days.
-  
-  
+
+
   Next interview:
   * Focus on pain points of driving overall. Can be daytime or nighttime.
 
@@ -94,7 +203,7 @@ https://www.emmicroelectronic.com/product/flexible-plastic-lcd/flexible-plastic-
 
 Basically, is it able to be optically transparent?
 
-## Bob 
+## Bob
 Asked about this fancy tech they have that has 85% transmissibility. Turns out they can't do displays, but they will do the normal stuff custom!
 http://www.liquidcrystaltechnologies.com/Tech_Support/OAS_Cell.htm
 
@@ -104,7 +213,7 @@ Make domains and pyramids
 
 TN or might need an STN (super twisted nematic).
 Can do pixelated shutter, chip on glass.
-The more you multiplex you give up contrast. 
+The more you multiplex you give up contrast.
 30mm x 30mm, 64 x 64. Comes with flex circuit and zif connector.
 Did 2" x 2" prototype for university.
 $5K-6K to tool up samples.
@@ -146,7 +255,7 @@ Hardware: Have to actually manufacture, ship, has to feel right. Lots of things 
 
 Took Mark Rober's course online. 3 prototypes in 4 weeks.
   * He tends to think in his head vs doing a prototype. So runs out of "making the thing" steam easily.
- 
+
 Investors are going to want to know the product market fit. Is this all "worth it" in the end. They don't know your technical hurdles, don't care about them really.
 
 One-person shop in Rochester designed and made the PCB.
@@ -154,7 +263,7 @@ One-person shop in Rochester designed and made the PCB.
 Liquid crystals are like pencils, they align with an electric field, but otherwise go back to a standard orientation / lay down. There are transparent electrodes that you can coat the glass with to get the electric field to each pixel.
   * A passive display does a scanning (one pixel at a time). Suffers from cross talk.
   * An active matrix display puts a few more layers on the glass, and builds a few transistors *at each pixel*. More complicated.
- 
+
 Calculator displays are passive. Don't have nearly the same contrast ratio.
 LCD screens
 
@@ -172,8 +281,8 @@ Don't assume you have to do everything yourself. There are companies out there t
 Best to have 3:1 voltage difference between dark and light pixels.
 
 *Why did they use ski goggles for dynamic mode / nighttime??! Did they know about scattering close up?*
-  * They were looking into a cylindrical type display for the army, and it was a convenient housing for the lens and the 3 square inch PCB they needed. 
-  * He appreciated my description of why a blocking medium really close to the eye would block too much of FOV. 
+  * They were looking into a cylindrical type display for the army, and it was a convenient housing for the lens and the 3 square inch PCB they needed.
+  * He appreciated my description of why a blocking medium really close to the eye would block too much of FOV.
   * However, he didn't have a problem with sunglasses lens distance for nighttime driving.
 
 #### TFT
