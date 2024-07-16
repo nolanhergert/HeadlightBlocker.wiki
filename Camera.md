@@ -5,14 +5,18 @@ Maybe this one if pricing is good? https://www.pixart.com/products-detail/61/PAS
 
 I have no clue on pricing. Others that might be low cost:
 
-| Camera  | GC0308 | OV7675 | Endoscope cam |
+| Camera  | GC0308 | OV7675 | Endoscope cam (OV6920) |
 |------------|-------------|----|----|
 | Cost  | ?? | ?? | ?? |
 | Size  | 3x2 mm  | 3x3 mm | 1x1mm |
 | Standby current | 10 uA | 20 uA | ?? |
 | Wakeup time | ?? | ?? | ?? |
+| Interface | | | | NTSC, annoying potentially? |
 
   * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html (7.5mm connector, half size I think!)
+
+Depending on how much time/power it takes to take a picture and sleep again, there's a small chance that LEDs as motion sensors aren't necessary!
+
 
 ## Pinhole Lens
 I *think* I can get away with a pinhole camera (no lens) as I don't have big light or focus requirements. That reduces a good bit of costs. However...
