@@ -5,15 +5,14 @@ Maybe this one if pricing is good? https://www.pixart.com/products-detail/61/PAS
 
 I have no clue on pricing. Others that might be low cost:
 
-| Camera  | GC0308 | OV7675 | Endoscope (fds) |
+| Camera  | GC0308 | OV7675 | Endoscope cam |
 |------------|-------------|----|----|
 | Cost  | ?? | ?? | ?? |
 | Size  | 3x2 mm  | 3x3 mm | 1x1mm |
 | Standby current | 10 uA | 20 uA | ?? |
 | Wakeup time | ?? | ?? | ?? |
-| Link | | | |
 
-  * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html
+  * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html (7.5mm connector, half size I think!)
 
 ## Pinhole Lens
 I *think* I can get away with a pinhole camera (no lens) as I don't have big light or focus requirements. That reduces a good bit of costs. However...
