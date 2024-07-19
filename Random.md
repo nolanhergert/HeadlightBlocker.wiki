@@ -4,6 +4,7 @@ Turns out it's kind of important when you want to do this sort of stuff! Especia
 Pupil is a little easier to parse in infrared.
 
 Black 962 Perspex is the black form of acrylic that is transparent to infrared. Used for TV remotes and stuff like that. Also usable is color filters for lights and probably black garbage bags?
+  * Here is some sourceable stuff too: https://www.eplastics.com/plexiglass/acrylic-sheets/ir-transmitting
 
 # Sunglasses design and testing
 Awesome video introducing Oakley and their design and test requirements: 
