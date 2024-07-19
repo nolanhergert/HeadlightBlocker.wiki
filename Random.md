@@ -1,3 +1,10 @@
+# Eye Tracking
+Turns out it's kind of important when you want to do this sort of stuff! Especially with glasses close to eye.
+
+Pupil is a little easier to parse in infrared.
+
+Black 962 Perspex is the black form of acrylic that is transparent to infrared. Used for TV remotes and stuff like that. Also usable is color filters for lights and probably black garbage bags?
+
 # Sunglasses design and testing
 Awesome video introducing Oakley and their design and test requirements: 
 
