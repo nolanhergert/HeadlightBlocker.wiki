@@ -1,6 +1,5 @@
-
-
 # Glare
+For me the main weird thing about glare is that your pupil/brain doesn't shrink to get rid of the pain! It's like it's just averaging over the entire FOV and the painfully bright light is only 255/255. On the opposite side of things, my phone camera auto-exposure algorithm is only doing center-weighted or something dumb like that and constantly changing all levels.
 
 *Very* detailed analysis from 2001. Unfortunately most of the authors have died :/ [HeadlightGlare.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13469667/HeadlightGlare.pdf)
 
