@@ -44,14 +44,17 @@ DSTN (Double STN): One way to compensate for this is to add another liquid cryst
 
 
 
-FSTN (Film STN) instead adds a film to do this birefringence correction. It's not quite perfect but cheaper! Not sure if I need a 2nd film or not and how that would affect transparency.
+### FSTN
+
+(Film STN) instead adds a film to do this birefringence correction. It's not quite perfect but cheaper! Not sure if I need a 2nd film or not and how that would affect transparency.
 
 https://github.com/nolanhergert/HeadlightBlocker/assets/377502/1592ed03-2c4c-41c0-8665-acad14dc87c2
 
 
 WVTN (Wide View Twisted Nematic) might be an option too if I want more grayscale without duty cycling the display?
 
-VA (vertically aligned):
+### VA
+ (vertically aligned):
   * Only comes in default dark, which is:
     * Not great if you don't have a robust electrical connection. But that'd be bad anyways
     * Requires itself to be always on. But during the daytime, a number of people want sunglasses anyways. So might be the same situation for FSTN
