@@ -54,7 +54,7 @@ https://github.com/nolanhergert/HeadlightBlocker/assets/377502/1592ed03-2c4c-41c
 WVTN (Wide View Twisted Nematic) might be an option too if I want more grayscale without duty cycling the display?
 
 ### VA
- (vertically aligned):
+ (vertically aligned, vertical alignment):
   * Only comes in default dark, which is:
     * Not great if you don't have a robust electrical connection. But that'd be bad anyways
     * Requires itself to be always on. But during the daytime, a number of people want sunglasses anyways. So might be the same situation for FSTN
@@ -62,7 +62,7 @@ WVTN (Wide View Twisted Nematic) might be an option too if I want more grayscale
     * Looks kinda funny when off. Scary even.
   * However, it is another order of magnitude of darkness compared to FSTN, which is great for sun. People would love that.
   * Should be uniform darkness too, compared to weird FSTN bands that I am seeing.
-  * Not sure on pricing or power draw compared to FSTN. 
+  * Not sure on pricing, power draw, or transparency relative to FSTN
 
 Other things that are also important:
   * Polarizer film: I have had some bad film that wasn't very dark. Gotta have good film that goes completely dark when twisted against each other with no color changes. Apparently you can flip the polarizer and get weird color changes.
