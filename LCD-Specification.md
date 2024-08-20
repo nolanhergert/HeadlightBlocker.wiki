@@ -1,6 +1,6 @@
 | | |
 |-----|-----|
-| Display Type | LCD, >2" and <3" <br>Likely FSTN or DSTN. <br> Not: TFT (MOQ from Hannstar is 400K for custom size monochrome TFT, there may be display artifacts too) and TN (too low contrast without corrective film) <br> See https://github.com/nolanhergert/HeadlightBlocker/wiki/LCD-Theory |
+| Display Type | LCD, >2" and <3" <br>Likely FSTN or DSTN, but maybe IBN/VA (vertical alignment) mode for darker darks. <br> Not: TFT (MOQ from Hannstar is 400K for custom size monochrome TFT, there may be display artifacts too) and TN (too low contrast without corrective film) <br> See https://github.com/nolanhergert/HeadlightBlocker/wiki/LCD-Theory |
 | Viewing Direction | 6:00, with ~15 degree bias (draw). What is view angle? (range) ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/ea450fc0-f784-4426-954c-5a59c665a0b9) |
 | Display Mode | Transmissive, **normally white** / positive mode|
 | Dot Arrangement / Resolution | "Easy" answer is a graphical display with one pixel per square mm. Probably 10 backplanes and 20 segments. <br> However can optimize portions other than directly ahead gradually down to one pixel per 5 square mm. <br> Trying to balance requirements of density, pin count, pupil distance compensation, and cost. |
