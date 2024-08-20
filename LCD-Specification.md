@@ -14,7 +14,8 @@
 | Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term for impact resistance|
 | Tolerance | ± 0.20mm |
 | Connector | ~.3mm pitch is ideal, but .5mm ok. FFC probably, quite short. I don't think it needs FPC, and zebra elastomer strip disallows bending, which will happen in this form factor. Standard pinouts and voltages are fine |
-| Voltage | ~2.7V ideally. > 2.6V. |
+| Voltage | ~2.7V ideally. > 2.6V. So you can run lic down to bottom without boosting. Any disadvantages to this voltage? |
+| Polarizer | Standard polarizer. TODO: Confirm desired polarizer orientation on back and front before and after flipping horizontally when looking at other lcd screens and reflective glare **and viewing angle / direction**. On your glasses the blocking flipped vertically when you flipped the lens horizontally. I bet that I can have ITO pattern the same on left and right, but need to tweak polarizer orientation between left and right. Need to confirm
 
 
 ![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f1dfbe25-e709-439e-987a-d9bef47478ed)
