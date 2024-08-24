@@ -171,7 +171,7 @@ First user interview trying to follow "Continuous Discovery Habits", great book!
   * The plastic on her 2007 Honda Pilot headlights aged and made her visibility much worse.
   * She would prefer a windshield type device, $200 is too cheap. $400 - $500. It would need to have good reviews and be reliable.
   * If it's helpful, she could get used to wearing them on eyes, she already wears sunglasses during the day!
-    * As she gets older, her eyes are more sensitive to the bright sun and even cloudy days.
+    * As she gets older, her eyes are more sensitive to the bright sun and even cloudy days. However overcast days are fine.
 
 
   Next interview:
