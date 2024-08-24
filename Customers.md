@@ -11,11 +11,8 @@ Would pay $99-$199 for fancy LCD glasses that safely eliminate glare from the su
 
 
 ## Screen Door Pretotype
-https://www.reddit.com/r/fuckyourheadlights/
-  * They are pretty opinionated (rightly) that the only way to change is with regulation (even with adaptive matrix headlights). However, they might be open to discussion about alternative solutions...
-    * All content here may be subject to future modification. If you'd like to suggest a change or addition, get in contact via the 'message the mods' button on the subreddit (or post a discussion thread about it.)
 
-### Google Ads
+## Google Ads
 One option to efficiently find the folks looking to solve this problem by doing some google ads...
 
 Google Ads -> Page -> Pre-sale / sale (with various options? but not too many)
@@ -25,5 +22,14 @@ Google Ads -> Page -> Pre-sale / sale (with various options? but not too many)
   * Website: (needs to be short and to the point, it's much easier to update and a/b test than youtube)
     * Do your **sun**glasses suck? <scroll down, hopefully people figure it out? Or just ... more obvious>
     * Meet eyeclipse. <fade in from top to cover glare> The total solution for glare. <have javascript move around sun, which adjusts square?>
-    * Pre-order? Buy now button. Need skin in the game. Alberto probably has opinions.
+    * Pre-order? Buy now button. Need skin in the game. Alberto probably has opinions. Reread section in book on screen door.
     * Custom domain on Github pages: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site. Can probably do a POST request to do auto a/b testing. Add google analytics too, maybe a modal popup on leaving?
+
+
+
+
+## Probably not
+
+https://www.reddit.com/r/fuckyourheadlights/
+  * They are pretty opinionated (rightly) that the only way to change is with regulation (even with adaptive matrix headlights). However, they might be open to discussion about alternative solutions...
+    * All content here may be subject to future modification. If you'd like to suggest a change or addition, get in contact via the 'message the mods' button on the subreddit (or post a discussion thread about it.)
