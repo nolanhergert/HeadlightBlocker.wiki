@@ -1,9 +1,29 @@
 Primarily, how to validate that you have customers willing to pay and your solution works for their problem. Pretotype.
 
+It's tricky to find someone off the street that has this problem (annoyed with daytime or nighttime glare and will pay money to fix it). I would prefer to talk in person, but need a natural funnel. Does Alberto have ideas? 
+
+# XYZ Hypothesis
+At least 1% 
+
+Of frequent users of sunglasses / night driving glasses
+
+Would pay $99-$199 for fancy LCD glasses that safely eliminate glare from the sun and bright headlights.
+
+
 ## Screen Door Pretotype
 https://www.reddit.com/r/fuckyourheadlights/
-  * They are pretty opinionated (rightly) that the only way to change is with regulation (even with adaptive matrix headlights). However, they might be open to discussion about alternative soltuions...
+  * They are pretty opinionated (rightly) that the only way to change is with regulation (even with adaptive matrix headlights). However, they might be open to discussion about alternative solutions...
     * All content here may be subject to future modification. If you'd like to suggest a change or addition, get in contact via the 'message the mods' button on the subreddit (or post a discussion thread about it.)
 
+### Google Ads
+One option to efficiently find the folks looking to solve this problem by doing some google ads...
 
-Google Ads
+Google Ads -> Page -> Pre-sale / sale (with various options? but not too many)
+
+
+  * Ad image shows clip on format factor with blocking square and motion blur behind it. Maybe with logo of eclipse? Eyeclipse "smart glasses"? $199.
+  * Website: (needs to be short and to the point, it's much easier to update and a/b test than youtube)
+    * Do your **sun**glasses suck? <scroll down, hopefully people figure it out? Or just ... more obvious>
+    * Meet eyeclipse. <fade in from top to cover glare> The total solution for glare. <have javascript move around sun, which adjusts square?>
+    * Pre-order? Buy now button. Need skin in the game. Alberto probably has opinions.
+    * Custom domain on Github pages: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site. Can probably do a POST request to do auto a/b testing. Add google analytics too, maybe a modal popup on leaving?
