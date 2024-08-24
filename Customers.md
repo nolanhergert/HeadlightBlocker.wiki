@@ -12,8 +12,17 @@ Would pay $99-$199 for fancy LCD glasses that safely eliminate glare from the su
 
 ## Screen Door Pretotype
 
-## Google Ads
+### Google Ads
 One option to efficiently find the folks looking to solve this problem by doing some google ads...
+
+#### xyz hypothesis 1
+
+At least 5%
+
+Of clickers on an image Google Ad for keywords of “night driving glasses” (10K-100K monthly searchers) (or similar keywords) 
+
+Would convert through to clicking a “buy now” link and providing an email. Maybe a pre-order, want skin in the game too.
+
 
 Google Ads -> Page -> Pre-sale / sale (with various options? but not too many)
 
