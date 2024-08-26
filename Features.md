@@ -1,0 +1,2 @@
+
+Can have "shades" algorithm, where you set the default outdoor tint level. It's not really for brightness purposes though, but rather for others to not see your eyes. Also transition algorithm, where fast changes of overall brightness are adjusted quickly, and slowly adapts your pupils. "No eye pain" or something
