@@ -9,6 +9,11 @@ Big 3 scary questions:
   * Is this the "right" solution?
 
 # Jason Z from Virtual Visor
+## Follow-up Q's
+  * Does he remember the spec for lux level and eye damage? (chemical or thermal). Can find with more googling / reading of eyeVR too.
+
+
+## Conversation
 Contacted him over linkedin.
 
 Glasses, the buyer is frequent drivers and inconvenience/safety. Visor the buyer is car companies
