@@ -7,8 +7,8 @@ At least 1%
 
 Of frequent users of sunglasses / night driving glasses
 
-Would pay $99-$199 for fancy LCD glasses that safely eliminate glare from the sun and bright headlights.
-
+Would pay $199 for fancy LCD glasses that safely eliminate glare from the sun and bright headlights.
+  * $199, because it's easy in the pretotype to get feedback "it's too expensive" but not "it's too cheap"
 
 ## Screen Door Pretotype
 
