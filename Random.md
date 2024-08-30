@@ -1,3 +1,10 @@
+# Time Tracking
+Estimated 100 (double it to 200) hours to get to next prototype. Let's keep track of it!
+
+| Month    | Time | Topic |
+| -------- | ------- | ------- |
+| Wed, Aug 28 | 3 hours | LCD ITO calculations |
+
 # Sunglasses design and testing
 Awesome video introducing Oakley and their design and test requirements: 
 
