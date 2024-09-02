@@ -2,6 +2,8 @@
   * Virtual Visor. Team at Bosch that is doing/did much the same, just on a visor.
   * Dyneye, ran by Chris Mullin. Burned through close to a million dollars (https://www.sbir.gov/sbc/dynamic-eye-inc). Went under but website is still up. https://www.dyneye.com/. Good conversations with him over in conversations.
 
+## Single pane glasses
+  * Wicue / Chamelo. https://www.chamelo.com/pages/innovation. Hilarious animations (in the context of it not being quite the right solution), but it works for a lot of people I think.
 
 # $15 LCD sunglasses
 Turns out they are only running 1/2 duty cycle! I tried running these myself with full power and they had no problems blocking tesla headlights head on. Powerful but dangerous.
