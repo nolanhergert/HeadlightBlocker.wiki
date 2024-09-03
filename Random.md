@@ -4,6 +4,8 @@ Estimated 100 (double it to 200) hours to get to next prototype. Let's keep trac
 | Month    | Time | Topic |
 | -------- | ------- | ------- |
 | Wed, Aug 28 | 3 hours | LCD ITO thickness and trace width calculations |
+| Mon, Sep 1 | 1 hour | Kicad initial mockup |
+| Tue, Sep 2 | 2 hours | Kicad initial mockup |
 
 # Sunglasses design and testing
 Awesome video introducing Oakley and their design and test requirements: 
