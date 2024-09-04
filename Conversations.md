@@ -8,6 +8,40 @@ Big 3 scary questions:
   * Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to other form factors)
   * Is this the "right" solution?
 
+# Leslie Barry from Exponentially
+Pretotyping guru along with Alberto Savoia
+
+I think I will enjoy seeing the prototype through still. I have some confidence that there is a decent market.
+However, the main reason for pretotyping is not only for market validation but also for user experience testing, getting their use cases and desires ala Continuous Discovery Habits.
+
+
+Gold Coast Australia
+
+
+Reduce glare.
+
+His wife has thyroid eye disease. Makes her eyes super sensitive to glare. Frustrating to watch tv at night because sunglasses don't work.
+
+It's ok to "burn" your early adopters with a fake product listing. Be ok with fake door. Society will thank you.
+
+Rapidly.
+
+Does anyone have pain enough to care about the problem?
+
+Compare them, normal sunglasses and eyeclipse.
+
+I have to do the marketing testing anyways when I have the prototype done, might as well do it now and adjust the prototype to fit the desires of the "true believers" / early adopters that do show up.
+  * The A/B/C/D/E testing of marketing (do people who click prefer techy details or are overwhelmed by them) can be frustrating for this niche product. But it's great practice and learning. Just has to look realistic enough.
+  * You do want a professional looking page, it takes some time. But make it simple too.
+  * Customers are only trying to answer "does this solve my problem". They don't care about your progress, how hard it is, don't want to fill out a survey etc. Try not to mention price initially either, as that's another variable you don't want to bring in.
+  * Want a realistic call to action: "Coming soon, sign up for the waiting list". While you will follow up with them later, you're just measuring "do people care enough to put down their email" right now.
+
+It'll be a 10-year thing.
+
+
+
+
+
 # Jason Z from Virtual Visor
 ## Follow-up Q's
   * Does he remember the spec for lux level and eye damage? (chemical or thermal). Can find with more googling / reading of eyeVR too.
