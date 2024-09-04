@@ -14,6 +14,7 @@ I have no clue on pricing. Others that might be low cost:
 | Interface | | | | NTSC, annoying potentially? |
 
   * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html (7.5mm connector, half size I think!)
+    * ArduCam says (over email) that it's $2k NRE to find a 120 FOV lens :-( that is 1/9". Still don't quite understand why.
 
 Depending on how much time/power it takes to take a picture and sleep again, there's a small chance that LEDs as motion sensors aren't necessary!
 
