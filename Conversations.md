@@ -22,7 +22,7 @@ Reduce glare.
 
 His wife has thyroid eye disease. Makes her eyes super sensitive to glare. Frustrating to watch tv at night because sunglasses don't work.
 
-It's ok to "burn" your early adopters with a fake product listing. Be ok with fake door. Society will thank you.
+It's ok to "burn" some early adopters with a fake product listing. Be ok with fake door. Society will thank you.
 
 Rapidly.
 
@@ -38,7 +38,9 @@ I have to do the marketing testing anyways when I have the prototype done, might
 
 It'll be a 10-year thing.
 
-
+Moat:
+  * It's not AR, really. It's pretty low-tech
+  * Price/cost
 
 
 
