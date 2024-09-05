@@ -1,6 +1,10 @@
 # "Competitors"
   * Virtual Visor. Team at Bosch that is doing/did much the same, just on a visor.
-  * Dyneye, ran by Chris Mullin. Burned through close to a million dollars (https://www.sbir.gov/sbc/dynamic-eye-inc). Went under but website is still up. https://www.dyneye.com/. Good conversations with him over in conversations.
+  * Dyneye, ran by Chris Mullin. 
+     * Burnt through close to a million dollars (https://www.sbir.gov/sbc/dynamic-eye-inc). 
+     * Launched a kickstarter (for an uncompleted product in attempts to test the market, not a great idea): https://www.kickstarter.com/projects/1510502615/electronic-sunglasses
+     * Went under but website is still up. https://www.dyneye.com/ and in archive: https://web.archive.org/web/20111001000000*/dyneye.com
+     * Good conversations with him over in conversations.
 
 ## Single pane glasses
   * Wicue / Chamelo. https://www.chamelo.com/pages/innovation. Hilarious animations (in the context of it not being quite the right solution), but it works for a lot of people I think.
