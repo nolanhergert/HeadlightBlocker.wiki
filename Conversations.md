@@ -7,6 +7,8 @@ Goal:
     * Form factor (although people are searching for night driving glasses already). How many want clip ons vs sunglasses.
     * Will they buy?
 
+Who is searching for night driving glasses? Is it to try to improve dark vision (headlights aren't a problem), or glare (headlights are a problem). A good pre-call survey question.
+
 Big 3 scary questions:
   * Is it a hair on fire problem? What have they tried to do about it?
   * Will people actually want it? Pay up to $100 for it?
