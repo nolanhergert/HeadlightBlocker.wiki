@@ -40,5 +40,5 @@ Google Ads -> Page -> Pre-sale / sale (with various options? but not too many)
 ## Probably not
 
 https://www.reddit.com/r/fuckyourheadlights/
-  * They are pretty opinionated (rightly) that the only way to change is with regulation (even with adaptive matrix headlights). However, they might be open to discussion about alternative solutions...
+  * They are pretty opinionated (somewhat rightly) that the only way to change is with less bright headlights and regulation (even with adaptive matrix headlights). However, they might be open to discussion about alternative solutions...
     * All content here may be subject to future modification. If you'd like to suggest a change or addition, get in contact via the 'message the mods' button on the subreddit (or post a discussion thread about it.)
