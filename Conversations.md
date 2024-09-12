@@ -1,6 +1,11 @@
 * Keep it chill. Don't mention the fact that you have an invention already.  "I'm an inventor..."  (more here)
 * "What have you done about it?" Measures hair-on-fire-ness somewhat, although can dig into learned helplessness too.
 
+Goal:
+  * Determine if "eyeclipse" glasses are a desirable option for glare reduction. Specifically:
+    * Price ($100-$200)
+    * Form factor (although people are searching for night driving glasses already). How many want clip ons vs sunglasses.
+    * Will they buy?
 
 Big 3 scary questions:
   * Is it a hair on fire problem? What have they tried to do about it?
