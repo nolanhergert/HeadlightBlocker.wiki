@@ -15,6 +15,13 @@ Big 3 scary questions:
   * Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to other form factors)
   * Is this the "right" solution?
 
+# John R.'s wife
+No longer drives at night, not sure how badly she wants to. Painful eye issues that cropped up after cataract surgery with new plastic lens. 
+
+# Dave S.
+Despite being older, he doesn't have issues with headlights at night. Rather just the overall darkness level is unsafe. Despite living in the city.
+
+
 # Leslie Barry from Exponentially
 Pretotyping guru along with Alberto Savoia
 
