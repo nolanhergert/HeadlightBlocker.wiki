@@ -237,12 +237,12 @@ First user interview trying to follow "Continuous Discovery Habits", great book!
   * It wasn't perfect! That's ok, you remembered to do it and got a decent interview still! :)
 
 
-## Steve Taylor
+# Steve Taylor
 Patent guy from HHH. modernipgroup@gmail.com, his phone is in your email.
 
 He wanted an alternative way to turn off other than taking off of head. But can't take hands of of steering wheel...hmm...
 
-### CYA Liability
+## CYA Liability
 "Look judge..."
 
 Disclaim everything: This product will not do .... Scary thing
@@ -258,7 +258,7 @@ https://www.emmicroelectronic.com/product/flexible-plastic-lcd/flexible-plastic-
 
 Basically, is it able to be optically transparent?
 
-## Bob
+# Bob
 Asked about this fancy tech they have that has 85% transmissibility. Turns out they can't do displays, but they will do the normal stuff custom!
 http://www.liquidcrystaltechnologies.com/Tech_Support/OAS_Cell.htm
 
@@ -276,7 +276,7 @@ $5K-6K to tool up samples.
 Bob Calenz
 sales@liquidcrystaltechnologies.com
 
-## Chris M. (founder of Dynamic Eye)
+# Chris M. (founder of Dynamic Eye)
 Similar to me, had fun working on the prototype.
 
 Raised friends and family money. NIH grants for SBIR. Potential concern might have been inexperience in forming the company.
