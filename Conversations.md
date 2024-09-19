@@ -5,7 +5,7 @@ Goal:
   * Determine if "eyeclipse" glasses are a desirable option for glare reduction. Specifically:
     * Price ($100-$200)
     * Form factor (although people are searching for night driving glasses already). How many want clip ons vs sunglasses.
-    * Will they buy?
+    * Will they buy? (implying market size)
 
 Who is searching for night driving glasses? Is it to try to improve dark vision (headlights aren't a problem), or glare (headlights are a problem). A good pre-call survey question.
 
