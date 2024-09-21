@@ -1,3 +1,9 @@
+# Vision algorithm for adjusting settings
+What is a low-tech way for seniors to adjust settings without loading up a website on a phone? Use business cards of course!
+
+Now, how to quickly detect a few unique cards in potentially adverse lighting conditions? Take inspiration from black and white patterns? Put business card on dark background, do color and boundary detection? Not sure.
+
+Doing QR code, even for an embedded project, is still huge and complicated, too much flash. https://zbar.sourceforge.net/
 # Time Tracking
 Estimated 100 (double it to 200) hours to get to next prototype. Let's keep track of it!
 
