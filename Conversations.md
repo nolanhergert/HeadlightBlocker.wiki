@@ -15,8 +15,75 @@ Big 3 scary questions:
   * Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to other form factors)
   * Is this the "right" solution?
 
-# John R.'s wife
+# John R.'s wife Jennifer
 No longer drives at night, not sure how badly she wants to. Painful eye issues that cropped up after cataract surgery with new plastic lens. 
+
+
+Had cataracts fairly young, the cloudiness went away after the surgery. More reflection and camera glare. Driving at night, oncoming headlights.
+
+Sensitivity to LEDs lights? CFL and Fluorescent people were sensitive to certainf requencies. 
+
+The lighting showroom 
+
+20 mins.
+
+Migraine headaches based on frequency. Subconscious.
+ 
+
+Is the sun a problem?
+
+Mostly disability glare, but not pain glare.
+
+She likes the fun turns. 
+
+It's like rainy weather, but nobody else is struggling.
+
+
+
+What does driving like a grandma .
+
+
+
+You can see the car screens still right?
+
+Will having shade get rid of the blinking.
+
+Would you be ok with this style if it adjusted? Bad question.
+
+Does adjust
+
+
+
+
+The website can be a PSA as well as recommending product.
+
+
+
+Why would the periphery be important?
+
+It would be import
+
+
+Do the cars today have a display on the rear view mirrors? For localized dimming. Subaru Crosstrek 2023. 
+
+
+What are the long-term implications of these glasses? 
+
+
+
+Has she tried glasses straps? Yes, but gets caught in her hair in the back.
+
+Can she describe the clip on selection process again? The lens 
+
+The cost of making new lenses? 
+
+Do they trim the face of the lenses?
+
+Every day things becomes more complicated. Add-on product is ok to deal with on the sales end.
+
+
+
+Would she introduce me to her optometrist?
 
 # Dave S.
 Despite being older, he doesn't have issues with headlights at night. Rather just the overall darkness level is unsafe. Despite living in the city.
