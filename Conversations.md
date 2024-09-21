@@ -15,6 +15,8 @@ Big 3 scary questions:
   * Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to other form factors)
   * Is this the "right" solution?
 
+
+
 # John R.'s wife Jennifer
 No longer drives at night, not sure how badly she wants to. Painful eye issues that cropped up after cataract surgery with new plastic lens. 
 
