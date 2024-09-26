@@ -92,6 +92,23 @@ Every day things becomes more complicated. Add-on product is ok to deal with on 
 
 
 Would she introduce me to her optometrist?
+# Non-Target Market
+
+## Policemen
+_At first I thought they would be great candidates because they drive a lot, blocking bright headlights / sun was the least of their day to day problems! Maybe because they are generally younger. Below are notes of actual pain points. Caveat: I've only interviewed one so far_
+
+Moving away from hip holsters, onto shoulders
+
+Seat belt adjustment, getting it off in stress. Developed an extender, but now gets caught. But one less thing. 
+
+Training props for making things realistic.
+
+Axon has VR training pretty well covered. Getting realistic scenarios in is important. But 10 ft box doesn't translate. 
+
+Breathable vest that you can put on underneath stuff. Keeps kevlar off of skin. Little things help a lot.
+
+It's a pain to answer phone separate from radio. But there are different brands of radios, so harder to implement.
+
 
 # Dave S.
 Despite being older, he doesn't have issues with headlights at night. Rather just the overall darkness level is unsafe. Despite living in the city.
