@@ -22,8 +22,8 @@ Don't reveal product or ask "what if" questions.
   * Smoke test / landing page doesn't work for the simple reason of, with only 1 hit per 100 clicks, how do you know what to optimize on your page? Is 2 2 responses per 100 clicks statistically significant? How do you know you will get a desirable outcome in the end? "It's a multivariate optimization problem and a recipe for going around in circles"
   * Surveys don't work, as you don't always know the right questions to ask!
 
-
-# John R.'s wife Jennifer
+# Target market
+## John R.'s wife Jennifer
 No longer drives at night, not sure how badly she wants to. Painful eye issues that cropped up after cataract surgery with new plastic lens. 
 
 
@@ -92,6 +92,52 @@ Every day things becomes more complicated. Add-on product is ok to deal with on 
 
 
 Would she introduce me to her optometrist?
+
+
+## Aunt Sarah
+First user interview trying to follow "Continuous Discovery Habits", great book!
+
+
+  * Lane keep assist is really nice to have.
+  * Start at dusk, becomes very dark very fast in the country.
+  * Sarah is sleepy too, busy.
+  * Headlights are very important for seeing farm animals. Critters can come out at any point around me.
+  * Headlights in your eyes and you're trying to stay in your lane! It's very difficult to see your lane. Have to look down at the lane, lots of things.
+  * Not sure how lane keep assist is going to work when it's snowy. Snow reflects more light so it's not as dark at night.
+  * If someone is in your lane, there is nowhere to go. Safety wise.
+  * Reflecting surfaces, giving you feedback of where you are in your lane. Super important. Rain doesn't help the situation either.
+  * "I'm ready for self-driving cars". On her car she sets "eyesight" adaptive cruise control, just need to steer.
+    * She never relies on it totally.
+    * Today she was a little too close to the car in front, got a rock chip from the trucks in front. Corn and onion semi trucks, the produce will fall off and hit you.
+    * She needed a windshield replacement to fix the dime sized chip, and it would cost $1000 because of the optical system. Need to buy a $3000 tool to recalibrate the sensor?!
+    * It does have the ability to be closer/further back, she just had it closer for some reason <unknown to me>. There are 3 distances, sufficiently far back.
+    * The distances on the van are different. Also 3.
+  * It's hard to stay focused for that long of a drive. It's even harder as you get older.
+  * Country driving, detecting things further out is super important. Left hand exit.
+    * Slowing down in the shoulder to make a sorta blind 20mph curve. Very dangerous!
+    * Farm equipment: Country songs about being behind them on the freeway.
+  * Her Subaru is a 2014 Outback. Headlights are not even. Choose not to do LEDs because they are too expensive and don't last. She believes LED lights would probably give her more visibility.
+    * However her car is notorious for being very difficult to changing the headlight bulb. Currently it's pointed down too much and needs expertise to adjust more.
+  * Her neighborhood is really dark (no streetlights). She puts the brights on in order to see anything that might come up!
+  * Dense fog in her neighborhood too. Good lights don't help with that.
+  * People in the country get forgotten. They like living there because it is the country! Less busy. Less lighting in the neighborhood. More natural. Very quiet! No light pollution.
+### Started talking about solution
+  * "That's a huge thing for me! I can't see!"
+    * You can't tell where the oncoming bright car or the car behind it is, because it's so bright.
+  * The plastic on her 2007 Honda Pilot headlights aged and made her visibility much worse.
+  * She would prefer a windshield type device, $200 is too cheap. $400 - $500. It would need to have good reviews and be reliable.
+  * If it's helpful, she could get used to wearing them on eyes, she already wears sunglasses during the day!
+    * As she gets older, her eyes are more sensitive to the bright sun and even cloudy days. However overcast days are fine.
+
+
+  Next interview:
+  * Focus on pain points of driving overall. Can be daytime or nighttime.
+
+### Great!
+  * People want to be in on new stuff, that's cool. Tell them you don't want to bias them towards the product you are developing, we'll talk about it at the end.
+  * It wasn't perfect! That's ok, you remembered to do it and got a decent interview still! :)
+
+
 # Non-Target Market
 
 ## Policemen
@@ -110,11 +156,33 @@ Breathable vest that you can put on underneath stuff. Keeps kevlar off of skin. 
 It's a pain to answer phone separate from radio. But there are different brands of radios, so harder to implement.
 
 
-# Dave S.
+## Dave S.
 Despite being older, he doesn't have issues with headlights at night. Rather just the overall darkness level is unsafe. Despite living in the city.
 
 
-# Leslie Barry from Exponentially
+## Jay L from work
+Commutes in daily from outside of Banks. Mostly countryside driving.
+
+Cars are coming at each other at 120 mph. More interruptions nowadays with a phone or watch buzz with no warning. People can easily turn into your lane slightly.
+
+Conditions of roads are not all that great.
+
+Has road rage occasionally. 10 minutes standup routine. Others often have road rage too to him, when he is going 63 in a 55.
+
+Almost blinded while driving at night.
+
+Lack of governance around aftermarket headlights. No enforcement from cops. No legislation right now.
+
+The elderly and his wife have a painful time driving at night. She just avoids it. They saw an ad on tv about night driving glasses (yellow) but didn't look into it more. She just avoids it.
+
+Making driving at night a bit *nicer* is worth it for a lot of people too.
+
+Uber and Lyft drivers, policemen, pilots. Policemen especially drive a lot on all roads.
+
+Insurance might be willing to discount if you have them. Or a tracker.
+
+# Mentors
+## Leslie Barry from Exponentially
 Pretotyping guru along with Alberto Savoia
 
 I think I will enjoy seeing the prototype through still. I have some confidence that there is a decent market.
@@ -150,12 +218,12 @@ Moat:
 
 
 
-# Jason Z from Virtual Visor
-## Follow-up Q's
+## Jason Z from Virtual Visor
+### Follow-up Q's
   * Does he remember the spec for lux level and eye damage? (chemical or thermal). Can find with more googling / reading of eyeVR too.
 
 
-## Conversation
+### Conversation
 Contacted him over linkedin.
 
 Glasses, the buyer is frequent drivers and inconvenience/safety. Visor the buyer is car companies
@@ -264,111 +332,8 @@ How money money to go to production?
 
 Cap the downside risk with a high minimum number of orders.
 
-# Jay L from work
-Commutes in daily from outside of Banks. Mostly countryside driving.
 
-Cars are coming at each other at 120 mph. More interruptions nowadays with a phone or watch buzz with no warning. People can easily turn into your lane slightly.
-
-Conditions of roads are not all that great.
-
-Has road rage occasionally. 10 minutes standup routine. Others often have road rage too to him, when he is going 63 in a 55.
-
-Almost blinded while driving at night.
-
-Lack of governance around aftermarket headlights. No enforcement from cops. No legislation right now.
-
-The elderly and his wife have a painful time driving at night. She just avoids it. They saw an ad on tv about night driving glasses (yellow) but didn't look into it more. She just avoids it.
-
-Making driving at night a bit *nicer* is worth it for a lot of people too.
-
-Uber and Lyft drivers, policemen, pilots. Policemen especially drive a lot on all roads.
-
-Insurance might be willing to discount if you have them. Or a tracker.
-
-# Aunt Sarah
-First user interview trying to follow "Continuous Discovery Habits", great book!
-
-
-  * Lane keep assist is really nice to have.
-  * Start at dusk, becomes very dark very fast in the country.
-  * Sarah is sleepy too, busy.
-  * Headlights are very important for seeing farm animals. Critters can come out at any point around me.
-  * Headlights in your eyes and you're trying to stay in your lane! It's very difficult to see your lane. Have to look down at the lane, lots of things.
-  * Not sure how lane keep assist is going to work when it's snowy. Snow reflects more light so it's not as dark at night.
-  * If someone is in your lane, there is nowhere to go. Safety wise.
-  * Reflecting surfaces, giving you feedback of where you are in your lane. Super important. Rain doesn't help the situation either.
-  * "I'm ready for self-driving cars". On her car she sets "eyesight" adaptive cruise control, just need to steer.
-    * She never relies on it totally.
-    * Today she was a little too close to the car in front, got a rock chip from the trucks in front. Corn and onion semi trucks, the produce will fall off and hit you.
-    * She needed a windshield replacement to fix the dime sized chip, and it would cost $1000 because of the optical system. Need to buy a $3000 tool to recalibrate the sensor?!
-    * It does have the ability to be closer/further back, she just had it closer for some reason <unknown to me>. There are 3 distances, sufficiently far back.
-    * The distances on the van are different. Also 3.
-  * It's hard to stay focused for that long of a drive. It's even harder as you get older.
-  * Country driving, detecting things further out is super important. Left hand exit.
-    * Slowing down in the shoulder to make a sorta blind 20mph curve. Very dangerous!
-    * Farm equipment: Country songs about being behind them on the freeway.
-  * Her Subaru is a 2014 Outback. Headlights are not even. Choose not to do LEDs because they are too expensive and don't last. She believes LED lights would probably give her more visibility.
-    * However her car is notorious for being very difficult to changing the headlight bulb. Currently it's pointed down too much and needs expertise to adjust more.
-  * Her neighborhood is really dark (no streetlights). She puts the brights on in order to see anything that might come up!
-  * Dense fog in her neighborhood too. Good lights don't help with that.
-  * People in the country get forgotten. They like living there because it is the country! Less busy. Less lighting in the neighborhood. More natural. Very quiet! No light pollution.
-### Started talking about solution
-  * "That's a huge thing for me! I can't see!"
-    * You can't tell where the oncoming bright car or the car behind it is, because it's so bright.
-  * The plastic on her 2007 Honda Pilot headlights aged and made her visibility much worse.
-  * She would prefer a windshield type device, $200 is too cheap. $400 - $500. It would need to have good reviews and be reliable.
-  * If it's helpful, she could get used to wearing them on eyes, she already wears sunglasses during the day!
-    * As she gets older, her eyes are more sensitive to the bright sun and even cloudy days. However overcast days are fine.
-
-
-  Next interview:
-  * Focus on pain points of driving overall. Can be daytime or nighttime.
-
-### Great!
-  * People want to be in on new stuff, that's cool. Tell them you don't want to bias them towards the product you are developing, we'll talk about it at the end.
-  * It wasn't perfect! That's ok, you remembered to do it and got a decent interview still! :)
-
-
-# Steve Taylor
-Patent guy from HHH. modernipgroup@gmail.com, his phone is in your email.
-
-He wanted an alternative way to turn off other than taking off of head. But can't take hands of of steering wheel...hmm...
-
-## CYA Liability
-"Look judge..."
-
-Disclaim everything: This product will not do .... Scary thing
-
-Don't hide risks
-
-## Orient Display
-  * You said (I think) that we can customize the contrast to optimize it for head-on? (and not 25 degree). Is that right?
-  * Great set of documentation and insights!
-
-## Flexible plastic LCD from EM Microelectronic
-https://www.emmicroelectronic.com/product/flexible-plastic-lcd/flexible-plastic-lcd
-
-Basically, is it able to be optically transparent?
-
-# Bob
-Asked about this fancy tech they have that has 85% transmissibility. Turns out they can't do displays, but they will do the normal stuff custom!
-http://www.liquidcrystaltechnologies.com/Tech_Support/OAS_Cell.htm
-
-Doesn't block light, but sends light to 10 to left or right.
-
-Make domains and pyramids
-
-TN or might need an STN (super twisted nematic).
-Can do pixelated shutter, chip on glass.
-The more you multiplex you give up contrast.
-30mm x 30mm, 64 x 64. Comes with flex circuit and zif connector.
-Did 2" x 2" prototype for university.
-$5K-6K to tool up samples.
-
-Bob Calenz
-sales@liquidcrystaltechnologies.com
-
-# Chris M. (founder of Dynamic Eye)
+## Chris M. (founder of Dynamic Eye)
 Similar to me, had fun working on the prototype.
 
 Raised friends and family money. NIH grants for SBIR. Potential concern might have been inexperience in forming the company.
@@ -448,3 +413,43 @@ They needed a way to drive the required voltage (>15V, my research) to each colu
 They used two watch batteries and lasted "hundreds of hours". At 235 mAh for CR2032, that checks out to having the camera running most of the time.
 
 What is transparency of OLED? 50% apparently from googling, not great, interesting.
+
+
+## Steve Taylor
+Patent guy from HHH. modernipgroup@gmail.com, his phone is in your email.
+
+He wanted an alternative way to turn off other than taking off of head. But can't take hands of of steering wheel...hmm...
+
+### CYA Liability
+"Look judge..."
+
+Disclaim everything: This product will not do .... Scary thing
+
+Don't hide risks
+
+## Orient Display
+  * You said (I think) that we can customize the contrast to optimize it for head-on? (and not 25 degree). Is that right?
+  * Great set of documentation and insights!
+
+## Flexible plastic LCD from EM Microelectronic
+https://www.emmicroelectronic.com/product/flexible-plastic-lcd/flexible-plastic-lcd
+
+Basically, is it able to be optically transparent?
+
+# Bob
+Asked about this fancy tech they have that has 85% transmissibility. Turns out they can't do displays, but they will do the normal stuff custom!
+http://www.liquidcrystaltechnologies.com/Tech_Support/OAS_Cell.htm
+
+Doesn't block light, but sends light to 10 to left or right.
+
+Make domains and pyramids
+
+TN or might need an STN (super twisted nematic).
+Can do pixelated shutter, chip on glass.
+The more you multiplex you give up contrast.
+30mm x 30mm, 64 x 64. Comes with flex circuit and zif connector.
+Did 2" x 2" prototype for university.
+$5K-6K to tool up samples.
+
+Bob Calenz
+sales@liquidcrystaltechnologies.com
