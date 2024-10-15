@@ -24,74 +24,164 @@ Don't reveal product or ask "what if" questions.
 
 # Target market
 ## John R.'s wife Jennifer
-No longer drives at night, not sure how badly she wants to. Painful eye issues that cropped up after cataract surgery with new plastic lens. 
+#### Cataract surgery
+Before, would create a fog-like glare.
+
+After, reduced the fog glare, but changes to "firework glare" or more star glare because of plastic lens.
+
+#### Light blinking (<200 hz)
+Only a problem in peripheral vision. (as it is higher frequency sensitivity than head-on). Strobe effect is annoying, causes nausea after 20 minutes.
+  * Sort of like for me, trying to read in car. Happens after 40 seconds or so.
+
+When she was a lighting saleswoman, <older> customers would frequently come in looking for solutions to their CFL bulbs blinking. And the ballast was dead. LEDs are better, but some are bad still.
+
+Was not a problem for her when she was younger. She can't even walk into a showroom today, with all the lights as LEDs. Drives her crazy.
+
+She drives in left lane to avoid having badly blinking headlights in her side view mirror (also annoying in rear view mirror). Mostly the cheap aftermarket headlights do this for some reason. She didn't mention christmas lights.
+  * My badge (50 hz or something) is not annoying when it is still. She expects it, even when head moves slightly. But when I start moving it (causing short bright pulses at different spots in visual field), it's a problem.
+  * She will block the light with her hand if necessary. Annoying!
+  
+Distraction and disturbance. But not painful.
+
+#### Natural light (outdoors)
+It's difficult because she wants to have multiple tints for a scattered cloudy day. So, she uses multiple magnetic sunglasses with different tints and tries to switch them while driving. 
+
+It *is* a daylight driving issue. Coming out of dark tunnel on west side of portland, needs to transition to visor down, sunglasses on by the top of the zoo. While handling turns, and not slowing down traffic behind her. It's habit now, but annoying and potentially dangerous if something else were to happen that she needs to brake.
 
 
-Had cataracts fairly young, the cloudiness went away after the surgery. More reflection and camera glare. Driving at night, oncoming headlights.
+#### Existing solution: Transitions
+She can't control the light levels that are used for transitions. Also doesn't transition fast enough for her.
 
-Sensitivity to LEDs lights? CFL and Fluorescent people were sensitive to certainf requencies. 
+#### Existing solution: clip/magnetic on sunglasses
+When she changes frames (not sure what prompts this), it's a big headache. She has to go buy the ones that have magnetic clip ons. And find ones that has shades she is comfortable with. Not too dark, not too light, not too green, not too brown. So only one of the 5 that are compatible with her final glasses frame fits her preferences. And she would still like one that is lighter.
 
-The lighting showroom 
+Also needs to have multiple levels of them and manually switch them.
 
-20 mins.
+She didn't like the spring clip ons because the grip eventually wears off and scratches the lens. Also, she has to take off her glasses in order to put them on, can't see close up so can't switch them quickly.
 
-Migraine headaches based on frequency. Subconscious.
- 
+Magnetic is one hand, boom. Also, conforms to glasses better so light can't leak in between two lenses and reflect.
 
-Is the sun a problem?
+But of course, you don't have to switch shades if it changes tint automatically!
 
-Mostly disability glare, but not pain glare.
-
-She likes the fun turns. 
-
-It's like rainy weather, but nobody else is struggling.
+So short term it's ok to try out, assuming you can't 3D print a magnetic design (I think I can!)
 
 
+#### New glasses
+Nightmare because the machine had flipped settings, but her brain had adjusted for it already.
 
-What does driving like a grandma .
+Weight is very important for her, to not have glasses slip off of face. Glasses strap won't work for her as a woman with ponytail.
+
+#### Night driving
+Is it actually a problem? She avoids it, has John do errands. But if she can't get out of it (driving us to airport early in morning), then it feels like driving *almost* drunk. It's theoretically ok, but still scary at times. 
+
+She has disability glare from "stars" emanating from bright headlights, but surprisingly not discomfort glare.
+
+Doesn't like driving in grandma mode. Enjoys taking curvy roads. 
+
+It's like it's raining, but no one else has the rain! So annoying.
+
+#### Color of default polarizer
+Not bad, a little blue.  (in off state). _Not sure about on state yet._
+
+#### Polarizers clarify her vision
+_Still don't quite understand it_
+
+Seems to be that the reflection blocking properties of polarized glasses that cut out bright reflections is an especially added benefit for cataract sufferers (less point light sources the better)? If I had a dynamic display, I could help even more, as the light doesn't need to be polarized to be dimmed by the display.
+
+Polarization, for her, is *more* important than the shade of the sunglasses. Makes sense.
+
+#### Color perception
+She doesnt' like blue light filter coating as it changes her color perception. Of minimial benefit for her anyways.
+
+Color perception is important to her. She does art stuff. And is annoyed when she takes off her glasses and the color is different than without glasses.
+  * Can instruct her to give it 30 seconds and her eyes will adjust.
+
+#### Control
+She likes having intuitive accessible control of settings, but only if it doesn't do what she expects/wants. Otherwise she is fine.
+
+Don't want settings buried 6 menus deep.
+
+#### Rear view camera as mirror
+Couldn't quite tack down why she didn't like it. Color isn't great, maybe there's some flickering that is annoying. Not sure.
+
+#### Motion sickness
+Doesn't like camera motion in videos when a character is also moving. Or lower frequency video (fps).
+
+Can't handle looking out of a car to the side for very long. Need to look forward like she is driving.
+
+#### Age
+All these things were fine when she was younger. Only became an issue with age.
+
+Some things are worse after the cataract surgery. Like reflection sensitivity.
+
+More cautious about new technology. There's the difficulty of change, but also unintended consequences.
+
+She can no longer opt out of technology (especially medical stuff)
+
+#### Migraines
+Suffered from visual migraines, happened every few weeks. Went away with a better fitting prescription (eye strain).
+
+
+### Solution space
+
+#### Form factor
+She considers wraparound old person sunglasses better for her than more stylish flat glasses. As they protect the periphery, which can have annoying light too. Although I think clip-on is even more preferred for her.
+
+She would have to try them to really know, to evaluate.
+
+Clip on is best when it fits the curvature of the glasses (less distortion and clarity reduction), blocks external light from reflecting inside the lenses.
+
+#### Test Cases
+Fog. Maybe polarization will help enough such that you don't need to further darken the display. Might need to put a polarizing filter in front of the lens to simulate this effect.
+
+Cloudy day. Supposedly polarizing filter helps here too, and wouldn't want to over-darken.
+
+#### Usability
+She doesn't think she would wear them all the time. There might be issues with 
+
+Different use cases: everyday / all the time, and just when driving (temporary). Sales is easier for the latter.
+
+#### Consumers
+Consumers are less fickle than designers think. There's a lot of brand loyalty.
+
+
+#### Solution
+Automatic dimming level adjustment and reduction of spot glare, both during driving, would be a nice add-on product that she thinkgs she would be interested in (assuming they fit, etc).
+
+She doesn't want a "smart" device that is frustrating, has doodads that aren't required, requires a subscription, etc. Neither do I! I doubt she would want to replace the lens herself though, maybe the eye doctor will.
 
 
 
-You can see the car screens still right?
 
-Will having shade get rid of the blinking.
-
-Would you be ok with this style if it adjusted? Bad question.
-
-Does adjust
-
-
-
-
-The website can be a PSA as well as recommending product.
+### Pain points I might be able to solve
+ * Different polarizer colors, adjustable darkness for a given polarizer.
+Maybe do fancy one with diff colors
+ • Match darkening frequency to lighting to smooth it out a bit more
+ • Custom-ish 3d printed magnetic sunglasses that fit your existing <magnetic> glasses. Or just do clip ons, not sure yet.
+ • Driving in sun and hitting shady spots, that staccato of bright. 
 
 
 
-Why would the periphery be important?
-
-It would be import
-
-
-Do the cars today have a display on the rear view mirrors? For localized dimming. Subaru Crosstrek 2023. 
+### Potential Solutions
+Can I dim an LCD to match the flickering of the ambient light? Should be ~120Hz (double line rate of 60Hz), and supposedly within limit of LCD. Could test with lcd shutter today actually...But would the flickering of the display be annoying enough that it doesn't matter? Would make lighting more consistent in intensity.
+  * Why does this help vs. just dimming? If not all lights are bad, then you can dim just for <short> pulse period and leave open for rest.
 
 
-What are the long-term implications of these glasses? 
+### More people to interview
+  * Email guy non contact glucose guy
+  * Australian guys wife?
+  
+#### Open Questions to Ophthalmologist (Dr. Joan Miller)
+How does custom tinting work? Is it really custom? Tried to Google, can't find anything. They don't do it anymore? Can't do polarized and custom tint?
 
+About what percent of patients have symptoms similar to Jennifer? (or other photophobia)? Google says 8-20%
 
+What does she think of "covering one eye" A/B test experiments?
+  * Jennifer was very sensitive to this, messed with her eyes, even with yellow (low tint). 
 
-Has she tried glasses straps? Yes, but gets caught in her hair in the back.
+#### Open Questions to Bosch guy
+What was *their* target end user? I think shorter people...but most people are ok with visors the way that they are, right?
 
-Can she describe the clip on selection process again? The lens 
-
-The cost of making new lenses? 
-
-Do they trim the face of the lenses?
-
-Every day things becomes more complicated. Add-on product is ok to deal with on the sales end.
-
-
-
-Would she introduce me to her optometrist?
 
 
 ## Aunt Sarah
