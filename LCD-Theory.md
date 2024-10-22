@@ -1,3 +1,12 @@
+# ITO trace placement
+On the one hand, you can make 1000s of the same pattern and shape of LCD into a mass-produced sunglasses lens that goes into clip ons or full sunglasses.
+
+However, it's more convenient for glasses wearers to have a minimally weighted clip-on (magnetic?) that conforms to their existing glasses. Ideally, cutting a custom lens out of an LCD should be as easy as what they do for existing glasses lenses: load a blank into a machine that traces the glasses and does all the cutting for you. But...LCDs are not simple pucks of polycarbonate! They have traces and glue and liquid crystal that you don't want leaking out!
+
+So...I don't think I'll be able to get away from making the lens at the LCD factory. However, the easier I can make this process, the better and cheaper the result will be.
+
+Is it possible to have only one ITO pattern that I re-use for all lens shapes? The portion around and including where the column ITO traces are would need to be able to be dark still for sunglasses mode and for blocking bright objects way outside the typical FOV. So place a wide "row" of ITO material underneath the column traces (it normally is non-conductive, bare glass, and covered by the device case) and the outside area and signal it like another row?
+
 # Connector Placement
 LCD module needs to ideally be the same for both sides, just flipped left to right to keep the cutout and rows the same. Columns flip, and zif connector is now on the bottom side of the LCD instead of the top.
 
