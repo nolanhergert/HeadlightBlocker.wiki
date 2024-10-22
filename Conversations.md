@@ -176,8 +176,9 @@ How does custom tinting work? Is it really custom? Tried to Google, can't find a
 
 About what percent of patients have symptoms similar to Jennifer? (or other photophobia)? Google says 8-20%
 
-What does she think of "covering one eye" A/B test experiments?
+What does she think of "covering one eye" A/B test experiments? (respond back to stackexchange question with answer)
   * Jennifer was very sensitive to this, messed with her eyes, even with yellow (low tint). 
+  * Related, does she agree that darker-tint sunglasses are useful? Won't the pupil just dilate to compensate? How does that algorithm work in practice?
 
 #### Open Questions to Bosch guy
 What was *their* target end user? I think shorter people...but most people are ok with visors the way that they are, right?
