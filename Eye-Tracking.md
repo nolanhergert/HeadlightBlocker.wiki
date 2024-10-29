@@ -1,3 +1,6 @@
+NOTE: I don't think this is strictly necessary for a product. We'll find out!
+
+
 Turns out it's kind of important when you want to do this sort of stuff in a human environment. Especially with glasses close to eye.
 
 Excellent, excellent talk. https://www.youtube.com/watch?v=CnXuZSCd11Q
