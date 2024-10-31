@@ -166,19 +166,26 @@ Maybe do fancy one with diff colors
 Can I dim an LCD to match the flickering of the ambient light? Should be ~120Hz (double line rate of 60Hz), and supposedly within limit of LCD. Could test with lcd shutter today actually...But would the flickering of the display be annoying enough that it doesn't matter? Would make lighting more consistent in intensity.
   * Why does this help vs. just dimming? If not all lights are bad, then you can dim just for <short> pulse period and leave open for rest.
 
+### Non contact glucose guy (John)
+Problems started as cataracts started to develop
 
+### Australian guy's wife
+...
 ### More people to interview
   * Email guy non contact glucose guy
   * Australian guys wife?
-  
-#### Open Questions to Ophthalmologist (Dr. Joan Miller)
+ 
+### Open Questions to Ophthalmologist (Dr. Joan Miller)
 How does custom tinting work? Is it really custom? Tried to Google, can't find anything. They don't do it anymore? Can't do polarized and custom tint?
 
-About what percent of patients have symptoms similar to Jennifer? (or other photophobia)? Google says 8-20%
+About what percent of older patients have symptoms similar to Jennifer? (or other photophobia)? Google says 8-20%
 
 What does she think of "covering one eye" A/B test experiments? (respond back to stackexchange question with answer)
   * Jennifer was very sensitive to this, messed with her eyes, even with yellow (low tint). 
-  * Related, does she agree that darker-tint sunglasses are useful? Won't the pupil just dilate to compensate? How does that algorithm work in practice?
+
+General principle: Sunglasses beyond a minimum tint level aren't helpful, as the pupils just dilate again, correct?
+  * Extension: For people with sensitive eyes will making the glasses pigment darker actually help or will their pupils just dilate again to a painful level? (do the parts of the brain talk to each other)
+
 
 #### Open Questions to Bosch guy
 What was *their* target end user? I think shorter people...but most people are ok with visors the way that they are, right?
