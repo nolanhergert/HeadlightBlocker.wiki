@@ -175,7 +175,24 @@ Problems started as cataracts started to develop
   * Email guy non contact glucose guy
   * Australian guys wife?
  
-### Open Questions to Ophthalmologist (Dr. Joan Miller)
+### Open Questions to Optometrist (Dr. Joan Miller)
+Hi Dr. Miller,
+
+I am an inventor/engineer living in Hillsboro and I'm trying to figure out if I have a good solution for people dealing with light sensitivity and glare. I had a delightful time talking with a patient of yours, Jennifer Raetz, about her research and ways of dealing with her eye issues, and she recommended you as a knowledgeable optometrist that is interested in new ideas.
+
+I have a brief set of questions that it's been hard to find answers to [1], and I think your quick advice would help point me in the right direction. 
+
+I do have a prototype or two I can show if you are interested too.
+
+Thanks!
+Nolan
+
+[1] 
+Questions:
+
+Sunglasses beyond some minimum tint level aren't helpful, as the pupils just dilate again, correct?
+  * Related: For people with light sensitivity, will making the glasses more shaded actually help or will their pupils just dilate again to a painful level? (do the parts of the brain talk to each other)
+
 How does custom tinting work? Is it really custom? Tried to Google, can't find anything. They don't do it anymore? Can't do polarized and custom tint?
 
 About what percent of older patients have symptoms similar to Jennifer? (or other photophobia)? Google says 8-20%
@@ -183,8 +200,7 @@ About what percent of older patients have symptoms similar to Jennifer? (or othe
 What does she think of "covering one eye" A/B test experiments? (respond back to stackexchange question with answer)
   * Jennifer was very sensitive to this, messed with her eyes, even with yellow (low tint). 
 
-General principle: Sunglasses beyond a minimum tint level aren't helpful, as the pupils just dilate again, correct?
-  * Extension: For people with sensitive eyes will making the glasses pigment darker actually help or will their pupils just dilate again to a painful level? (do the parts of the brain talk to each other)
+General principle: 
 
 
 #### Open Questions to Bosch guy
