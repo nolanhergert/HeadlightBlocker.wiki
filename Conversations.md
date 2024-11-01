@@ -192,9 +192,9 @@ Questions:
 
 Sunglasses beyond some minimum tint level aren't helpful, as the pupils just dilate again, correct?
   * Related: For people with light sensitivity, will making the glasses more shaded actually help or will their pupils just dilate again to a painful level? (do the parts of the brain talk to each other)
-  * What does she think of "covering one eye" A/B test experiments to test the above? (respond back to stackexchange question with answer)
-    * Jennifer was very sensitive to this, messed with her eyes, even with yellow (low tint). 
 
+What does she think of "covering one eye" A/B test experiments to test the above? (respond back to stackexchange question with answer)
+  * Jennifer was very sensitive to this, messed with her eyes, even with yellow (low tint). 
 
 
 How does custom tinting work? Is it really custom? Tried to Google, can't find anything. They don't do it anymore? Can't do polarized and custom tint!?
