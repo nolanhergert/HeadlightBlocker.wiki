@@ -38,8 +38,8 @@ When she was a lighting saleswoman, <older> customers would frequently come in l
 Was not a problem for her when she was younger. She can't even walk into a showroom today, with all the lights as LEDs. Drives her crazy.
 
 She drives in left lane to avoid having badly blinking headlights in her side view mirror (also annoying in rear view mirror). Mostly the cheap aftermarket headlights do this for some reason. She didn't mention christmas lights.
-  * My badge (50 hz or something) is not annoying when it is still. She expects it, even when head moves slightly. But when I start moving it (causing short bright pulses at different spots in visual field), it's a problem.
-  * She will block the light with her hand if necessary. Annoying!
+  * My badge (50 hz or something) is not annoying when it is still. She expects it, even when her head moves slightly. But when **I** start moving it (causing short bright pulses at different spots in visual field), it's a problem.
+  * She will block the light with her hand if necessary. Annoying to do while driving!
   
 Distraction and disturbance. But not painful.
 
@@ -48,12 +48,11 @@ It's difficult because she wants to have multiple tints for a scattered cloudy d
 
 It *is* a daylight driving issue. Coming out of dark tunnel on west side of portland, needs to transition to visor down, sunglasses on by the top of the zoo. While handling turns, and not slowing down traffic behind her. It's habit now, but annoying and potentially dangerous if something else were to happen that she needs to brake.
 
-
 #### Existing solution: Transitions
 She can't control the light levels that are used for transitions. Also doesn't transition fast enough for her.
 
 #### Existing solution: clip/magnetic on sunglasses
-When she changes frames (not sure what prompts this), it's a big headache. She has to go buy the ones that have magnetic clip ons. And find ones that has shades she is comfortable with. Not too dark, not too light, not too green, not too brown. So only one of the 5 that are compatible with her final glasses frame fits her preferences. And she would still like one that is lighter.
+When she changes frames (not sure what prompts this), it's a big headache. She has to go buy the ones that have magnetic clip ons. And find ones that has shades she is comfortable with. Not too dark, not too light, not too green, not too brown. So only one of the 5 that are compatible with her final glasses frame fits her preferences. And she would still like one that is lighter / custom tint.
 
 Also needs to have multiple levels of them and manually switch them.
 
@@ -76,11 +75,13 @@ Is it actually a problem? She avoids it, has John do errands. But if she can't g
 
 She has disability glare from "stars" emanating from bright headlights, but surprisingly not discomfort glare.
 
-Doesn't like driving in grandma mode. Enjoys taking curvy roads. 
+Doesn't like driving in grandma mode. Enjoys taking curvy roads fast.
 
 It's like it's raining, but no one else has the rain! So annoying.
 
-#### Color of default polarizer
+*My note: And for people with cataracts, it's sort of like driving with a windshield that is not defrosted yet*
+
+#### Color of my default polarizer
 Not bad, a little blue.  (in off state). _Not sure about on state yet._
 
 #### Polarizers clarify her vision
@@ -88,13 +89,13 @@ _Still don't quite understand it_
 
 Seems to be that the reflection blocking properties of polarized glasses that cut out bright reflections is an especially added benefit for cataract sufferers (less point light sources the better)? If I had a dynamic display, I could help even more, as the light doesn't need to be polarized to be dimmed by the display.
 
-Polarization, for her, is *more* important than the shade of the sunglasses. Makes sense.
+Polarization, for her, is *more* important than the shade level of the sunglasses. Makes sense.
 
 #### Color perception
-She doesnt' like blue light filter coating as it changes her color perception. Of minimial benefit for her anyways.
+She doesn't like blue light filter coating as it changes her color perception. Of minimal benefit for her anyways.
 
 Color perception is important to her. She does art stuff. And is annoyed when she takes off her glasses and the color is different than without glasses.
-  * Can instruct her to give it 30 seconds and her eyes will adjust.
+  * Can instruct her to give it 60 seconds and her brain/eyes will adjust to the level.
 
 #### Control
 She likes having intuitive accessible control of settings, but only if it doesn't do what she expects/wants. Otherwise she is fine.
@@ -121,7 +122,6 @@ She can no longer opt out of technology (especially medical stuff)
 #### Migraines
 Suffered from visual migraines, happened every few weeks. Went away with a better fitting prescription (eye strain).
 
-
 ### Solution space
 
 #### Form factor
@@ -129,38 +129,32 @@ She considers wraparound old person sunglasses better for her than more stylish 
 
 She would have to try them to really know, to evaluate.
 
-Clip on is best when it fits the curvature of the glasses (less distortion and clarity reduction), blocks external light from reflecting inside the lenses.
+Clip on is best when it fits the curvature of the glasses (less distortion and clarity reduction), blocks external light from getting into the gap between the clip on and glasses and bouncing around causing additional glare.
 
 #### Test Cases
 Fog. Maybe polarization will help enough such that you don't need to further darken the display. Might need to put a polarizing filter in front of the lens to simulate this effect.
 
-Cloudy day. Supposedly polarizing filter helps here too, and wouldn't want to over-darken.
+Cloudy day. Supposedly for her polarizing filter helps here too, and wouldn't want to over-darken.
 
 #### Usability
-She doesn't think she would wear them all the time. There might be issues with 
+She doesn't think she would wear them all the time. There might be long-term issues with electronics causing harm to skin, brain, etc.
 
 Different use cases: everyday / all the time, and just when driving (temporary). Sales is easier for the latter.
 
 #### Consumers
 Consumers are less fickle than designers think. There's a lot of brand loyalty.
 
-
 #### Solution
-Automatic dimming level adjustment and reduction of spot glare, both during driving, would be a nice add-on product that she thinkgs she would be interested in (assuming they fit, etc).
+Automatic dimming level adjustment and reduction of spot glare, both during driving, would be a nice add-on product that she thinks she would be interested in (assuming they fit, etc).
 
 She doesn't want a "smart" device that is frustrating, has doodads that aren't required, requires a subscription, etc. Neither do I! I doubt she would want to replace the lens herself though, maybe the eye doctor will.
-
-
-
 
 ### Pain points I might be able to solve
  * Different polarizer colors, adjustable darkness for a given polarizer.
 Maybe do fancy one with diff colors
  • Match darkening frequency to lighting to smooth it out a bit more
  • Custom-ish 3d printed magnetic sunglasses that fit your existing <magnetic> glasses. Or just do clip ons, not sure yet.
- • Driving in sun and hitting shady spots, that staccato of bright. 
-
-
+ • Driving in sun and hitting shady spots, that staccato of bright and dark.
 
 ### Potential Solutions
 Can I dim an LCD to match the flickering of the ambient light? Should be ~120Hz (double line rate of 60Hz), and supposedly within limit of LCD. Could test with lcd shutter today actually...But would the flickering of the display be annoying enough that it doesn't matter? Would make lighting more consistent in intensity.
@@ -172,8 +166,7 @@ Problems started as cataracts started to develop
 ### Australian guy's wife
 ...
 ### More people to interview
-  * Email guy non contact glucose guy
-  * Australian guys wife?
+
  
 ### Open Questions to Optometrist (Dr. Joan Miller)
 Hi Dr. Miller,
@@ -182,10 +175,10 @@ I am an inventor/engineer living in Hillsboro and I'm trying to figure out if I 
 
 <I can only expect her to answer optometry-related questions from her perspective. She can't comment on market size, what products individual patients have bought, etc> 
 
-I would love to briefly explore the problem space from your perspective.
+While I have some specific questions in mind [1], I would love to briefly explore the problem and solution space from your perspective.
 The project is based on some key assumptions [1], and I would love to have your quick help poking holes in them and briefly exploring the problem space from your perspective. Could we schedule some time in the next few weeks?
 
-If it's relevant, I do have some functioning prototypes I can show.
+If it's relevant, I do have some functioning prototypes I can show too.
 
 Thanks!
 Nolan
