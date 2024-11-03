@@ -7,7 +7,14 @@
      * Good conversations with him over in conversations.
 
 ## Single pane glasses
-  * Wicue / Chamelo. https://www.chamelo.com/pages/innovation. Hilarious animations (in the context of it not being quite the right solution), but it works for a lot of people I think.
+  * Wicue / Chamelo. https://www.chamelo.com/pages/innovation. Hilarious animations (in the context of it not being quite the right solution), but it sure looks cool!
+
+https://github.com/user-attachments/assets/5f12544d-0628-44f0-ac16-6aff512bf75f
+
+https://github.com/user-attachments/assets/c0e95837-4e55-4e44-a7d0-1c0035a50d57
+
+
+
 
 # $15 LCD sunglasses
 Turns out they are only running 1/2 duty cycle! I tried running these myself with full power and they had no problems blocking tesla headlights head on. Powerful but dangerous.
