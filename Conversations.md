@@ -178,19 +178,27 @@ Problems started as cataracts started to develop
 ### Open Questions to Optometrist (Dr. Joan Miller)
 Hi Dr. Miller,
 
-I am an inventor/engineer living in Hillsboro and I'm trying to figure out if I have a good solution for people dealing with light sensitivity and glare. I had a delightful time talking with a patient of yours, Jennifer Raetz, about her research and ways of dealing with her eye issues, and she recommended you as a knowledgeable optometrist that is interested in new ideas.
+I am an inventor/engineer living in Hillsboro and I'm trying to figure out if I have a relevant solution for people sensitive to glare and photophobia. I had a delightful time talking with a patient of yours, Jennifer Raetz, about her research and ways of dealing with her eye issues, and she recommended you as a knowledgeable optometrist that is interested in new ideas.
 
-I have a brief set of questions that it's been hard to find answers to [1], and I think your quick advice would help point me in the right direction. 
+<I can only expect her to answer optometry-related questions from her perspective. She can't comment on market size, what products individual patients have bought, etc> 
 
-I do have a prototype or two I can show if you are interested too.
+I would love to briefly explore the problem space from your perspective.
+The project is based on some key assumptions [1], and I would love to have your quick help poking holes in them and briefly exploring the problem space from your perspective. Could we schedule some time in the next few weeks?
+
+If it's relevant, I do have some functioning prototypes I can show.
 
 Thanks!
 Nolan
 
 [1] 
+
+
+Market size: 
 Questions:
 
-Sunglasses beyond some minimum tint level aren't helpful, as the pupils just dilate again, correct?
+As people Tinted glasses 
+
+Sunglasses beyond some situation-specific minimum tint level and polarization aren't helpful, as the pupils just dilate again, correct?
   * Related: For people with light sensitivity, will making the glasses more shaded actually help or will their pupils just dilate again to a painful level? (do the parts of the brain talk to each other)
 
 What does she think of "covering one eye" A/B test experiments to test the above? (respond back to stackexchange question with answer)
