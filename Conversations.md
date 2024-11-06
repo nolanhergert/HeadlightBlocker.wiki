@@ -171,16 +171,13 @@ Problems started as cataracts started to develop
 ### Open Questions to Optometrist (Dr. Joan Miller)
 Hi Dr. Miller,
 
-I am an inventor/engineer living in Hillsboro and I'm trying to figure out if I have a relevant solution for people sensitive to glare and photophobia. I had a delightful time talking with a patient of yours, Jennifer Raetz, about her research and ways of dealing with her eye issues, and she recommended you as a knowledgeable optometrist that is interested in new ideas.
+I am an inventor and engineer living in Hillsboro and I'm trying to assess if I have a relevant solution for people with photophobia and glare sensitivity. I had a delightful time talking with a patient of yours, Jennifer Raetz, about her research and ways of dealing with her eye issues, and she recommended you as a knowledgeable optometrist that is interested in new ideas.
 
-<I can only expect her to answer optometry-related questions from her perspective. She can't comment on market size, what products individual patients have bought, etc> 
-
-While I have some specific questions in mind [1], I would love to briefly explore the problem and solution space from your perspective.
-The project is based on some key assumptions [1], and I would love to have your quick help poking holes in them and briefly exploring the problem space from your perspective. Could we schedule some time in the next few weeks?
+While I have done some amount of research and prototyping, I would love to briefly explore the problem and solution space from your perspective, in-person if possible.
 
 If it's relevant, I do have some functioning prototypes I can show too.
 
-Thanks!
+Thanks! 
 Nolan
 
 [1] 
