@@ -2,10 +2,9 @@
 Thinking of going with PY32F002/3 for cost (<$.20), size (3x3mm), and 1uA sleep. No external parts, other than decoupling caps. Crazy.
 
 # Power
-Very size concious. I was able to get some 0613 (6mm x 13mm) LIC from CDA, but there are some companies that go down to 0307 apparently, half the size! Not sure what cost is yet, but maybe for rev 2.
-
-[szgscap_lic_tiny.pdf](https://github.com/user-attachments/files/17642017/szgscap_lic_tiny.pdf)
-[(CapSolution) CS LIC Catalog_200104.pdf](https://github.com/user-attachments/files/17642020/CapSolution.CS.LIC.Catalog_200104.pdf)
+Very size concious. I was able to get some 0613 (6mm x 13mm) LIC from CDA, but there are some companies that go down to 0307 apparently, half the size! Not sure what cost is yet, but maybe for rev 2. Same spec different companies.
+  * [szgscap_lic_tiny.pdf](https://github.com/user-attachments/files/17642017/szgscap_lic_tiny.pdf)
+  * [(CapSolution) CS LIC Catalog_200104.pdf](https://github.com/user-attachments/files/17642020/CapSolution.CS.LIC.Catalog_200104.pdf)
 
 ## Sleep states
 
