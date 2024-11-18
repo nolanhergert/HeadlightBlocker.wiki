@@ -19,6 +19,7 @@ I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.
 I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
 
 # Detecting rotation / position change of point light source
+## LEDs as Cameras
 The use case is to continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change.
 
 It is theoretically possible to do this by having surface variations on the LED lens (similar to PIR fresnel lens), which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
