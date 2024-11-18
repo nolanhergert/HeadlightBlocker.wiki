@@ -21,8 +21,13 @@ I tried measuring the current generated in the forward current way, it was too s
 # Detecting rotation / position change of point light source
 The use case is to continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change.
 
-It is theoretically possible to do this by having surface variations on the LED lens, which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
+It is theoretically possible to do this by having surface variations on the LED lens (similar to PIR fresnel lens), which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
 
 I did some tests by shining my phone LED onto the led and slightly rotating the microcontroller, to keep the source lighting constant. It didn't look like there was significant change.
 
 I think I will need either a bigger diode surface, some kind of checkerboard aperture, a special lens, or fall back to periodically updating the camera.
+
+I'm going to just use a camera :) I did some drawing and math and getting a decent resolution wasn't pretty. Much more straightforward to use a camera.
+
+### Gyro
+30 fps camera is .5mA average. Lowest gyro I can see is 3 mA minimum. So no way!
