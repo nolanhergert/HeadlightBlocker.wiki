@@ -18,6 +18,11 @@ I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.
 
 I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
 
+## LED Color
+While it'd be best to use a photodiode, I don't think I need to just yet. And they probably don't come in 0402 sizes and are easily 10X the price. And I want multiple sensors for motion detection, see below.
+
+Let's use LEDs instead. Just based on testing, the red led is quite good, responsive to red, green and a daylight LED light source, but not really blue. Green and blue were not sensitive at all to red light, but are somewhat responsive to bright daylight LED light. Much better than green or blue. I don't trust white, since it's actually a UV led with a phosphor in front that will convert UV to visible light. I don't imagine it works well in reverse :)
+
 # Detecting rotation / position change of point light source
 ## LEDs as Cameras
 The use case is to continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change.
