@@ -1,3 +1,10 @@
+# Power Draw
+This is a graph of current draw (blue) (1mA per division) vs opacity (orange). It's crazy how little current the liquid crystal draws to eventually transition to opaque vs. the capacitance of the medium. I think I have that right.
+
+![image](https://github.com/user-attachments/assets/70666f10-8321-4d7b-ada5-4ad61cf8edd2)
+
+Main way to lessen the power draw is to switch as few columns/rows as possible. At some point, I could test lowering the inversion frequency, this would save a lot of power. Not sure if/when it's necessary though.
+
 # ITO trace placement
 On the one hand, you can make 1000s of the same pattern and shape of LCD into a mass-produced sunglasses lens that goes into clip ons or full sunglasses.
 
