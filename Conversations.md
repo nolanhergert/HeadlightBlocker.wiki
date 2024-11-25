@@ -23,6 +23,14 @@ Don't reveal product or ask "what if" questions.
   * Surveys don't work, as you don't always know the right questions to ask!
 
 # Target market
+## D. Domes
+Driving into sun during sunset is annoying. He just avoids it and waits.
+
+Rearranged his evening activities ~8 years ago to avoid driving at night. Feels a bit trapped in wintertime, as not many hours with light. If he is out at mom's house in the countryside, he just stays overnight. It is much harder for him to drive at night than when he was younger. 
+
+I think he is starting to get cataracts, but his optometrist recommends not getting surgery yet?! He says the effect is different and worse than an unclean windshield.
+
+
 ## John R.'s wife Jennifer
 #### Cataract surgery
 Before, would create a fog-like glare.
