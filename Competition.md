@@ -14,7 +14,10 @@ https://github.com/user-attachments/assets/5f12544d-0628-44f0-ac16-6aff512bf75f
 https://github.com/user-attachments/assets/c0e95837-4e55-4e44-a7d0-1c0035a50d57
 
 
+# Training LCD glasses
+Still don't quite get the pitch for these...
 
+https://senaptec.com/pages/research-science
 
 # $15 LCD sunglasses
 Turns out they are only running 1/2 duty cycle! I tried running these myself with full power and they had no problems blocking tesla headlights head on. Powerful but dangerous.
