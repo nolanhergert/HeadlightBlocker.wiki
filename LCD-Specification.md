@@ -6,7 +6,7 @@
 | Dot Arrangement / Resolution | "Easy" answer is a graphical display with one pixel per square mm. Probably 10 backplanes and 20 segments. <br> However can optimize portions other than directly ahead gradually down to one pixel per 5 square mm. <br> Trying to balance requirements of density, pin count, pupil distance compensation, and cost. |
 | Module Size | Rectangle/circle for now, >30mm and <60mm viewing dimension on each side. Eventually custom per screen maybe? |
 | Color | Monochrome |
-| Driver IC | ML1001 preferable, ML2002 is possible too <br>Route row VCC and GND separate from columns so you can try 1/2 bias? |
+| Driver IC | ML1001 preferable, ML2002 is possible too <br>Route row VCC and GND separate from columns so you can try 1/2 bias? <br>https://github.com/nolanhergert/HeadlightBlocker/wiki/LCD-Theory#12-bias |
 | Operating Temp | -10C - 60C |
 | Storage Temp | -30C - 80C |
 | Back Light | None |
