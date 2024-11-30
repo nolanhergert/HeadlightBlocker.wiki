@@ -89,6 +89,9 @@ Other things that are also important:
   * Duty cycle: Want to be as close to static mode (high duty cycle) as possible for maximum darkness. If you go less, then it starts turning off on you. This requires some special sauce if you want a high resolution display still, or you go for a TFT screen.
 
 # Addressing
+Great intro app note from NXP: 
+[AN3219.pdf](https://github.com/user-attachments/files/17964150/AN3219.pdf)
+
 Great basic diagram from New Vision Display:
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/fc8e2789-44e8-4a70-aaa1-b40679e14cb9)
@@ -96,10 +99,12 @@ https://www.newvisiondisplay.com/multiplex-addressing/
 
 Because my information density is pretty low (only a few big blocks), I can get a high resolution display with only a duty cycle for each "rectangle" I draw. So I need basically a static display driver with a large amount of outputs...
 
-
-
 ## 1/2 Bias
-Do I want to hack in 1/2 voltage for ML1001? (alternate GND and VCC on backplane only chip to be VCC/2). Does not require level shifting data, as you can do changing of voltage *after* data is transferred. It adds some complexity
+Do I want to hack in 1/2 voltage for ML1001? (alternate GND and VCC on backplane only chip to be VCC/2). Does not require level shifting data, as you can do changing of voltage *after* data is transferred. It adds some complexity. Maybe just separately route VCC and GND for the rows out to the PCB?
+
+I don't think it will be necessary initially with FSTN, but it could be more useful later on. Makes for simpler waveforms, but ... eh. Don't know enough yet.
+
+
 
 ### Binary Addressing Technique by Ruckmongathan
 [Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
