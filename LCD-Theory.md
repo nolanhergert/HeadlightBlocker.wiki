@@ -5,6 +5,8 @@ This is a graph of current draw (blue) (1mA per division) vs opacity (orange). T
 
 Main way to lessen the power draw is to switch as few columns/rows as possible. At some point, I could test lowering the inversion frequency, this would save a lot of power. Not sure if/when it's necessary though.
 
+I think this display (dimming LCD glasses) is an FSTN too. Long time to decay.
+
 # ITO trace placement
 On the one hand, you can make 1000s of the same pattern and shape of LCD into a mass-produced sunglasses lens that goes into clip ons or full sunglasses.
 
@@ -94,6 +96,11 @@ https://www.newvisiondisplay.com/multiplex-addressing/
 
 Because my information density is pretty low (only a few big blocks), I can get a high resolution display with only a duty cycle for each "rectangle" I draw. So I need basically a static display driver with a large amount of outputs...
 
+
+
+## 1/2 Bias
+Do I want to hack in 1/2 voltage for ML1001? (alternate GND and VCC on backplane only chip to be VCC/2). Does not require level shifting data, as you can do changing of voltage *after* data is transferred. It adds some complexity
+
 ### Binary Addressing Technique by Ruckmongathan
 [Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
   * Somewhat readable paper! However didn't compare the contrast of his results to other methods. It should do much better than standard multiplex algorithms though. 
@@ -108,6 +115,7 @@ Really just need shift registers in the end. Which the CH32V003 and similar are 
   * Just found a potentially better option though, the ML1001 and ML2002 are COG that are designed for running static LCDs! You just shift the data in, and if you provide your own clock <100Khz, it'll take only .1uA! And supports up to 120 pins! And is COG! And you can kill power externally when you don't want to drive stuff. Here is at least one Alibaba supplier that knows about it (Dongguan Team Source Display, and the one I've been talking with, Shenzhen Hexing Optoelectronic), and there are others in the US. https://www.alibaba.com/product-detail/Custom-Size-Lcd-Screen-7-segment_1600309167857.html
     * <strikethrough>Hopefully the cost isn't much higher.</strikethrough> It's not! Around $1 and around the same setup cost, which is awesome!
     * Other options from datasheet search: https://www.google.com/search?q=site%3Ahttps%3A%2F%2Fwww.orientdisplay.com%2Fwp-content%2Fuploads%2F+pdf+static. All others are square-ish, much bigger, and don't look to have gold bonding pad. Maybe all designed for COB and wire bonding instead of COG? KS0035, SBN1661G, HD66100F, ST7065C. 
+      * Some low-backplane-count drivers allow you to pick static, 2,3,4 duty cycle, but you are still limited to 4 backplanes from what I can tell.
 
 ### Drivers for Scattering Mode LCD
 THIS ISN'T IMPORTANT RIGHT NOW!! But it's interesting...
