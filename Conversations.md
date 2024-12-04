@@ -21,6 +21,11 @@ Don't reveal product or ask "what if" questions.
   * You want to ask, "what are my customers' top problems?". Find evidence of monetizable pain.
   * Smoke test / landing page doesn't work for the simple reason of, with only 1 hit per 100 clicks, how do you know what to optimize on your page? Is 2 2 responses per 100 clicks statistically significant? How do you know you will get a desirable outcome in the end? "It's a multivariate optimization problem and a recipe for going around in circles"
   * Surveys don't work, as you don't always know the right questions to ask!
+# Experts
+
+Potentials: 
+  * Dr. Citek from Pacific: https://www.pacificu.edu/about/directory/people/karl-citek-ms-od-phd-faao
+  * Dr. Eakland from Pacific: https://www.pacificu.edu/about/directory/people/kenneth-eakland-od
 
 # Target market
 ## D. Domes
