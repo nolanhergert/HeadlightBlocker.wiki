@@ -33,7 +33,7 @@ Let's use LEDs instead. Based on testing with 5mm leds:
 ## LEDs as Cameras
 The use case is to detect if continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change.
 
-I think the best way to do this is to have tiny pinholes on a dark surface covering the LEDs (such as black electrical tape for now) with the lenses staggered on different spots on each LED. By having the holes roughly the size of the active LED surface and by changing the positions, you should be able to calculate motion with some precision by the change in sensed light on each LED. 
+I think the best way to do this is to have tiny pinholes on a dark surface covering the LEDs (such as black electrical tape for now) with the pinholes staggered on different relative spots for each LED. By having the holes roughly the size of the active LED surface and by changing the positions, you should be able to calculate motion with some precision by the change in sensed light on each LED.
 ![image](https://github.com/user-attachments/assets/74f5403b-bfa7-4023-ae18-a62e66fee277)
 
 However note that this method doesn't replace having a camera. You still need a lot of pixels to accurately picture the scene with. And much more straightforward to use an already-done CMOS camera sensor for now.
