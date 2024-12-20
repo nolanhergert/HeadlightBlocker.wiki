@@ -1,9 +1,13 @@
-### Cost
-  * Consider swapping out switching regulators to use CH32V003 on-board adc/op-amp/pwm. Saves $.10 in parts cost + $3 for extended part. But might not be as efficient?
-    * Many folks just recommend using the chip and be done.
-    * CNLohr has a nice nixie tube example.
-  * Lower cost slightly ($.50?) and probably increase frame rate and headache by switching from OV2640 to OV7670. No hardware changes needed, w00t.
-  * CH32X033 or CH641?
+### Polarizer
+  * I think I want to have a higher transmission polarizer ("worse") for nighttime driving, at least to be legal. 
+    * Follow up with Rina Tech in person? Had a conversation with Sunny over wechat and they thought that their polarizer film didn't have anti-glare properties and so it wouldn't be appropriate for glasses. It would be worth trying again at some point. They want a spec to know you're a pro and ready to buy.
+    * I had another conversation with a different company on alibaba. They were selling colored polarizer sheets and wanted 10K meters of MOQ before talking about a custom tint.
+
+### Camera
+  * Want even smaller and cheaper and wider angle, but not a priority right now.
+  * Talked with a company in HK trade show, but there are a bunch that will do custom designs. 
+  * Maybe ask Steven at Opulo (LumenPNP) since they did something similar, getting a custom camera. 10s of vendors and some will work with small fry like him.
+
 #### LCD
   * Instead of having 2-3 CH32V003 running custom driving firmware, can maybe do a custom COB instead? Will reduce connector size and size of center module. But likely increase cost. Emailed the international Sitronix sales rep to see what options were. 
   * Is plastic desirable?
