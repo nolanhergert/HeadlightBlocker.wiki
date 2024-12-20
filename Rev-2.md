@@ -9,7 +9,6 @@
   * Maybe ask Steven at Opulo (LumenPNP) since they did something similar, getting a custom camera. 10s of vendors and some will work with small fry like him.
 
 #### LCD
-  * Instead of having 2-3 CH32V003 running custom driving firmware, can maybe do a custom COB instead? Will reduce connector size and size of center module. But likely increase cost. Emailed the international Sitronix sales rep to see what options were. 
   * Is plastic desirable?
     * Glass feels more premium, less scratchable
     * However flexible plastic is easier to bend into a shape. However, it's still quite flimsy, can come out?
