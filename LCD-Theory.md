@@ -1,5 +1,5 @@
 # Power Draw
-This is a graph of current draw (blue) (1mA per division) vs opacity (orange). Time is 10ms per division. It's crazy how little current the liquid crystal draws to eventually transition to opaque vs. the capacitance of the medium. I think I have that right.
+This is a graph of current draw (blue) (1mA per division) vs opacity (orange) for FSTN "shutter" / dimming LCD glasses. Time is 10ms per division. It's crazy how little current the liquid crystal draws to eventually transition to opaque vs. the capacitance of the medium. I think I have that right.
 
 ![image](https://github.com/user-attachments/assets/70666f10-8321-4d7b-ada5-4ad61cf8edd2)
 
