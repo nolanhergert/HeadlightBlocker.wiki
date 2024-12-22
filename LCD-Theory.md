@@ -101,10 +101,14 @@ Because my information density is pretty low (only a few big blocks), I can get 
 
 ## 1/2 Bias
 Do I want to hack in 1/2 voltage for ML1001? (alternate GND and VCC on backplane only chip to be VCC/2). Does not require level shifting data, as you can do changing of voltage *after* data is transferred. It adds some complexity. Maybe just separately route VCC and GND for the rows out to the PCB?
+  * This is apparently bad for the chip, says ChatGPT. Latch up?
 
-I don't think it will be necessary initially with FSTN, but it could be more useful later on. Makes for simpler waveforms, but ... eh. Don't know enough yet.
+Don't need to. Will need to play around with algorithms:
 
+![image](https://github.com/user-attachments/assets/0fe914ae-418f-414b-afd5-bc6cd12b7d92)
+![image](https://github.com/user-attachments/assets/b7b607b0-adf1-42dd-b608-07842d65c795)
 
+But it's ok to just use BAT below on larger pixel blocks to show text.
 
 ### Binary Addressing Technique by Ruckmongathan
 [Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf](https://github.com/nolanhergert/HeadlightBlocker/files/13947236/Binary_addressing_technique_with_duty_cycle_control_for_LCDs.pdf)
