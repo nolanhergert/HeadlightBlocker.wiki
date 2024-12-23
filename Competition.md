@@ -1,4 +1,7 @@
-# "Competitors"
+# $10 yellow night glasses
+
+
+## Similar LCD solutions
   * Virtual Visor. Team at Bosch that is doing/did much the same, just on a visor.
   * Dyneye, ran by Chris Mullin. 
      * Burnt through close to a million dollars (https://www.sbir.gov/sbc/dynamic-eye-inc). 
