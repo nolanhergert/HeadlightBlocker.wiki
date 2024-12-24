@@ -37,6 +37,8 @@ They are able to sell Avulux lenses, but the lenses are fairly new. Only one pap
 
 I talked with a Pacific student, Peter, he was open to any questions too.
 
+Recommended talking with Dr. Aaron Salzano at Pacific for more performance eyewear and research questions. Dr. Karl Citek is hard to reach.
+
 Would definitely be a great place to ask follow up questions 
 
 ## D. Domes
