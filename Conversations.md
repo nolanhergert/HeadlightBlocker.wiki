@@ -28,6 +28,17 @@ Potentials:
   * Dr. Eakland from Pacific: https://www.pacificu.edu/about/directory/people/kenneth-eakland-od
 
 # Target market
+## Dr. Andrea Kwiecien O.D.
+Visited her teams' practice at Specs 20/20. Suffers from occasional migraines.
+
+Dynamic light reactiveness would be a huge thing. Alternating dark and light when driving in sun and shade. Didn't mention headlights. Maybe can get away with simpler solution?
+
+They are able to sell Avulux lenses, but the lenses are fairly new. Only one paper supports the findings, need more information to come out about it.
+
+I talked with a Pacific student, Peter, he was open to any questions too.
+
+Would definitely be a great place to ask follow up questions 
+
 ## D. Domes
 Driving into sun during sunset is annoying. He just avoids it and waits.
 
