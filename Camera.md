@@ -7,7 +7,7 @@ I have no clue on pricing. Others that might be low cost:
 
 | Camera  | GC0308 | OV7675 | Endoscope cam (OV6920) |
 |------------|-------------|----|----|
-| Cost  | ?? | ?? | ?? |
+| Cost  | ?? | ?? | $.50 for sensor from Shenzhen Caiyusheng |
 | Size  | 3x2 mm  | 3x3 mm | 1x1mm |
 | Standby current | 10 uA | 20 uA | ?? |
 | Wakeup time | ?? | ?? | ?? |
