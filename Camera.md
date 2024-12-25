@@ -7,11 +7,11 @@ I have no clue on pricing. Others that might be low cost:
 
 | Camera  | GC0308 | OV7675 | Endoscope cam (OV6920) |
 |------------|-------------|----|----|
-| Cost  | ?? | ?? | $.50 for sensor from Shenzhen Caiyusheng |
+| Cost  | ?? | ?? | $.50 for sensor from Shenzhen Caiyusheng Electronics Ltd. |
 | Size  | 3x2 mm  | 3x3 mm | 1x1mm |
 | Standby current | 10 uA | 20 uA | ?? |
 | Wakeup time | ?? | ?? | ?? |
-| Interface | | | | NTSC, annoying potentially? |
+| Interface | | | | NTSC, seems very annoying! |
 
   * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html (7.5mm connector, half size I think!)
     * ArduCam says (over email) that it's $2k NRE to find a 120 FOV lens :-( that is 1/9". Still don't quite understand why.
