@@ -44,6 +44,14 @@ A related phenomena is the shape of the pixel. If you have a square pixel with h
 
 I should make a video about this...
 
+## Shenzhen Hexing Optical Options
+![image](https://github.com/user-attachments/assets/cdb531a6-8e9b-44a9-9dbe-3797f6ebd710)
+
+![image](https://github.com/user-attachments/assets/a4f94ff2-deff-4f1a-895c-56b7bba36536)
+
+![image](https://github.com/user-attachments/assets/e82bae63-4472-4fd7-a5a3-368c79a44904)
+
+
 ## Transparency
 Not much you can do about this for segmented displays apparently, other than keep it at the "two-polarizer" limit of 50% light loss and don't add additional filters if not needed.
 
