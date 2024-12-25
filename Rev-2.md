@@ -13,3 +13,6 @@
     * Glass feels more premium, less scratchable
     * However flexible plastic is easier to bend into a shape. However, it's still quite flimsy, can come out?
     * Probably hard to bend glass/plastic after LCD printing
+
+### PCB
+Some notes there already, specifically smaller LIC: https://github.com/nolanhergert/HeadlightBlocker/wiki/PCB
