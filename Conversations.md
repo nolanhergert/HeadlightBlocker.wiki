@@ -464,7 +464,7 @@ Virtual Visor:
   * Manufacturing, they were getting their hands dirty
   * When it comes to manufacturing, they have costs
 
-How money money to go to production?
+How much money to go to production?
   * Do as realistic of a simulation as you possibly can of a kickstarter and costs. Where does time go,
   * He hasn't been through it himself
 
