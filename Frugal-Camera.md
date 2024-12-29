@@ -2,6 +2,7 @@ While for now it's very convenient to have a camera module as opposed to DIYing 
   1. A new bright object has entered the scene
   2. The user's head has rotated
   3. A bright object has moved / changed size
+  4. Stretch: #2 or #3, but figure out by how much...(no camera update needed)
 
 While #1 is fairly easily solvable with one light sensor, #2 and #3 are trickier.
 
