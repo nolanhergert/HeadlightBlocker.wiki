@@ -38,4 +38,4 @@ Use dry solder paste and a stencil. Not too hard to do, and don't need solder ba
   * Also tape chip onto back of stencil so it can't deform easily.
 
 ## Motion sensing
-See: https://github.com/nolanhergert/HeadlightBlocker/wiki/Frugal-Motion-Detection
+See: https://github.com/nolanhergert/HeadlightBlocker/wiki/Frugal-Camera
