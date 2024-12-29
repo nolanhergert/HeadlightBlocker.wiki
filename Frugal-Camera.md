@@ -1,14 +1,24 @@
-If you set up your code right, LEDs work as photodiodes.
+While for now it's very convenient to have a camera module as opposed to DIYing it with deconvolution of a photodiode array with a pinhole lens (might get to it at some point though) the camera draws a significant amount of current (40mA) when on. So, I need to have the camera shut off as long as possible to conserve power, but still need to detect when various things in the scene change, like:
+  1. A new bright object has entered the scene
+  2. The user's head has rotated
+  3. A bright object has moved / changed size
 
+While #1 is fairly easily solvable with one light sensor, #2 and #3 are trickier.
+
+## LEDs as frugal photodiode pixels
 A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
 
 Importantly, you can cheaply (power-wise) do this work while the microcontroller is asleep. 
   * Reverse bias an LED or two before going to sleep. Set wakeup source to be those GPIO pins or a timer
-  * On wakeup, check source
+  * On wakeup, check the source of the wakeup
   * Rotate amongst the LEDs that you go to reverse bias, so that you can continually detect light even though it takes 250ms for an individual LED to decay in worst-case darkness.
 
-If you want to also emit light, then some people add a current limiting resistor, although it should be fine if you just blink for a short time.
+To detect motion, I think the best way to do this is to have tiny pinholes on a dark surface covering the LEDs (such as black electrical tape for now) with the pinholes staggered on different relative spots for each LED. By having the holes roughly the size of the active LED surface and by changing the positions, you should be able to calculate motion with some precision by the change in sensed light on each LED.
+![image](https://github.com/user-attachments/assets/74f5403b-bfa7-4023-ae18-a62e66fee277)
 
+However note that this method doesn't replace having a camera. It still is really nice to have lens-focused pixels to accurately picture the scene with. And much more straightforward to use an already-done CMOS camera sensor for now.
+
+### LED measurements
 **Don't plug in the microcontroller into a breadboard or have extra wires!** (or touch it) It adds ... capacitance? Something...it thinks there is light when there isn't.
 
 I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.0V, although can be higher with aperture.
@@ -29,14 +39,6 @@ Let's use LEDs instead. Based on testing with 5mm leds:
   * Green and blue were not sensitive at all to red light, but are somewhat responsive to bright daylight LED light.
   * I don't trust white, since it's actually a UV led with a phosphor in front that will convert UV to visible light. I don't imagine it works well in reverse :)
 
-# Detecting rotation / position change of point light source
-## LEDs as Cameras
-The use case is to detect if continue blocking the point source of the sun through a car or head rotation even though the lighting amount doesn't change.
-
-I think the best way to do this is to have tiny pinholes on a dark surface covering the LEDs (such as black electrical tape for now) with the pinholes staggered on different relative spots for each LED. By having the holes roughly the size of the active LED surface and by changing the positions, you should be able to calculate motion with some precision by the change in sensed light on each LED.
-![image](https://github.com/user-attachments/assets/74f5403b-bfa7-4023-ae18-a62e66fee277)
-
-However note that this method doesn't replace having a camera. You still need a lot of pixels to accurately picture the scene with. And much more straightforward to use an already-done CMOS camera sensor for now.
 
 ### Other Methods I tried
 It is theoretically possible to do this by having surface variations on the LED lens (similar to PIR fresnel lens), which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
