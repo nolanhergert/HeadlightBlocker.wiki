@@ -1,7 +1,7 @@
 While for now it's very convenient to have a camera module as opposed to DIYing it with deconvolution of a photodiode array with a pinhole lens (might get to it at some point though) the camera draws a significant amount of current (40mA) when on. So, I need to have the camera shut off as long as possible to conserve power, but still need to detect when various things in the scene change, like:
   1. A new bright object has entered the scene
   2. The user's head has rotated
-  3. A bright object has moved / changed size
+  3. A bright object has moved or changed size
   4. Stretch: #2 or #3, but figure out by how much...(no camera update needed)
 
 While #1 is fairly easily solvable with one light sensor, #2 and #3 are trickier.
