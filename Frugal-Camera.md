@@ -18,6 +18,10 @@ To detect motion, I think the best way to do this is to have tiny pinholes on a 
 
 However note that this method doesn't replace having a camera. It still is really nice to have lens-focused pixels to accurately picture the scene with. And much more straightforward to use an already-done CMOS camera sensor for now.
 
+I also prefer LEDs over photodiodes as they come in 0402 sizes and are easily 1/10 the price. And I want multiple sensors for motion detection.
+
+Let's use LEDs instead. 
+
 ### LED measurements
 **Don't plug in the microcontroller into a breadboard or have extra wires!** (or touch it) It adds ... capacitance? Something...it thinks there is light when there isn't.
 
@@ -31,14 +35,11 @@ I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.
 
 I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
 
-## LED Color
-While it'd be best to use a photodiode, I don't think I need to just yet. And they probably don't come in 0402 sizes and are easily 10X the price. And I want multiple sensors for motion detection, see below.
-
-Let's use LEDs instead. Based on testing with 5mm leds:
+### LED Color
+Based on testing with 5mm leds:
   * Red led is very responsive to red, green and a daylight LED light source, but not really blue. 
   * Green and blue were not sensitive at all to red light, but are somewhat responsive to bright daylight LED light.
   * I don't trust white, since it's actually a UV led with a phosphor in front that will convert UV to visible light. I don't imagine it works well in reverse :)
-
 
 ### Other Methods I tried
 It is theoretically possible to do this by having surface variations on the LED lens (similar to PIR fresnel lens), which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
