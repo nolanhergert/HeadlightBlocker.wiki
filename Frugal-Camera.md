@@ -9,6 +9,11 @@ While #1 is fairly easily solvable with one light sensor, #2 and #3 are trickier
 ## LEDs as frugal photodiode pixels
 A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
 
+### Firmware/electrical
+Should I do forward bias or reverse bias?
+
+Supposedly forward bias has no 
+#### GPIO reverse bias
 Importantly, you can cheaply (power-wise) do this work while the microcontroller is asleep. 
   * Reverse bias an LED or two before going to sleep. Set wakeup source to be those GPIO pins or a timer
   * On wakeup, check the source of the wakeup
