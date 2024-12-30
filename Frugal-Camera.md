@@ -12,12 +12,18 @@ A cheap way to implement it is to reverse bias the LED and wait for the floating
 ### Firmware/electrical
 Should I do forward bias or reverse bias?
 
-Supposedly forward bias has no 
+While forward bias has less/no dark noise, it is also a *lot* less sensitive based on my measurements below. So unusable for my application.
+
+Reverse bias works very nicely from my experiments. 
 #### GPIO reverse bias
-Nice, as you can wait for decay while the microcontroller is asleep. Also, it's fairly robust to noise as the noise average is 0 long-term but very much not 0 short-term.
+Nice, as you can wait for decay while the microcontroller is asleep. Also, it's fairly robust to noise as the electromagnetic noise average is 0 long-term but very much not 0 short-term.
   * Reverse bias an LED or two before going to sleep. Set wakeup source to be those GPIO pins or a timer
   * On wakeup, check the source of the wakeup
   * Rotate amongst the LEDs that you go to reverse bias, so that you can continually detect light even though it takes 250ms for an individual LED to decay in worst-case darkness.
+
+#### ADC reverse bias
+Similar to above, except instead of waiting for GPIO to flip to negative, you can do an ADC reading after some time (50ms barely works) and see the 10 or 12-bit ADC value! Also works well! And doesn't require amplification and is still low power! And will probably have lower capacitance on real board with shorter wires, smaller LED, etc.
+
 
 To detect motion, I think the best way to do this is to have tiny pinholes on a dark surface covering the LEDs (such as black electrical tape for now) with the pinholes staggered on different relative spots for each LED. By having the holes roughly the size of the active LED surface and by changing the positions, you should be able to calculate motion with some precision by the change in sensed light on each LED.
 ![image](https://github.com/user-attachments/assets/74f5403b-bfa7-4023-ae18-a62e66fee277)
