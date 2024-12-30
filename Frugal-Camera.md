@@ -14,7 +14,7 @@ Should I do forward bias or reverse bias?
 
 Supposedly forward bias has no 
 #### GPIO reverse bias
-Importantly, you can cheaply (power-wise) do this work while the microcontroller is asleep. 
+Nice, as you can wait for decay while the microcontroller is asleep. Also, it's fairly robust to noise as the noise average is 0 long-term but very much not 0 short-term.
   * Reverse bias an LED or two before going to sleep. Set wakeup source to be those GPIO pins or a timer
   * On wakeup, check the source of the wakeup
   * Rotate amongst the LEDs that you go to reverse bias, so that you can continually detect light even though it takes 250ms for an individual LED to decay in worst-case darkness.
