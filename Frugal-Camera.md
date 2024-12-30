@@ -28,7 +28,7 @@ I also prefer LEDs over photodiodes as they come in 0402 sizes and are easily 1/
 
 Let's use LEDs instead. 
 
-### LED measurements
+#### LED measurements
 **Don't plug in the microcontroller into a breadboard or have extra wires!** (or touch it) It adds ... capacitance? Something...it thinks there is light when there isn't.
 
 I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.0V, although can be higher with aperture.
@@ -40,6 +40,9 @@ I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.
 | Direct sun | 100000 | 0.3 ms +/- .01ms |
 
 I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
+
+### Using ADC
+Forward bias directly into adc pin on an arduino is very noisy. From 60 hz noise, etc. Also doesn't seem to be sensitive enough, somehow, even after averaging.
 
 ### LED Color
 Based on testing with 5mm leds:
