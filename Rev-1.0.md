@@ -17,12 +17,10 @@ This product is an intuitive sunglasses-type device that quickly adjusts to ambi
 
 ## Goals
 
- - Diminish glaring light sources without significantly inhibiting light transmission of the rest of the scene.
+ - Diminish glaring (and periodically repeating? 60hz) light sources without significantly inhibiting light transmission of the rest of the scene.
  - Electronics need able to be incorporated into glasses and clip-on form factors.
+ - Does not distort vision
  - 
- - 
-
-reduce discomfort and disability glare.
 
 
 A bit more specific about what it needs to do. Not getting into hard metrics yet, just broad categories of tasks that it needs to be able to perform.
