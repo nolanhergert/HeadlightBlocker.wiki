@@ -278,8 +278,12 @@ First user interview trying to follow "Continuous Discovery Habits", great book!
 
 # Non-Target Market
 
+## Stormbots mentor
+Happy chemistrie clips user. His eyes are just sensitive to <daytime> light, and his sunglasses apparently completely solve that problem for him.
+
+He mentioned night-time driving was a problem for him (glare), but he tries to avoid it. Forgot to ask how annoying that part is for him.
 ## Policemen
-_At first I thought they would be great candidates because they drive a lot, blocking bright headlights / sun was the least of their day to day problems! Maybe because they are generally younger. Below are notes of actual pain points. Caveat: I've only interviewed one so far_
+_At first I thought they would be great candidates because they drive a lot, but it turns out for a sample size of 1 blocking bright headlights / sun was the least of their day to day problems! Maybe because they are generally younger. Below are notes of actual pain points. _
 
 Moving away from hip holsters, onto shoulders
 
