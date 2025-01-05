@@ -20,7 +20,7 @@ This product is an intuitive sunglasses-type device that quickly adjusts to ambi
  - Diminish glaring (and periodically repeating? 60hz) light sources without significantly inhibiting light transmission of the rest of the scene.
  - Electronics need able to be incorporated into glasses and clip-on form factors.
  - Does not distort vision
- - 
+ - Battery should last at least 4 hours and ideally be unobtrusive.
 
 
 A bit more specific about what it needs to do. Not getting into hard metrics yet, just broad categories of tasks that it needs to be able to perform.
