@@ -45,7 +45,7 @@ I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.
 | Rear red lights on Model 3, not braking | 11 | ?? |
 | Sunny/cloudy day inside  | 30 | 80ms +/- 2ms  |
 | Pitch black Tesla Model 3 Daytime Running Lights ?? feet away | 40 | ?? |
-| Pitch black Tesla Model 3 Headlights in beam 60 feet away | 45 | ?? |
+| Pitch black Tesla Model 3 Headlights in beam 60 feet away, still painful! | 45 | ?? |
 | Pitch black Tesla Model 3 Headlights in beam 30 feet away | 250 | ?? |
 | Pitch black Tesla Model 3 Headlights in beam 10 feet away | 1500 | ?? |
 | Direct sun | 100000 | 0.3 ms +/- .01ms |
