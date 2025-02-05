@@ -42,7 +42,12 @@ I'm observing with a red 0805 led at 3.3V or 5V, not sure. Will be smaller on 1.
 | -------- | ----- | ------- |
 | Pitch black | .0001 | 250ms +/- .5ms |
 | Pitch black with simulated headlight  | ?? | 150ms |
+| Rear red lights on Model 3, not braking | 11 | ?? |
 | Sunny/cloudy day inside  | 30 | 80ms +/- 2ms  |
+| Pitch black Tesla Model 3 Daytime Running Lights ?? feet away | 40 | ?? |
+| Pitch black Tesla Model 3 Headlights in beam 60 feet away | 45 | ?? |
+| Pitch black Tesla Model 3 Headlights in beam 30 feet away | 250 | ?? |
+| Pitch black Tesla Model 3 Headlights in beam 10 feet away | 1500 | ?? |
 | Direct sun | 100000 | 0.3 ms +/- .01ms |
 
 I tried measuring the current generated in the forward current way, it was too small to measure with multimeter.
