@@ -7,18 +7,21 @@ While for now it's very convenient to have a camera module as opposed to DIYing 
 While #1, #2, and #3 are fairly easily solvable with one light sensor and a pinhole lens, #4 is tricky, but required to get super low power use that enables a compact size.
 
 ## Cheap light sensing
-What I want is a tiny, cheap, noise-resistant, and very-low-power method of sensing when the scene has moved in various ways.
+What I want is a tiny, cheap, noise-resistant, sensitive (1-10 lux), high dynamic range (up to 100000 lux), and very-low-power method of sensing when the scene has moved in various ways. No big deal :)
 
-
-A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to LOW, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
+The current method I'm looking into now:
+  * Try to use LEDs instead of photodiodes. They are much smaller, cheaper, double as visible light emitters, and hopefully will be sensitive enough.
+  * Reverse bias 
+    * This increases the depletion region, making them more sensitive at the cost of increased (minimal) dark current. Not sure how much more sensitive yet over using no-bias. https://www.youtube.com/watch?v=KgKcbW77txY is a good intro video, as well as the solar panel IV curve explainer. 
+  * Method: Reverse bias, then remove voltage on high side, and wait some time before reading their decreased voltage with an ADC.
+    * A higher-resolution variant than the MERL paper: Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
+    * While this is much slower than using an op-amp, it's much lower power and looks to complete within 5ms or so for a dark scene, which is enough.
+    * This is harder to do if you need to detect a comparatively dim source in a bright sunlit scene. I think requires increasing bit depth by oversampling.
+  * Noise resistance
+    * I am hearing the problem is the floating pin during decay. But I'm not sure.
+    * I get pretty good results by having a "dark" LED (painted) that captures similar EMI due to placement and measures dark current and does temperature compensation. Although I don't think it's strictly necessary for the latter (I am just sensing motion on a 10s time scale), but probably there's a better solution for EMI.
 
 ### Firmware/electrical
-What I want is a noise-resistant 
-Should I do forward bias or reverse bias?
-
-While forward bias has less/no dark noise, it is also a *lot* less sensitive based on my measurements below. So unusable for my application.
-
-Reverse bias works very nicely from my experiments. 
 #### GPIO reverse bias
 Nice, as you can wait for decay while the microcontroller is asleep. Also, it's fairly robust to noise as the electromagnetic noise average is 0 long-term but very much not 0 short-term.
   * Reverse bias an LED or two before going to sleep. Set wakeup source to be those GPIO pins or a timer
