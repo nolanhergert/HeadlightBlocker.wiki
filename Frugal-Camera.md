@@ -6,10 +6,14 @@ While for now it's very convenient to have a camera module as opposed to DIYing 
 
 While #1, #2, and #3 are fairly easily solvable with one light sensor and a pinhole lens, #4 is tricky, but required to get super low power use that enables a compact size.
 
-## LEDs as frugal photodiode pixels
-A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to 0, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
+## Cheap light sensing
+What I want is a tiny, cheap, noise-resistant, and very-low-power method of sensing when the scene has moved in various ways.
+
+
+A cheap way to implement it is to reverse bias the LED and wait for the floating pin voltage to drop to LOW, as described in this MERL paper. Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
 
 ### Firmware/electrical
+What I want is a noise-resistant 
 Should I do forward bias or reverse bias?
 
 While forward bias has less/no dark noise, it is also a *lot* less sensitive based on my measurements below. So unusable for my application.
