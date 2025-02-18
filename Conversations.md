@@ -26,6 +26,9 @@ Don't reveal product or ask "what if" questions.
 Potentials: 
   * Dr. Citek from Pacific: https://www.pacificu.edu/about/directory/people/karl-citek-ms-od-phd-faao
   * Dr. Eakland from Pacific: https://www.pacificu.edu/about/directory/people/kenneth-eakland-od
+  * John Carmack: https://x.com/ID_AA_Carmack/status/1879555254141993406
+  * Australian guy's wife
+
 
 # Target market
 ## Dr. Andrea Kwiecien O.D.
