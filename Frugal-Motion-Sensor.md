@@ -22,7 +22,8 @@ The current method I'm looking into now:
     * I get pretty good results by having a "dark" LED (painted) that captures similar EMI due to placement and measures dark current and does temperature compensation. Although I don't think it's strictly necessary for the latter (I am just sensing motion on a 10s time scale), but probably there's a better solution for EMI.
   * Algorithm for determining motion
   * Algorithm for determining head movement amount (assuming constant scene)
-    * Can't make precise sizes for pinhole lenses.
+    * Can't make perfectly precise sizes for pinhole lenses. So some amount of nonlinearity (small motion in center of sensor with imprecise hole size does *not* produce a change in brightness level), but other sensors will pick up on it.
+    * 
 
 ### Firmware/electrical
 #### GPIO reverse bias
