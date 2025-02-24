@@ -14,6 +14,7 @@ The current method I'm looking into now:
   * Reverse bias 
     * This increases the depletion region, making them more sensitive at the cost of increased (minimal) dark current. Not sure how much more sensitive yet over using no-bias. https://www.youtube.com/watch?v=KgKcbW77txY is a good intro video, as well as the solar panel IV curve explainer. 
   * Method: Reverse bias, then remove voltage on high side, and wait some time before reading their decreased voltage with an ADC.
+    * Well-explained here: https://community.silabs.com/s/article/using-adc-to-measure-a-current-source-with-no-external-components?language=en_US
     * A higher-resolution variant than the MERL paper: Very Low-Cost Sensing and Communication Using Bidirectional LEDs. Another more detailed paper: A Low-cost Optical Sensing Device Based on Paired Emitter-detector Light Emitting Diodes
     * While this is much slower than using an op-amp, it's much lower power and looks to complete within 5ms or so for a dark scene, which is enough.
     * This is harder to do if you need to detect a comparatively dim source in a bright sunlit scene. I think requires increasing bit depth by oversampling.
