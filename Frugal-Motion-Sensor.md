@@ -11,6 +11,8 @@ What I want is a tiny, cheap, noise-resistant, sensitive (1-10 lux), high dynami
 
 The current method I'm looking into now:
   * Try to use LEDs instead of photodiodes. They are much smaller, cheaper, double as visible light emitters, and hopefully will be sensitive enough.
+    * Great article: https://learnmaketeachshare.org/sensors%20and%20circuits/2018/10/30/using-leds-to-measure-narrow-spectral-bands.html
+    * Not sure if I want phototransistors though. Only $.02 and much more sensitive. But not sure I want that necessarily.
   * Reverse bias 
     * This increases the depletion region, making them more sensitive at the cost of increased (minimal) dark current. Not sure how much more sensitive yet over using no-bias. https://www.youtube.com/watch?v=KgKcbW77txY is a good intro video, as well as the solar panel IV curve explainer. 
   * Method: Reverse bias, then remove voltage on high side, and wait some time before reading their decreased voltage with an ADC.
