@@ -23,7 +23,7 @@ The current method I'm looking into now:
   * Algorithm for determining motion
   * Algorithm for determining head movement amount (assuming constant scene)
     * Can't make perfectly precise sizes for pinhole lenses. So some amount of nonlinearity (small motion in center of sensor with imprecise hole size does *not* produce a change in brightness level), but other sensors will pick up on it.
-    * 
+    * Only need to solve the problem of optical flow between two adjacent frames. (how much angle did it move?). It won't jump a bunch.
 
 ### Firmware/electrical
 #### GPIO reverse bias
