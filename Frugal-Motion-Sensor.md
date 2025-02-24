@@ -20,6 +20,9 @@ The current method I'm looking into now:
   * Noise resistance
     * I am hearing the problem is the floating pin during decay. But I'm not sure.
     * I get pretty good results by having a "dark" LED (painted) that captures similar EMI due to placement and measures dark current and does temperature compensation. Although I don't think it's strictly necessary for the latter (I am just sensing motion on a 10s time scale), but probably there's a better solution for EMI.
+  * Algorithm for determining motion
+  * Algorithm for determining head movement amount (assuming constant scene)
+    * Can't make precise sizes for pinhole lenses.
 
 ### Firmware/electrical
 #### GPIO reverse bias
