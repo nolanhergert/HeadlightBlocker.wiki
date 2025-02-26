@@ -44,6 +44,10 @@ Recommended talking with Dr. Aaron Salzano at Pacific for more performance eyewe
 
 Would definitely be a great place to ask follow up questions 
 
+### Follow up
+Pay for consultation time that is *not* an eye exam. Since it's not ethical/legal to bill as an eye exam!
+* <google> Are sunglasses really effective for most people? Do the darkness tints matter?
+
 ## D. Domes
 Driving into sun during sunset is annoying. He just avoids it and waits.
 
