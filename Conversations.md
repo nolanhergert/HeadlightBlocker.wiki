@@ -284,6 +284,8 @@ First user interview trying to follow "Continuous Discovery Habits", great book!
 
 
 # Non-Target Market
+## Happy sunglasses wearers
+* Just need them for UV protection and a slight bit of light reduction
 
 ## Stormbots mentor
 Happy chemistrie clips user. His eyes are just sensitive to <daytime> light, and his sunglasses apparently completely solve that problem for him.
