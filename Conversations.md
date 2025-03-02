@@ -48,6 +48,19 @@ Would definitely be a great place to ask follow up questions
 Pay for consultation time that is *not* an eye exam. Since it's not ethical/legal to bill as an eye exam!
 * <google> Are sunglasses really effective for most people? Do the darkness tints matter?
 
+## Ginger H.
+After lasik surgery, her eyes became even more sensitive. However, she wants bright light at home, so it's not that. She mentioned cloudy days (presumably with sun shining through) that were especially annoying.
+
+Currently puts on granny glasses over her existing glasses for different situations. However the granny glasses are too dark for reading phone, so she needs to take them off.
+
+She also <used to> drive a motorcycle, which has its own constraints on form factor (helmet foam pushing in on side)
+
+In certain parts of the year near sunset, driving up bald peak road is blinding. In a stick shift car, you don't have hands to use for blocking sun.
+
+Interestingly she didn't mention night time headlight traffic as an issue, despite driving to the countryside frequently. Although she did mention driving back from Seattle can be annoying headlight wise.
+
+Would be willing to be a prototype person! Wants to encourage me to continue development. Was fine with the sunglasses form factor.
+
 
 ## D. Domes
 Driving into sun during sunset is annoying. He just avoids it and waits.
