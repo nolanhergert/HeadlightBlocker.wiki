@@ -38,9 +38,15 @@ Nice, as you can wait for decay while the microcontroller is asleep. Also, it's 
 #### ADC reverse bias
 Similar to above, except instead of waiting for GPIO to flip to negative, you can do an ADC reading after some time (50ms barely works) and see the 10 or 12-bit ADC value! Also works well! And doesn't require amplification and is still low power! And will probably have lower capacitance on real board with shorter wires, smaller LED, etc.
 
-
+## Algorithm
 To detect motion, I think the best way to do this is to have tiny pinholes on a dark surface covering the LEDs (such as black electrical tape for now) with the pinholes staggered on different relative spots for each LED. By having the holes roughly the size of the active LED surface and by changing the positions, you should be able to calculate motion with some precision by the change in sensed light on each LED.
 ![image](https://github.com/user-attachments/assets/74f5403b-bfa7-4023-ae18-a62e66fee277)
+
+In the easy case, this produces a ring of uncertainty around the center of each sensor relative to the hole. You know the angle of displacement, but you don't know what direction it is! By having multiple sensors, you can trilaterate the solution (same as GPS or wireless relative signal strength calculation). 
+  * Here is a nice paper: "An Algebraic Solution to the Multilateration Problem", https://ciis.lcsr.jhu.edu/lib/exe/fetch.php?media=courses:446:2016:446-2016-08:algebraicmultilaterationnorrdine.pdf. He recommends using Recursive-Least-Squares to more quickly update the results, but apparently that takes more computation, not sure.
+  * Some rings are wider than others, depending on the size of your aperture relative to the sensor. If it's not perfectly the same size, then there are a number of angles that have the same brightness to the sensor.
+
+However, this is further complicated by the fact that I am imaging a *scene*, with potentially multiple sources of light. Assuming a good camera picture at the start, I basically need to estimate what the scene *would* be on the sensor, from different angles. Maybe requires dumber gradient descent?
 
 However note that this method doesn't replace having a camera. It still is really nice to have lens-focused pixels to accurately picture the scene with. And much more straightforward to use an already-done CMOS camera sensor for now.
 
