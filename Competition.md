@@ -10,7 +10,17 @@
      * Good conversations with him over in conversations.
 
 ## Single pane glasses
-  * Wicue / Chamelo. https://www.chamelo.com/pages/innovation. Hilarious animations (in the context of it not being quite the right solution), but it sure looks cool!
+### Wicue (Shenzhen company) / Chamelo (sub-brand)
+
+They actually have good transparency options. Not quite sure why they need high driving voltage...
+
+https://www.wicue.com/technologies/crystal-clear-switching
+![image](https://github.com/user-attachments/assets/702f140c-b906-4eb9-8af0-dc1336305866)
+
+https://www.chamelo.com/pages/innovation. 
+
+
+Hilarious animations (in the context of it not being quite the right solution), but it sure looks cool!
 
 https://github.com/user-attachments/assets/5f12544d-0628-44f0-ac16-6aff512bf75f
 
