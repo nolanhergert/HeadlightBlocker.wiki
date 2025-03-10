@@ -12,7 +12,7 @@
 ## Single pane glasses
 ### Wicue (Shenzhen company) / Chamelo (sub-brand)
 
-They actually have good transparency options. Not quite sure why they need high driving voltage...
+They actually have good transparency options. Not quite sure why they need high driving voltage. Also, their results should be achievable with just different polarizer tints...
 
 https://www.wicue.com/technologies/crystal-clear-switching
 ![image](https://github.com/user-attachments/assets/702f140c-b906-4eb9-8af0-dc1336305866)
