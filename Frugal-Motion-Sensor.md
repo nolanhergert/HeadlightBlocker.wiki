@@ -50,6 +50,13 @@ However, this is further complicated by the fact that I am imaging a *scene*, wi
 
 However note that this method doesn't replace having a camera. It still is really nice to have lens-focused pixels to accurately picture the scene with. And much more straightforward to use an already-done CMOS camera sensor for now.
 
+### Calibration
+Can do with cheap LEDs on a PCB, spread out. Much easier to control than a phone or LCD. Should be quite bright too. Can do through hole focused beam if necessary, but it should be necessary. 
+
+I think just need to calibrate pinhole lenses and photodiode characteristics, right? Maybe the user can even do that initial calibration....
+
+### Sensor
+
 I also prefer LEDs over photodiodes as they come in 0402 sizes and are easily 1/10 the price. And I want multiple sensors for motion detection.
 
 Let's use LEDs instead. 
