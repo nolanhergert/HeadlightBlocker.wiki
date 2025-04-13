@@ -6,7 +6,7 @@ NHTSA "driving accessory" transparency ratings
 ### Insurance
 Getting covered by insurance is apparently really painful (for good reason!) Better to hint to your user that it's medically necessary (need a prescription from doctor) and get the ability to spend FSA/HSA dollars. You only need to clear IRS hurdles.
 
-```
+#### Google AI
 That's a very astute realization, and navigating the medical device pathway is a common consideration for health-related inventions. Here's a breakdown of the accessibility and requirements:
 
 **Marketing as "Sunglasses / Assistive Eyewear" (Lower Regulatory Burden):**
@@ -49,7 +49,7 @@ That's a very astute realization, and navigating the medical device pathway is a
 *   **Long-Term Option:** If the product is successful and generates revenue via the "assistive eyewear" route, you *could* reinvest profits later to pursue the more rigorous medical device pathway (FDA clearance, clinical studies for insurance) if the market potential justifies the enormous cost and effort.
 
 In short: Start by aiming for the consumer/assistive market and leverage the potential for FSA/HSA use. The full medical device/insurance route is likely too burdensome initially.
-```
+
 
 ## UK
 Great article: https://www.theaa.com/driving-advice/safety/driving-in-sunglasses
