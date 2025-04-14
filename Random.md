@@ -1,9 +1,23 @@
+# Weight
+| Item         | Weight |
+|--------------|--------|
+| Clip-on lens | 2g     |
+| Clip on hw   | 4g     |
+| Thin flat glass lens   | 7g     |
+| Thin curved plastic lens   | 4g    |
+| Electronics w/ battery of China glasses | 2g |
+| Safety glasses | 30g |
+
+I think I'm fairly fine.
+
 # Vision algorithm for adjusting settings
 What is a low-tech way for seniors to adjust settings without loading up a website on a phone? Use business cards of course!
 
 Now, how to quickly detect a few unique cards in potentially adverse lighting conditions? Take inspiration from black and white patterns? Put business card on dark background, do color and boundary detection? Not sure.
 
-Doing QR code, even for an embedded project, is still huge and complicated, too much flash. https://zbar.sourceforge.net/
+What about just a simple linear barcode. Easy to parse in vision, easy to display on the LCD as well. Might need to bump in a few grayscale levels to transmit enough data.
+
+
 # Time Tracking
 Estimated 100 (double it to 200) hours to get to next prototype. Let's keep track of it!
 
