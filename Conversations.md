@@ -32,7 +32,7 @@ Potentials:
 
 # Target market
 ## Dr. Andrea Kwiecien O.D.
-Visited her teams' practice at Specs 20/20. Suffers from occasional migraines.
+Visited her teams' practice at Specs 20/20. Suffers from occasional migraines. She looks to be in Monday, Thursday and Friday.
 
 Dynamic light reactiveness would be a huge thing. Alternating dark and light when driving in sun and shade. Didn't mention headlights. Maybe can get away with simpler solution?
 
