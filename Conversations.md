@@ -13,7 +13,9 @@ Big 3 scary questions:
   * Is it a hair on fire problem? What have they tried to do about it?
   * Will people actually want it? Pay up to $100 for it?
   * Are glasses / clip on sunglasses form factor sufficient for now? (as opposed to other form factors)
-  * Is this the "right" solution?
+  * Is this the "right" / optimal solution?
+    * Good question for optometrist, or ChatGPT actually.
+
 
 # Why Problem Discovery? (direct potential customer interviews like "mom test")
 Don't reveal product or ask "what if" questions.
