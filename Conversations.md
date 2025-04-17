@@ -50,6 +50,27 @@ Would definitely be a great place to ask follow up questions
 Pay for consultation time that is *not* an eye exam. Since it's not ethical/legal to bill as an eye exam!
 * <google> Are sunglasses really effective for most people? Do the darkness tints matter?
 
+## Kevin C.
+Jumperless creator
+
+They might have a way to do the darkness tracing better. Fit it in the frame.
+
+Just ask them 
+
+SLS Nylon is good for this. JLCPCB. Pulls sweat out of 
+
+Meta did one. Just do Wayfarers, look fine on everybody.
+
+It's hard
+
+Instagram ads have the best ad targeting in the world
+
+Make a cool Apple-style video, then you're done if YouTube picks it up. 
+
+They have a trusted brand. 
+
+Hunting and fishing are really gadgeted out places, and mostly useless.
+And it can look bad too.
 ## Ginger H.
 After lasik surgery, her eyes became even more sensitive. However, she wants bright light at home, so it's not that. She mentioned cloudy days (presumably with sun shining through) that were especially annoying.
 
