@@ -2,7 +2,7 @@ Ash Maurya on Pricing: https://www.youtube.com/watch?v=Z9t87HRmsv0
   * Establish where they are at and the cost of it
   * Show that new product matches their exact needs (no fluffy info)
   * Show that you are much cheaper than their current cost / inconvenience
-  * Patiently answer objections
+  * Patiently answer objections honestly
   * Mafia offer is complete
 
 ## Objections
