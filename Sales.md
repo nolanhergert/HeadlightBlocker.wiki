@@ -9,3 +9,5 @@ Ash Maurya on Pricing: https://www.youtube.com/watch?v=Z9t87HRmsv0
 
 Safety
 
+Polarization (I believe can just put a film in front of the desired phone / screen and it'll mess up polarization...or should I do it on *my* glasses?)
+
