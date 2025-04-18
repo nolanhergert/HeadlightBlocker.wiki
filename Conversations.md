@@ -23,9 +23,8 @@ Don't reveal product or ask "what if" questions.
   * You want to ask, "what are my customers' top problems?". Find evidence of monetizable pain.
   * Smoke test / landing page doesn't work for the simple reason of, with only 1 hit per 100 clicks, how do you know what to optimize on your page? Is 2 2 responses per 100 clicks statistically significant? How do you know you will get a desirable outcome in the end? "It's a multivariate optimization problem and a recipe for going around in circles"
   * Surveys don't work, as you don't always know the right questions to ask!
-# Experts
 
-Potentials: 
+# Potential next: 
   * Dr. Citek from Pacific: https://www.pacificu.edu/about/directory/people/karl-citek-ms-od-phd-faao
   * Dr. Eakland from Pacific: https://www.pacificu.edu/about/directory/people/kenneth-eakland-od
   * John Carmack: https://x.com/ID_AA_Carmack/status/1879555254141993406
@@ -48,8 +47,13 @@ Would definitely be a great place to ask follow up questions
 
 ### Follow up
 Pay for consultation time that is *not* an eye exam. Since it's not ethical/legal to bill as an eye exam!
-* <google> Are sunglasses really effective for most people? Do the darkness tints matter?
+* <google> Are sunglasses really effective for most people? Do the darkness tints matter beyond a minimum level?
+* Do you have a guess towards what would be effective, and why?
+* Any other situations that trigger / are uncomfortable?
 
+## Jumperless discord guy
+Had lasik. On thread. 
+TODO: 
 ## Kevin C.
 Jumperless creator
 
