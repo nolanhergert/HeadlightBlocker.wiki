@@ -8,6 +8,8 @@ Ash Maurya on Pricing: https://www.youtube.com/watch?v=Z9t87HRmsv0
 ## Marketing
 As opposed to fancy big companies, you are an upstart. Which can be good and bad. Make it personal? Not sure. Results will speak for themselves I think.
 
+We'll see if people want BLE connection in the long run, but for now it's lean and mean and robust.
+
 ## Objections
 
 Safety
