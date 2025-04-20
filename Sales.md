@@ -5,6 +5,9 @@ Ash Maurya on Pricing: https://www.youtube.com/watch?v=Z9t87HRmsv0
   * Patiently answer objections honestly
   * Mafia offer is complete
 
+## Marketing
+As opposed to fancy big companies, you are an upstart. Which can be good and bad. Make it personal? Not sure. Results will speak for themselves I think.
+
 ## Objections
 
 Safety
