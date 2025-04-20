@@ -7,6 +7,7 @@ Ash Maurya on Pricing: https://www.youtube.com/watch?v=Z9t87HRmsv0
 
 ## Marketing
 As opposed to fancy big companies, you are an upstart. Which can be good and bad. Make it personal? Not sure. Results will speak for themselves I think.
+  * *The most awesome thing you can do is tag us in a post about our stuff. Not only do we love seeing our kits and tools in action, but it's incredibly helpful to our small business. Reasonable and effective paid advertising opportunities are almost nonexistent, we rely on social media to spread the word about our stuff. Thank you!*
 
 We'll see if people want BLE connection in the long run, but for now it's lean and mean and robust.
 
