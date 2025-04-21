@@ -53,6 +53,15 @@ Pay for consultation time that is *not* an eye exam. Since it's not ethical/lega
 
 ## Jumperless discord guy
 Had lasik. On thread. 
+
+Car headlights at night are the big one
+
+i'd say more discomfort than pain
+
+i also had an issue with them to a lesser degree before lasik
+
+i know it's not legal to drive around with brights on if any other traffic can see them. like 2 or 3 points on your license illegal, but it is completely unenforced
+
 TODO: 
 ## Kevin C.
 Jumperless creator
