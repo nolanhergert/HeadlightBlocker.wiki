@@ -383,6 +383,10 @@ Uber and Lyft drivers, policemen, pilots. Policemen especially drive a lot on al
 Insurance might be willing to discount if you have them. Or a tracker.
 
 # Mentors
+## Keith Maher
+<extrapolating> Companies buy you because you have a machine that makes money (that doesn't need you). Although some buy for acqui-hire, I'm sure.
+
+*I'm not sure I want to do glasses for the rest of my life. 10 years? Maybe*
 ## Leslie Barry from Exponentially
 Pretotyping guru along with Alberto Savoia
 
