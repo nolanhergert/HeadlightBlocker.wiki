@@ -3,6 +3,11 @@ ISO 26262
 ## US 
 NHTSA "driving accessory" transparency ratings
 
+### Drop Test
+All sunglasses / eyeglasses marketed in the US need to pass basic ball drop test, documented here: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-801/subpart-H/section-801.410#p-801.410(d)(2)
+  * It can "shatter", but must not protrude past the full thickness of the lens.
+
+
 ### Insurance
 Getting covered by insurance is apparently really painful (for good reason!) Better to hint to your user that it's medically necessary (need a prescription from doctor) and get the ability to spend FSA/HSA dollars. You only need to clear IRS hurdles.
 
