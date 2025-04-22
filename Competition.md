@@ -39,6 +39,8 @@ Still don't quite get the pitch for these...
 
 https://senaptec.com/pages/research-science
 
+Ahh, they are the michael jordan lcd glasses. I would like to try it at some point...
+
 # $15 LCD sunglasses
 Turns out they are only running 1/2 duty cycle! I tried running these myself with full power and they had no problems blocking tesla headlights head on. Powerful but dangerous.
 
