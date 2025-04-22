@@ -11,13 +11,20 @@
 
 ## Single pane glasses
 ### Wicue (Shenzhen company) / Chamelo (sub-brand)
+Maybe I want to sell out to them?! 
 
 They actually have good transparency options. Not quite sure why they need high driving voltage. Also, their results should be achievable with just different polarizer tints...
 
 https://www.wicue.com/technologies/crystal-clear-switching
 ![image](https://github.com/user-attachments/assets/702f140c-b906-4eb9-8af0-dc1336305866)
 
-https://www.chamelo.com/pages/innovation. 
+https://www.linkedin.com/in/fenghuali/
+
+https://www.chamelo.com/pages/innovation
+
+[hello@chamelo.com](mailto:hello@chamelo.com) or call us at [(646) 413-7538](tel:(646) 413-7538).
+
+support@wicue.com
 
 
 Hilarious animations (in the context of it not being quite the right solution), but it sure looks cool!
