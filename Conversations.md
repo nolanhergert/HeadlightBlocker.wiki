@@ -32,6 +32,12 @@ Don't reveal product or ask "what if" questions.
 
 
 # Target market
+## Ed Ivory
+Lab manager for electronics prototyping lab at Portland State.
+
+Has pain with driving at night with others' headlights. Tried to work on the idea off and on.
+
+
 ## Dr. Andrea Kwiecien O.D.
 Visited her teams' practice at Specs 20/20. Suffers from occasional migraines. She looks to be in Monday, Thursday and Friday.
 
