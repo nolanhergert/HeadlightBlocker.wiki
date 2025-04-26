@@ -1,7 +1,7 @@
 # $10 yellow night glasses
+While they do seem to help for some people (probably in reducing the amount of blue light that hits their eyes?), headlights are more than just blue light!
 
-
-## Similar LCD solutions
+# Similar LCD solutions
   * Virtual Visor. Team at Bosch that is doing/did much the same, just on a visor.
   * Dyneye, ran by Chris Mullin. 
      * Burnt through close to a million dollars (for admittedly harder / different applications, https://www.sbir.gov/portfolio/149925). 
@@ -9,8 +9,8 @@
      * Went under but website is still up. https://www.dyneye.com/ and in archive: https://web.archive.org/web/20111001000000*/dyneye.com
      * Good conversations with him over in conversations.
 
-## Single pane glasses
-### Wicue (Shenzhen company) / Chamelo (sub-brand)
+# Single pane glasses
+## Wicue (Shenzhen company) / Chamelo (sub-brand)
 Maybe I want to sell out to them?! 
 
 They actually have good transparency options. Not quite sure why they need high driving voltage. Also, their results should be achievable with just different polarizer tints...
