@@ -4,9 +4,9 @@
 | Viewing Direction | 6:00, with ~15 degree bias (draw). What is view angle? (range) ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/ea450fc0-f784-4426-954c-5a59c665a0b9) |
 | Display Mode | Transmissive, **normally white** / positive mode|
 | Dot Arrangement / Resolution | "Easy" answer is a graphical display with one pixel per square mm. Probably 10 backplanes and 20 segments. <br> However can optimize portions other than directly ahead gradually down to one pixel per 5 square mm. <br> Trying to balance requirements of density, pin count, pupil distance compensation, and cost. |
-| Module Size | Rectangle/circle for now, >30mm and <60mm viewing dimension on each side. Eventually custom per screen maybe? |
+| Module Size | Rayban Wayfarer style. ~30mX40mm. |
 | Color | Monochrome |
-| Driver IC | 2 X ST7056C preferable. Other option is ML1001 or ML2002 or equivalent. (custom driving algorithm) <br>Combine channels 1 and 2 as segment drivers <br> Tie Vee, Vss, V1, FCS, SHL1, SHL2 all to GND <br>   |
+| Driver IC | Chip-On-Board is a must. 2 X ST7056C preferable. Other option is ML1001 or ML2002 or equivalent. (custom driving algorithm) <br>Combine channels 1 and 2  data together (80 bits long shift), but expose FCS so I can switch to CH2 being backplane <br> Tie Vee, Vss, V1, SHL1, SHL2 all to GND <br>   |
 | Operating Temp | -10C - 60C |
 | Storage Temp | -30C - 80C |
 | Back Light | None |
