@@ -88,9 +88,14 @@ Based on testing with 5mm leds:
   * Green and blue were not sensitive at all to red light, but are somewhat responsive to bright daylight LED light.
   * I don't trust white, since it's actually a UV led with a phosphor in front that will convert UV to visible light. I don't imagine it works well in reverse :)
 
-### Other Methods I tried
+### Other Methods
 It is theoretically possible to do this by having surface variations on the LED lens (similar to PIR fresnel lens), which will cast positionally-dependent shadows. You don't want matte, and on the other extreme one giant scratch isn't good either.
   * I did some tests by shining my phone LED onto the led and slightly rotating the microcontroller, to keep the source lighting constant but rotating the LED. It didn't look like there was significant change.
+  * Plus the math is annoying
+
+Dyneye did a custom camera chip. Crazy! >$10K today, and maybe ideal, but also rigid. Not sure about power draw yet either.
+  * [An_Extremely_Low-Power_CMOS_Glare_Sensor.pdf](https://github.com/user-attachments/files/19996546/An_Extremely_Low-Power_CMOS_Glare_Sensor.pdf)
+  * [low_power_glare_thesis.pdf](https://github.com/user-attachments/files/19996545/low_power_glare_thesis.pdf)
 
 ### Gyro
 30 fps camera is .5mA average. Lowest gyro I can see is 3 mA minimum. So no way!
