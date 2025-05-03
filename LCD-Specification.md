@@ -4,18 +4,18 @@
 | Viewing Direction | 6:00, with ~15 degree bias (draw). What is view angle? (range) ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/ea450fc0-f784-4426-954c-5a59c665a0b9) |
 | Display Mode | Transmissive, **normally white** / positive mode|
 | Dot Arrangement / Resolution | "Easy" answer is a graphical display with one pixel per square mm. Probably 10 backplanes and 20 segments. <br> However can optimize portions other than directly ahead gradually down to one pixel per 5 square mm. <br> Trying to balance requirements of density, pin count, pupil distance compensation, and cost. |
-| Module Size | Rayban Wayfarer style. ~30mX40mm. |
+| Module Size | Rayban Wayfarer style for now. ~30mX40mm. |
 | Color | Monochrome |
-| Driver IC | Chip-On-Board is a must. 2 X ST7056C preferable. Other option is ML1001 or ML2002 or equivalent. (custom driving algorithm) <br>Combine channels 1 and 2  data together (80 bits long shift), but expose FCS so I can switch to CH2 being backplane <br> Tie Vee, Vss, V1, SHL1, SHL2 all to GND <br>   |
+| Driver IC | Chip-On-Glass is a must. 2 X ST7056C preferable. Other option is ML1001 or ML2002 or equivalent. (custom driving algorithm) <br>Combine channels 1 and 2  data together (80 bits long shift), but expose FCS so I can switch to CH2 being backplane <br> Tie Vee, Vss, V1, SHL1, SHL2 all to GND <br>   |
 | Operating Temp | -10C - 60C |
 | Storage Temp | -30C - 80C |
 | Back Light | None |
 | Film |  No diffusion film, should have high optical clarity (see-through). High transparency |
 | Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term for impact resistance. Try flexible if possible.|
-| Tolerance | ± 0.20mm |
-| Connector | ~.3mm pitch is ideal, but .5mm ok. FFC probably, quite short. I don't think it needs FPC, and zebra elastomer strip disallows bending, which will happen in this form factor. Standard pinouts and voltages are fine |
+| Tolerance | ± 0.50mm |
+| Connector | ~.3mm pitch is ideal. FH35C-9S-0.3SHW(50). Double sided, so it allows left and right side to use same FPC design. <br>Zebra elastomer strip disallows bending, which will happen in this form factor. |
 | Voltage | **TODO!** The "knee" voltage of display for FSTN. Needs to be able to work from 3V down to ~2.7V ideally. > 2.6V. So you can run lic down to bottom without boosting. Any disadvantages to this voltage? <br> Need to do the math/simulation though, haven't done that yet! |
-| Polarizer | Standard polarizer. TODO: Confirm desired polarizer orientation on back and front before and after flipping horizontally when looking at other lcd screens and reflective glare **and viewing angle / direction**. On your glasses the blocking flipped vertically when you flipped the lens horizontally. I bet that I can have ITO pattern the same on left and right, but need to tweak polarizer orientation between left and right. Need to confirm
+| Polarizer | Standard polarizer. TODO: Confirm desired polarizer orientation on back and front before and after flipping horizontally when looking at other lcd screens and reflective glare **and viewing angle / direction**. <br>On your glasses the blocking flipped vertically when you flipped the lens horizontally. I bet that I can have ITO pattern the same on left and right, but need to tweak polarizer orientation between left and right. Need to confirm
 | ITO Trace Resistance | I read 25 ohm max on ML1001. Seems minimum for what I need. Try 5-10X less if possible to see if visual artifacts form and provide backup for 25 ohm ("faster" switching freq, less power lost to resistance) |
 
 ![dynamic_eye_small](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/f1dfbe25-e709-439e-987a-d9bef47478ed)
