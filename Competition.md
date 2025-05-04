@@ -2,6 +2,7 @@
 While they do seem to help for some people (probably in reducing the amount of blue light that hits their eyes?), headlights are more than just blue light!
 
 # Similar LCD solutions
+  * Liqxtal Dim, https://www.linkedin.com/in/hung-shan-chen-a49a2a85/
   * Virtual Visor. Team at Bosch that is doing/did much the same, just on a visor.
   * Dyneye, ran by Chris Mullin. 
      * Burnt through close to a million dollars (for admittedly harder / different applications, https://www.sbir.gov/portfolio/149925). 
