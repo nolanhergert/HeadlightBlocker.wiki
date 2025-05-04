@@ -6,12 +6,12 @@ Maybe this one if pricing is good? https://www.pixart.com/products-detail/61/PAS
 I have no clue on pricing. Others that might be low cost:
 
 | Camera  | HM0360 | GC0308 | OV7675 | Endoscope cam (OV6920) |
-|------------|-------------|----|----|
+|------------|-------------|----|----| ----- |
 | Cost  | ?? | ?? | ?? | $.50 for sensor from Shenzhen Caiyusheng Electronics Ltd. |
 | Size  | ?? | 3x2 mm  | 3x3 mm | 1x1mm |
 | Standby current | 10 uA | 10 uA | 20 uA | ?? |
 | Wakeup time | | ?? | ?? | ?? |
-| Interface | | | | | NTSC, seems very annoying! |
+| Interface | | | | NTSC, seems very annoying! |
 
   * HM0360 can do motion sensing on whole image (but at only 16X12 resolution), then can do ROI measurements of relevant areas for <too much> more resolution. Main overhead of everything is transfer time, which this should reduce by a lot. Need to contact FAE for more details on 
   * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html (7.5mm connector, half size I think!)
