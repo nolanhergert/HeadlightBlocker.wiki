@@ -7,6 +7,7 @@
   * Want even smaller and cheaper and wider angle, but not a priority right now.
   * Talked with a company in HK trade show, but there are a bunch that will do custom designs. 
   * Maybe ask Steven at Opulo (LumenPNP) since they did something similar, getting a custom camera. 10s of vendors and some will work with small fry like him.
+  * Do initial calibration by detecting glasses frame and pupil in a mirror with user moving head a little bit? Harder... but is it better UX?
 
 #### LCD
   * Is plastic desirable?
