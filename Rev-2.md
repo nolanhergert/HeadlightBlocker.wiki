@@ -14,6 +14,12 @@
     * Glass feels more premium, less scratchable
     * However flexible plastic is easier to bend into a shape. However, it's still quite flimsy, can come out?
     * Probably hard to bend glass/plastic after LCD printing
+    * Plastic LCD is much slower, don't have details yet. Might be able to fix with factory, not sure yet.
+
+### Use Cases
+  * Play around with sports blinking glasses thing like MJ or Curry, see the effect.
+
+
 
 ### PCB
 Some notes there already, specifically smaller LIC: https://github.com/nolanhergert/HeadlightBlocker/wiki/PCB
