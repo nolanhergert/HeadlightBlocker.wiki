@@ -11,6 +11,9 @@ While they do seem to help for some people (probably in reducing the amount of b
      * Good conversations with him over in conversations.
 
 # Single pane glasses
+## Skugga Technology AB
+https://skugga.com/
+
 ## Wicue (Shenzhen company) / Chamelo (sub-brand)
 Maybe I want to sell out to them?! 
 
