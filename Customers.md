@@ -1,3 +1,24 @@
+# Target Market
+
+Don't know for sure yet, but ...
+
+## A+
+  * Glare from headlights at nighttime. I suspect this is mostly from those with astigmatism, those developing cataracts. Although some interviewers said 
+    * 
+    * Anti-reflective coating, while claims to help with glare, barely does. [source](https://www.aao.org/eye-health/ask-ophthalmologist-q/advantages-anti-reflective-coating-on-eyeglasses)
+
+## B
+Light sensitive people
+  * Cloudy days were painful for some. Not wintertime even matte gray, but I suspect puffy clouds that act like white reflectors for the sun and cause a more diffuse form of glare. 
+
+## C
+People that are otherwise fine, but need to look at the sun for a prolonged period of time. Boating, duck hunting. Sunglasses reduce UV, but dark tints don't help that much if you have to look close to the sun.
+## D
+I thought it was people that drove a lot, or looked at the sun a lot. Although that is 
+
+
+
+
 Primarily, how to validate that you have customers willing to pay and your solution works for their problem. Pretotype.
 
 It's tricky to find someone off the street that has this problem (annoyed with daytime or nighttime glare and will pay money to fix it). I would prefer to talk in person, but need a natural funnel. Does Alberto have ideas? 
