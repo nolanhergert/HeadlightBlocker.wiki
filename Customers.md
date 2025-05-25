@@ -1,18 +1,19 @@
 # Target Market
 
-Don't know for sure yet, but ...
+Don't know for sure yet, but some thoughts. Going for painkillers as opposed to "nice to haves".
 
 ## A+
-  * Glare from headlights at nighttime. I suspect this is mostly from those with astigmatism, those developing cataracts. Although some interviewers said 
+  * Glare from headlights at nighttime. I suspect this is mostly from those with astigmatism, or those developing cataracts. Or apparently those after cataract surgery too (not sure why on this one though). Most interviewers said it was not discomfort glare, but rather disability glare in this situation, which mostly makes sense. (I was expecting a little more discomfort)
     * 
     * Anti-reflective coating, while claims to help with glare, barely does. [source](https://www.aao.org/eye-health/ask-ophthalmologist-q/advantages-anti-reflective-coating-on-eyeglasses)
 
 ## B
 Light sensitive people
-  * Cloudy days were painful for some. Not wintertime even matte gray, but I suspect puffy clouds that act like white reflectors for the sun and cause a more diffuse form of glare. 
+  * Cloudy days were painful for some. <guessing>Probably not wintertime even matte gray, but I suspect puffy clouds that act like white reflectors for the sun and cause a more diffuse form of reflection glare, like skiing on a sunny day</guessing>
 
 ## C
-People that are otherwise fine, but need to look at the sun for a prolonged period of time. Boating, duck hunting. Sunglasses reduce UV, but dark tints don't help that much if you have to look close to the sun.
+People that are otherwise fine, but need to look at the sun for a prolonged period of time. Boating, duck hunting. 
+  * Sunglasses reduce UV, but but dark tints don't help that much if you have to look close to the sun.
 ## D
 I thought it was people that drove a lot, or looked at the sun a lot. Although that is 
 
