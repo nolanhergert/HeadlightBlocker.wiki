@@ -4,8 +4,7 @@ Don't know for sure yet, but some thoughts. Going for painkillers as opposed to 
 
 ## A+
   * Glare from headlights at nighttime. I suspect this is mostly from those with astigmatism, or those developing cataracts. Or apparently those after cataract surgery too (not sure why on this one though). Most interviewers said it was not discomfort glare, but rather disability glare in this situation, which mostly makes sense. (I was expecting a little more discomfort)
-    * 
-    * Anti-reflective coating, while claims to help with glare, barely does. [source](https://www.aao.org/eye-health/ask-ophthalmologist-q/advantages-anti-reflective-coating-on-eyeglasses)
+    * Anti-reflective coating, while some claims it helps with glare, barely does. [source](https://www.aao.org/eye-health/ask-ophthalmologist-q/advantages-anti-reflective-coating-on-eyeglasses)
 
 ## B
 Light sensitive people
