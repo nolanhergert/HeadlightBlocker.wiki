@@ -4,3 +4,21 @@ Point light sources from camera should roughly line up with what is perceived on
 
 
 The timing of sending information to the lcd controller is *very* important in one particular situation...when in "sunglasses" mode. Which seems fairly likely actually. It might be worth delaying camera until after LCD update, interesting...
+
+## Production firmware
+* I2C to camera works to read register with known value, else panic. DONE!
+* LCD loopback? Keep shifter going. Costs some pins, but maybe can double up on camera pins if high z
+* Camera returning test image to confirm data interface
+* Secondary light sensor using phototransistor? 
+
+
+
+## Algorithm 
+Gracefully downgrade if LCD is too dark? Else panic.
+
+
+
+
+## Expensive tests
+* Thermal cycling 
+* IP water resistance, to some extent
