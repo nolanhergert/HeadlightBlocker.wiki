@@ -22,3 +22,4 @@ Gracefully downgrade if LCD is too dark? Else panic.
 ## Expensive tests
 * Thermal cycling 
 * IP water resistance, to some extent
+
