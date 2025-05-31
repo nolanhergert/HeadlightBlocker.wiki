@@ -4,7 +4,7 @@ Thinking of going with PY32F002/3 for cost (<$.20), size (3x3mm), and 1uA sleep.
 Another option is ST's version of the chip, which starts at $.85 and has lower power sleep, among other things. 
 STM32G031G8U6
 
-Another option is CH570. Although I don't think I need or want the bluetooth and the GPIO is low (12), it's only $.20 and has low sleep still (.3uA). Not sure on wakeup time though.
+Another option is CH570. Although I don't think I need or want the bluetooth and the GPIO is low (12), it's only $.20 and has low sleep still (.3uA), has USB, more ram and flash. Not sure on wakeup time, ECC / DMA / WDG support. Generally less documented and supported than STM32 ecosystem, but maybe that's ok.
 
 # Power
 ## Battery
