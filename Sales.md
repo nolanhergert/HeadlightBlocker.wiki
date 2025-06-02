@@ -11,7 +11,15 @@ As opposed to fancy big companies, you are an upstart. Which can be good and bad
 
 *Consumers must intuitively value the product without needing an extensive explanation of it.* (pull marketing vs. push marketing)
 
+### Why now? Why me?
+Timing of "pull"
+  * Products that consumers always wanted but couldn’t get until now (arg. Products that consumers could always get but only now badly want.
+
+The painkiller market is, at least initially, fairly small. Photophobia, older folks that drive a lot in the sun / clouds. 
+
 We'll see if people want BLE connection in the long run, but for now it's lean and mean and robust.
+
+
 
 ## Objections
 
