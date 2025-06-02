@@ -1,6 +1,9 @@
 * Keep it chill. Don't mention the fact that you have an invention already.  "I'm an inventor..."  (more here)
+* My main goal today is to learn from your experiences and perspective. I'm not trying to sell you anything; your honest feedback is what's most valuable to me to make sure I'm building something genuinely useful
 * "What have you done about it?" Measures hair-on-fire-ness somewhat, although can dig into learned helplessness too.
-* "Where am I wrong? What is broken".
+* Honest feedback scripts:
+  * Depersonalizing: "If this was a product made by [Big Company X], what would be your first impressions or concerns?"
+  * "<the idea / prototype> is not 'me.' So, as we discuss its failings ('out there', gesturing away from us), you're helping the idea get better, not criticizing me personally. In fact, that is the most helpful / caring thing you can do for me, as it allows me to focus on the things that matter! What you don't like, what seems confusing, or what would stop you from using something like this. "
 
 Goal:
   * Determine if "eyeclipse" glasses are a desirable option for glare reduction. Specifically:
