@@ -15,7 +15,7 @@ As opposed to fancy big companies, you are an upstart. Which can be good and bad
 Timing of "pull"
   * Products that consumers always wanted but couldn’t get until now (arg. Products that consumers could always get but only now badly want.
 
-The painkiller market is, at least initially, fairly small. Photophobia, older folks that drive a lot in the sun / clouds. 
+The painkiller market is, at least initially, fairly small (so uninteresting for larger companies). Photophobia, older folks that drive a lot in the sun / clouds. 
 
 We'll see if people want BLE connection in the long run, but for now it's lean and mean and robust.
 
