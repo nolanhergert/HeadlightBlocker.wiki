@@ -1,5 +1,6 @@
 * Keep it chill. Don't mention the fact that you have an invention already.  "I'm an inventor..."  (more here)
 * "What have you done about it?" Measures hair-on-fire-ness somewhat, although can dig into learned helplessness too.
+* "Where am I wrong? What is broken".
 
 Goal:
   * Determine if "eyeclipse" glasses are a desirable option for glare reduction. Specifically:
