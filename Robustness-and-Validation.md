@@ -17,6 +17,10 @@ The timing of sending information to the lcd controller is *very* important in o
 Gracefully downgrade if LCD is too dark? Else panic.
 
 
+## Certifications?
+While I might not technically be subject to ISO 26262, it'd be good to read and abide by.
+
+As far as getting people to trust the product, maybe Underwriters Labs? I think the biggest vote of confidence is a recommendation from a friend though.
 
 
 ## Expensive tests
