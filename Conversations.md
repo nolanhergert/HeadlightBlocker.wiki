@@ -3,7 +3,7 @@
 * "What have you done about it?" Measures hair-on-fire-ness somewhat, although can dig into learned helplessness too.
 * Honest feedback scripts:
   * Depersonalizing: "If this was a product made by [Big Company X], what would be your first impressions or concerns?"
-  * "<the idea / prototype> is not 'me.' So, as we discuss its failings ('out there', gesturing away from us), you're helping the idea get better, not criticizing me personally. In fact, that is the most helpful / caring thing you can do for me, as it allows me to focus on the things that matter! What you don't like, what seems confusing, or what would stop you from using something like this. "
+  * "<the idea / prototype> is not 'me.' So, as we discuss its failings ('out there', gesturing away from us), you're helping the idea get better, not criticizing me personally. In fact, that is the most helpful / caring thing you can do for me, as it allows me to focus on the things that matter! What you don't like, what seems confusing, or what would stop you from using something like this. For example...a common complaint is that it's ugly"
 
 Goal:
   * Determine if "eyeclipse" glasses are a desirable option for glare reduction. Specifically:
