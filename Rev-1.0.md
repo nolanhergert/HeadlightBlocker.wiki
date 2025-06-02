@@ -11,6 +11,13 @@ The goal of a PRD is to explicitly define **what a product should be**, and impl
 
 <still kind of a guess right now, have only talked with a handful of people that aren't happy with existing options>
 
+### Cloning protection
+I am leaning towards making firmware updates easy. Just authenticate that it's a valid image I created, but don't make it encrypted or anything. Not sure why yet though.
+  * Allowing 
+
+
+
+
 ## Overview
 
 This product is an intuitive sunglasses-type device that quickly adjusts to ambient lighting conditions to reduce lighting annoyance and pain for the end-user.
