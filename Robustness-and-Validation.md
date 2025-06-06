@@ -8,8 +8,8 @@ The timing of sending information to the lcd controller is *very* important in o
 ## Production firmware
 * I2C to camera works to read register with known value, else panic. DONE!
 * LCD loopback? Keep shifter going. Costs some pins, but maybe can double up on camera pins if high z
-* Camera returns known complicated test image to confirm data interface
-* Secondary light sensor using phototransistor? 
+* Camera returns known complicated test image to confirm data interface and lilos/interrupt robustness, etc.
+* Secondary light sensor using phototransistor. There were some reasons from Google AI somewhere here....
 
 
 
