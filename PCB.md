@@ -2,7 +2,7 @@
 Thinking of going with PY32F002/3 for cost (<$.20), size (3x3mm), and 1uA sleep. No external parts, other than decoupling caps. Crazy. For now evaluating with the more expensive PY32F030 chip, only $.10 more. No DMA though.
 
 Another option is ST's version of the chip, which starts at $.85 and has lower power sleep, among other things. 
-STM32G031G8U6
+### STM32G031G8U6
 ### CH570
 #### Positives
 * QFN 20 pin package
@@ -16,6 +16,8 @@ STM32G031G8U6
 * Less documentation / support
 * Low GPIO, 12.
 
+### STM32F
+About the same price as STM32G03 and in QFN, but only has max sleep of .3uA
 
 # Power
 ## Battery
