@@ -17,6 +17,9 @@ If it's on the windshield, then that's ok actually. I thought it would block par
 # Night vision
   * How do yellow eyeglasses help / improve performance?
     * 
+# Tint
+Wearing sunglasses actually helps prevent retinal damage from looking at the sun, even though your pupil dilates a bit. Had a nice-sounding conversation with ChatGPT on this, might need to verify more.
+
 # Pain
 ## Personal Anecdotes
   * Point light sources don't cause my eyes to shrink. They are continually painful, but on the plus side allow me to recover night vision fairly quickly. Would be nice to just block the light source!
