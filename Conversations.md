@@ -1,7 +1,11 @@
 * Keep it chill. Don't mention the fact that you have an invention already.  "I'm an inventor..."  (more here)
 * My main goal today is to learn from your experiences and perspective. I'm not trying to sell you anything; your honest feedback is what's most valuable to me to make sure I'm building something genuinely useful
 * "What have you done about it?" Measures hair-on-fire-ness somewhat, although can dig into learned helplessness too.
-* Honest feedback scripts:
+* Stop saying yep?
+* Don't suggest LCD, talk about problem space still
+* Wait for your questions until the end of possible, so they have the maximum opportunity to get their thoughts out?
+
+* Honest feedback scripts (particularly on prototype)
   * Depersonalizing: "If this was a product made by [Big Company X], what would be your first impressions or concerns?"
   * "<the idea / prototype> is not 'me.' So, as we discuss its failings ('out there', gesturing away from us), you're helping the idea get better, not criticizing me personally. In fact, that is the most helpful / caring thing you can do for me, as it allows me to focus on the things that matter! What you don't like, what seems confusing, or what would stop you from using something like this. For example...a common complaint is that it's ugly"
 
@@ -55,11 +59,36 @@ Recommended talking with Dr. Aaron Salzano at Pacific for more performance eyewe
 
 Would definitely be a great place to ask follow up questions 
 
-### Follow up
-Pay for consultation time that is *not* an eye exam. Since it's not ethical/legal to bill as an eye exam!
-* <google> Are sunglasses really effective for most people? Do the darkness tints matter beyond a minimum level?
-* Do you have a guess towards what would be effective, and why?
-* Any other situations that trigger / are uncomfortable?
+### Later interview
+
+For bright headlights, what consequences do people have? I kind of know that though.
+--That would be awesome
+--Everybody tells me that the headlights are a problem. But we can't do anything
+
+She came up with the need for eye tracking right away. I am still not sure if needed, will test more
+
+
+Nike has colored contacts lenses but people wore them when driving, which was perceived as a liability for Nike and discontinued.
+
+There were also color changing lenses (transitions) to work around this, but they were not very dark.
+
+
+## Use cases
+* People with a lower pigment iris will have more light sensitivity than someone with higher tint.
+* People with migraines will spend thousands on medication, so why not try avulux lenses for $300?
+* Epilepsy, one trigger can be flashing lights, like police lights flashing. Seizure. Maybe they already have something?
+
+
+Avulux employees tell her that at the first sign of a migraine, they put it on and it helps not have a migraine. "But they don't have data" --> There is no study that proves its efficacy.
+  * Echoes what I heard at Edwards Lifesciences about doctor hesitancy. They are busy and want a silver bullet to some extent. Maybe a silver bullet doesn't exist!
+
+There are likely other eyecare people / doctors that will know more details than Dr. Kwiecen.
+
+How does she deal with migraines? "Oh, I just take medicine". Maybe it's expensive, but it's likely covered under insurance. Her work environment is ideal for avoiding triggering conditions, but other situations might not be.
+
+Karl Citek and James Kundart would be fun to talk with about it.
+* Citek is helping with Altius vision, with contact lenses similar to avulux.
+
 
 ## Jumperless discord guy
 Had lasik. On thread. 
