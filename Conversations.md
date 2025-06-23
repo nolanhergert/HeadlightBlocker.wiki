@@ -428,6 +428,8 @@ Apparently only 5-10% of sales came from initial roadshow. Much more were from w
 
 He also didn't take to Chamelo marketing, and was kind of confused with their Wicue relationship.
 
+## Murphie
+Local musician / designer / hardware person with friend that is truck driver annoyed with headlights at night.
 # Mentors
 ## Keith Maher
 <extrapolating> Companies buy you because you have a machine that makes money (that doesn't need you). Although some buy for acqui-hire, I'm sure.
