@@ -420,6 +420,13 @@ Making driving at night a bit *nicer* is worth it for a lot of people too.
 Uber and Lyft drivers, policemen, pilots. Policemen especially drive a lot on all roads.
 
 Insurance might be willing to discount if you have them. Or a tracker.
+# Partners
+## Ryota Matsuzaki
+VC of sorts from Japan and founder of Kibidango, which is where Vixion glasses were started.
+
+Apparently only 5-10% of sales came from initial roadshow. Much more were from word of mouth and youtube reviews.
+
+He also didn't take to Chamelo marketing, and was kind of confused with their Wicue relationship.
 
 # Mentors
 ## Keith Maher
