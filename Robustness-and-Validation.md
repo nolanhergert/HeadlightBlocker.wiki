@@ -22,6 +22,8 @@ While I might not technically be subject to ISO 26262, it'd be good to read and 
 
 As far as getting people to trust the product, maybe Underwriters Labs? I think the biggest vote of confidence is a recommendation from a friend though.
 
+## Manufacturing tests
+Point is not really to "PASS" an item, but rather to quickly expose and root cause manufacturing issues so you can increase your yields. Great video: https://youtu.be/bXa4KaSH4tk?si=gAbagMobs7vGB2QM
 
 ## Expensive tests
 * Thermal cycling 
