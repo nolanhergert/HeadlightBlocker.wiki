@@ -25,6 +25,14 @@ As far as getting people to trust the product, maybe Underwriters Labs? I think 
 ## Manufacturing tests
 Point is not really to "PASS" an item, but rather to quickly expose and root cause manufacturing issues so you can increase your yields. Great video: https://youtu.be/bXa4KaSH4tk?si=gAbagMobs7vGB2QM
 
+```
+* It used to be that you'd have to get someone in Shenzhen to machine you a test jig for your board and use one of those board bearing press things to test your board. You can just buy linear bearings!
+* It used to be that you'd have to get the SZ folks to get pogo pins for you to design with. You can just design with them now!
+* I thought that only big kids could serialize boards individually / have a production tracking system. Nah, you can do that too.
+* Speaking of serializing boards, I thought that only big kids used part numbers and revision numbers. Nah, your stuff looks more pro if you do it, and it's also useful. Takes no time.
+* Custom wire harnesses! You can do them! For like $2.50 each, in even qty <1000, and like $5 each in qty <50!
+```
+
 ## Expensive tests
 * Thermal cycling 
 * IP water resistance, to some extent
