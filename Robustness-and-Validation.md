@@ -22,6 +22,10 @@ While I might not technically be subject to ISO 26262, it'd be good to read and 
 
 As far as getting people to trust the product, maybe Underwriters Labs? I think the biggest vote of confidence is a recommendation from a friend though.
 
+### STM32 Notes
+Pretty good app note, AN4435. https://www.st.com/resource/en/application_note/an4435-guidelines-for-obtaining-ulcsaiec-607301603351-class-b-certification-in-any-stm32-application-stmicroelectronics.pdf
+  * Mostly contains code for self-testing the chip functionality at manufacturing time and occasionally at runtime.
+  * Doesn't contain much advice on, say, watchdog timer proper usage, like Jack Ganssle's article: https://www.ganssle.com/watchdogs.htm
 ## Manufacturing tests
 Point is not really to "PASS" an item, but rather to quickly expose and root cause manufacturing issues so you can increase your yields. Great video: https://youtu.be/bXa4KaSH4tk?si=gAbagMobs7vGB2QM
 
