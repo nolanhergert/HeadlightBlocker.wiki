@@ -16,6 +16,8 @@ I have no clue on pricing. Others that might be low cost:
   * HM0360 can do motion sensing on whole image (but at only 16X12 resolution), then can do ROI measurements of relevant areas for <too much> more resolution. Main overhead of everything is transfer time, which this should reduce by a lot. Need to contact FAE for more details on 
     * SincereFirst is one supplier. $10 at quantity 1K, but they have 130 degree lens relatively off the shelf.
     * Himax potential contacts: https://www.linkedin.com/search/results/all/?keywords=HM0360&origin=GLOBAL_SEARCH_HEADER&sid=z%3A3 (Antonio, others)
+    * Using Arducam module, I'm not able to get test pattern nor camera data working properly (even with scope). Some of the bytes are wrong.
+      * I suspected that it wouldn't be fixed with a Pi Pico (the arducam example), and it's opaque enough that I'm not going to try to bother to debug it.
   * https://www.uctronics.com/1/9-ov7675-standalone-vga-coms-camera-module.html (7.5mm connector, half size I think!)
     * ArduCam says (over email) that it's $2k NRE to **find** (or does it include making?) a 120 FOV lens :-( that is 1/9". Still don't quite understand why.
     * Can't simply take lens/bare chip off of another PCB, as need to do the FPC routing yourself and that's barely possible with current JLCPCB services.
