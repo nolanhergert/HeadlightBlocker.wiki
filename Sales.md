@@ -5,6 +5,10 @@ Ash Maurya on Pricing: https://www.youtube.com/watch?v=Z9t87HRmsv0
   * Patiently answer objections honestly
   * Mafia offer is complete
 
+## Pre-sales
+A nice one from https://mono.si/ ($100 preorder managed by stripe)
+<img width="1279" height="645" alt="image" src="https://github.com/user-attachments/assets/7ecbe1be-e418-4271-b29a-46c7e4b26e37" />
+
 ## Marketing
 As opposed to fancy big companies, you are an upstart. Which can be good and bad. Make it personal? Not sure. Results will speak for themselves I think.
   * *The most awesome thing you can do is tag us in a post about our stuff. Not only do we love seeing our kits and tools in action, but it's incredibly helpful to our small business. Reasonable and effective paid advertising opportunities are almost nonexistent, we rely on social media to spread the word about our stuff. Thank you!*
