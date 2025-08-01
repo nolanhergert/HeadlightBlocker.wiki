@@ -22,6 +22,8 @@ While I might not technically be subject to ISO 26262, it'd be good to read and 
 
 As far as getting people to trust the product, maybe Underwriters Labs? I think the biggest vote of confidence is a recommendation from a friend though.
 
+CE certification, smander provides a good paid service apparently. Probably can get a lot done with AI too. https://early.smander.com/?na=view&id=9
+
 ### STM32 Notes
 Pretty good app note, AN4435. https://www.st.com/resource/en/application_note/an4435-guidelines-for-obtaining-ulcsaiec-607301603351-class-b-certification-in-any-stm32-application-stmicroelectronics.pdf
   * Mostly contains code for self-testing the chip functionality at manufacturing time and occasionally at runtime.
