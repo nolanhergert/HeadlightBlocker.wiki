@@ -1,8 +1,14 @@
 # Microcontroller 
-Thinking of going with PY32F002/3 for cost (<$.20), size (3x3mm), and 1uA sleep. No external parts, other than decoupling caps. Crazy. For now evaluating with the more expensive PY32F030 chip, only $.10 more. No DMA though.
+Thinking of going with PY32F002/3 for  No DMA though.
 
 Another option is ST's version of the chip, which starts at $.85 and has lower power sleep, among other things. 
+
+
+
+### PY32F003
+DMA can't access GPIO (M0+), I'm out. Cost (<$.20), size (3x3mm), and 1uA sleep. No external parts, other than decoupling caps. Crazy. For now evaluating with the more expensive PY32F030 chip, only $.10 more.
 ### STM32G031G8U6
+Great specs, but doesn't support DMA access to GPIO. I'm out.
 ### CH570
 #### Positives
 * QFN 20 pin package
