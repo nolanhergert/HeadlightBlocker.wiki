@@ -39,6 +39,9 @@ Point is not really to "PASS" an item, but rather to quickly expose and root cau
 * Custom wire harnesses! You can do them! For like $2.50 each, in even qty <1000, and like $5 each in qty <50!
 ```
 
+## Assembly
+Make sure there is only one way to put the part together or use the part (using keying)
+
 ## Expensive tests
 * Thermal cycling 
 * IP water resistance, to some extent
