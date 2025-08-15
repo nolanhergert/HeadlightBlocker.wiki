@@ -1,4 +1,4 @@
 Treat each customer like your neighbor or a friend of a friend. Win win relationship, honest, seek to have a long-term relationship.
   * Sold my old laptop to someone on facebook marketplace, and it turned out to be Liberty's band teacher's son. I feel mostly good about that, although the fan noise was the main thing annoying me, which I didn't mention, although it wasn't squeaking. Might be thermal paste degradation.
 
-I find Ikea much more meaningful than Ferrari. Well-optimized and well-designed products that are designed to be affordable and bring joy. Anyone can make an expensive high-status product, let them.
+I find Ikea much more meaningful than Ferrari. Well-optimized and well-designed products that are designed to be affordable and bring joy. Anyone can make an expensive high-status product, let them. Harbor Freight might be too cheap of a vibe though, somewhat true of Dollar Tree too.
