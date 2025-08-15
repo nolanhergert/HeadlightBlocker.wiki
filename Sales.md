@@ -4,6 +4,11 @@ Ash Maurya on Pricing: https://www.youtube.com/watch?v=Z9t87HRmsv0
   * Show that you are much cheaper than their current cost / inconvenience
   * Patiently answer objections honestly
   * Mafia offer is complete
+## Key words
+Potentials: personal, customizable, safe, not necessarily repairable so easily, although that'd be a nice goal, invisible, intuitive, minimal, programmable, probably not fully open source
+
+No subscription, no gimmick
+
 
 ## Pre-sales
 A nice one from https://mono.si/ ($100 preorder managed by stripe)
