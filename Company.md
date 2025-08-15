@@ -1,2 +1,2 @@
 Treat each customer like your neighbor or a friend of a friend. Win win relationship, honest, seek to have a long-term relationship.
-  * Sold my old laptop to someone on facebook marketplace, and it turned out to be Liberty's band teacher's son. I feel mostly good about that, although the fan noise was the main thing annoying me, although it wasn't squeaking. Might be thermal paste degradation.
+  * Sold my old laptop to someone on facebook marketplace, and it turned out to be Liberty's band teacher's son. I feel mostly good about that, although the fan noise was the main thing annoying me, which I didn't mention, although it wasn't squeaking. Might be thermal paste degradation.
