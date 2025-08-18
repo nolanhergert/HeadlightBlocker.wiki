@@ -28,6 +28,10 @@ CE certification, smander provides a good paid service apparently. Probably can 
 Pretty good app note, AN4435. https://www.st.com/resource/en/application_note/an4435-guidelines-for-obtaining-ulcsaiec-607301603351-class-b-certification-in-any-stm32-application-stmicroelectronics.pdf
   * Mostly contains code for self-testing the chip functionality at manufacturing time and occasionally at runtime.
   * Doesn't contain much advice on, say, watchdog timer proper usage, like Jack Ganssle's article: https://www.ganssle.com/watchdogs.htm
+
+Another decent app note, AN4750. Handling of soft errors: https://www.st.com/resource/en/application_note/an4750-handling-of-soft-errors-in-stm32-applications-stmicroelectronics.pdf
+  * Still trying to answer the question, do I really need ECC / parity checks if I periodically do a CRC of flash and/or rewrite critical SRAM buffer with each new camera frame? I think there's a good reason CH32 didn't include it, but there could also be a good reason why it's included in hardware too.
+
 ## Manufacturing tests
 Point is not really to "PASS" an item, but rather to quickly expose and root cause manufacturing issues so you can increase your yields. Great video: https://youtu.be/bXa4KaSH4tk?si=gAbagMobs7vGB2QM
 
