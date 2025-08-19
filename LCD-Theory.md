@@ -3,6 +3,8 @@ This is a graph of current draw (blue) (1mA per division) vs opacity (orange) fo
 
 ![image](https://github.com/user-attachments/assets/70666f10-8321-4d7b-ada5-4ad61cf8edd2)
 
+So **8ms rise time**, **50ms decay time**. And can probably kill the driving voltage nearly immediately after the initial current draw, it just takes time for the LC to do its thing.
+
 Main way to lessen the power draw is to switch as few columns/rows as possible. At some point, I could test lowering the inversion frequency, this would save a lot of power. Not sure if/when it's necessary though.
 
 I think this display (dimming LCD glasses) is an FSTN too. Long time to decay.
@@ -17,6 +19,8 @@ Ideally, cutting a custom lens out of an LCD should be as easy as what they do f
 So...I don't think I'll be able to get away from making the lens at the LCD factory. However, the easier I can make this process, the better and cheaper the result will be.
 
 Is it possible to have only one ITO pattern that I re-use for all lens shapes? The portion around and including where the column ITO traces are would need to be able to be dark still for sunglasses mode and for blocking bright objects way outside the typical FOV. So place a wide "row" of ITO material underneath the column traces (it normally is non-conductive, bare glass, and covered by the device case) and the outside area and signal it like another row?
+  * This would work, but the ratio of gap to trace is much higher as they are all close together (lets say 1:1). This is theoretically fine though, you just need to drive the trace "row" for 100% opacity and the rest of the glasses for 50% opacity, then at least from the viewers perspective the opacity is consistent. It'll still look kinda weird externally though.
+  * <$1000 per ITO pattern is pretty cheap to make a few overall patterns and hide the traces in the glasses edges so it's less visible externally.
 
 # Connector Placement
 LCD module needs to ideally be the same for both sides, just flipped left to right to keep the cutout and rows the same. Columns flip, and zif connector is now on the bottom side of the LCD instead of the top.
