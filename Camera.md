@@ -7,11 +7,14 @@ I have no clue on pricing. Others that might be low cost:
 
 | Camera  | HM0360 | GC0308 | OV7675 | Endoscope cam (OV6920) |
 |------------|-------------|----|----| ----- |
-| Cost  | ?? | ?? | ?? | $.50 for sensor from Shenzhen Caiyusheng Electronics Ltd. |
-| Size  | ?? | 3x2 mm  | 3x3 mm | 1x1mm |
-| Standby current | 10 uA | 10 uA | 20 uA | ?? |
-| Wakeup time | | ?? | ?? | ?? |
-| Interface | | | | NTSC, seems very annoying! |
+| Cost  | $4 | ?? | ?? | $.50 for sensor from Shenzhen Caiyusheng Electronics Ltd. |
+| Size  | 1/4" | 3x2 mm  | 3x3 mm | 1x1mm |
+| Standby current | 1-10 uA | 10 uA | 20 uA | ?? |
+| Wakeup time | ?? | ?? | ?? | ?? |
+| Interface | Parallel | | | NTSC, seems very annoying! |
+| Smarts | ROI, Motion Detection | N/A | N/A | N/A |
+| Resolution | 640x480 with 4x subdivision | | | |
+| Monochrome | Yes | ?? | No | No |
 
   * HM0360 can do motion sensing on whole image (but at only 16X12 resolution), then can do ROI measurements of relevant areas for <too much> more resolution. Main overhead of everything is transfer time, which this should reduce by a lot. Need to contact FAE for more details on 
     * SincereFirst is one supplier. $10 at quantity 1K, but they have 130 degree lens relatively off the shelf.
@@ -27,6 +30,17 @@ Depending on how much time/power it takes to take a picture and sleep again, the
 
 
 ## Pinhole Lens
+Potentially useful for camera and for cheap motion sensing photodiode array.
+
+* Width of hole = how focused the image is / how much light is let through
+* Thickness of aperture = Field of view
+* Depth between hole and sensor = Zoom?
+
+### Construction methods
+I thought flex pcb would be good, but has reflections if not coated black. Stainless steel shim and black kapton are other alternatives. From end of this chat: https://chatgpt.com/share/68a558ac-6a60-800e-b50b-3a06810ebae1
+
+
+
 I *think* I can get away with a pinhole camera (no lens) as I don't have big light or focus requirements. That reduces a good bit of costs. However...
   * There could be too much blurring on the side of the view
   * To get greater than 90 degree field of view, I need a very thin pinhole. but I am thinking that I will still need a lens. Huaqiangbei lens vendors agree :-)
