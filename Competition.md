@@ -1,5 +1,6 @@
 # $10 yellow night glasses
 While they do seem to help for some people (probably in reducing the amount of blue light that hits their eyes?), headlights are more than just blue light!
+  * This one is selling more hope than substance IMO. https://huntershdgold.com/gold/
 
 # Similar LCD solutions
   * Liqxtal Dim, https://www.linkedin.com/in/hung-shan-chen-a49a2a85/
