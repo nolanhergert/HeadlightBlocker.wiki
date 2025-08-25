@@ -12,7 +12,9 @@ The timing of sending information to the lcd controller is *very* important in o
 * Secondary light sensor using phototransistor. There were some reasons from Google AI somewhere here....
 
 
-
+## Watchdog Timer
+Notes from Jack Ganssle's excellent article: https://www.ganssle.com/watchdogs.htm
+  * `The MCF5204, for instance, will let the code write to the WDT control registers only once. Cool! Crashing code, which might do all sorts of silly things, cannot reprogram the protective mechanism. However, it's possible to change the reset interrupt vector at any time, pretty much invalidating the clever write-once design.`
 ## Algorithm 
 Gracefully downgrade if LCD is too dark? Else panic.
 
