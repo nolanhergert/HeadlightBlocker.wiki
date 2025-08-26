@@ -4,6 +4,10 @@ Principles
 Treat each customer like your neighbor or a friend of a friend. Win win relationship, honest, seek to have a long-term relationship.
   * Sold my old laptop to someone on facebook marketplace, and it turned out to be Liberty's band teacher's son. I feel mostly good about that, although the fan noise was the main thing annoying me, which I didn't mention, although it wasn't squeaking. Might be thermal paste degradation.
 
+Show that you care personally about them.
+  * Hotel example from e-myth book. Consistent personalized checklists
+  * Jony Ive, every part of the customer process around the product has been thought about with care, acquisition, unboxing, cable management, support, etc.
+
 # Priorities
 I find Ikea much more meaningful society-wise than Ferrari. Well-optimized products that are designed to be affordable and bring joy. Anyone can make an expensive high-status product, let them. Harbor Freight might be too cheap of a vibe though, somewhat true of Dollar Tree too.
 
