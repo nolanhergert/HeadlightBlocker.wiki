@@ -6,3 +6,7 @@ Treat each customer like your neighbor or a friend of a friend. Win win relation
 
 # Priorities
 I find Ikea much more meaningful society-wise than Ferrari. Well-optimized products that are designed to be affordable and bring joy. Anyone can make an expensive high-status product, let them. Harbor Freight might be too cheap of a vibe though, somewhat true of Dollar Tree too.
+
+# Openness
+People like being part of a cool movement. Show them the inner workings, within reason. Some great examples:
+  * Framework: Prototypes and scrapped ideas: https://www.youtube.com/watch?v=0RzUBqtgODM
