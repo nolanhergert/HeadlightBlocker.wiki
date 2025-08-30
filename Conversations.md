@@ -470,6 +470,50 @@ Moat:
   * Price/cost
 
 
+## Liqxtal Henry (Yi Hung)
+Pixel size is 250 um, not super high resolution, but not low resolution either.
+
+They have a customer already
+
+What is power draw of low power camera?
+
+Similar to TFT LCD
+
+Under development is higher transmittance
+
+.2mm glass thickness
+
+They were able to draw the TFT metal layers in such a way that it doesn't cause ghosting effects. Neat!
+
+Still >30% transparency when off with TFT, nice, and down to .1% transparency.
+
+A lot of inquiry from military
+
+They are trying to stay with B2B sales. <I imagine> B2C is too much work.
+
+More than a million dollars to do custom TFT, hard to find factories that will prototype that way.
+
+Started with tunable optical liquid crystals (like glasses replacement)
+
+Very conservative industry, Liqxtal is still trying. The few monopoly vendors want curved lenses and custom shapes to match existing styling of sunglasses, but don't really innovate other than that. He attended the Vision Expo West for 3 years. Individual optometrist / opthalmologists want to see double blind studies proving efficacy before they put it into a product / recommend to customers. 
+
+Their solution
+### Wiseeye AI camera
+  * https://himaxwiseeyeplus.github.io/
+  * https://files.seeedstudio.com/wiki/grove-vision-ai-v2/HX6538_datasheet.pdf
+  * It might be powerful for AI things, but if their wake-with-timer sleep current is still ~1mA, that's a not-great design! I'm guessing its much lower...right?
+  * It's quite large still! 2x5mm chip at minimum (BGA).
+  * $11 chip on digikey
+
+PMLCD: Need to duty cycle if you are displaying complicated information
+AMLCD: What to display is stored in each pixel
+He was saying that he understood my "driving multiple rows at the same time" idea, but that I would need to increase the ITO trace width. I still don't quite understand this point. 
+Their active-matrix lcd driver is taking the lions share of the power draw. They are working to try to reduce it.
+
+Even with a ~100mA battery, their battery life is <6 hours. Ouch. If the timed-sleep of their camera chip is .5mA, I can see why!
+
+He is super knowledgeable of the design side, wow. His LinkedIn page: https://www.linkedin.com/in/yi-hung-316b3997/
+
 
 ## Jason Z from Virtual Visor
 ### Follow-up Q's
