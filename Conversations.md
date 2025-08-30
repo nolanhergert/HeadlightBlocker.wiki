@@ -504,13 +504,15 @@ Their solution
   * It might be powerful for AI things, but if their wake-with-timer sleep current is still ~1mA, that's a not-great design! I'm guessing its much lower...right?
   * It's quite large still! 2x5mm chip at minimum (BGA).
   * $11 chip on digikey
+  * https://www.seeedstudio.com/Grove-Vision-AI-Module-V2-p-5851.html is one off the shelf version.
 
 PMLCD: Need to duty cycle if you are displaying complicated information
 AMLCD: What to display is stored in each pixel
 He was saying that he understood my "driving multiple rows at the same time" idea, but that I would need to increase the ITO trace width. I still don't quite understand this point. 
+
 Their active-matrix lcd driver is taking the lions share of the power draw. They are working to try to reduce it.
 
-Even with a ~100mA battery, their battery life is <6 hours. Ouch. If the timed-sleep of their camera chip is .5mA, I can see why!
+Even with a ~100mA battery, their battery life is <6 hours. Ouch.
 
 He is super knowledgeable of the design side, wow. His LinkedIn page: https://www.linkedin.com/in/yi-hung-316b3997/
 
