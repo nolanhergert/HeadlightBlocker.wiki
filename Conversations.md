@@ -505,6 +505,7 @@ Their solution
   * It's quite large still! 2x5mm chip at minimum (BGA).
   * $11 chip on digikey
   * https://www.seeedstudio.com/Grove-Vision-AI-Module-V2-p-5851.html is one off the shelf version.
+  * Some more details / applications: https://www.himax.com.tw/wiseeye-workshop/1-Himax-WiseEye-AI-Sensing-Kurihara-20241126.pdf
 
 PMLCD: Need to duty cycle if you are displaying complicated information
 AMLCD: What to display is stored in each pixel
