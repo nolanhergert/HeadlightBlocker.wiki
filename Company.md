@@ -1,4 +1,4 @@
-Principles
+
 
 # Customers
 Treat each customer like your neighbor or a friend of a friend. Win win relationship, honest, seek to have a long-term relationship.
@@ -14,3 +14,10 @@ I find Ikea much more meaningful society-wise than Ferrari. Well-optimized produ
 # Openness
 People like being part of a cool movement. Show them the inner workings, within reason. Some great examples:
   * Framework: Prototypes and scrapped ideas: https://www.youtube.com/watch?v=0RzUBqtgODM
+
+# Insurance
+Necessary. But need to look into more.
+
+https://www.reddit.com/r/hwstartups/comments/ir6wa6/insurance_for_new_hardware_product/?utm_source=chatgpt.com
+
+Had a good conversation with ChatGPT
