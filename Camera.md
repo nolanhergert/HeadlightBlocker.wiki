@@ -30,6 +30,9 @@ I have no clue on pricing. Others that might be low cost:
     * Its tiny though, 2.5mm X 2.5mm, and is a small bga package with a 100 fov lens built in. And 70uW power draw, about 2X lower than the HM0360.
     * Maybe later? You *have* something now. 
 Depending on how much time/power it takes to take a picture and sleep again, there's a small chance that LEDs as motion sensors aren't necessary!
+    * Nice white paper: 
+[Smart Pixel Optical Sensing - Exerting AI in Pixels Level_WP_V1.1_20230915.pdf](https://github.com/user-attachments/files/22227683/Smart.Pixel.Optical.Sensing.-.Exerting.AI.in.Pixels.Level_WP_V1.1_20230915.pdf)
+
 
 
 ## Pinhole Lens
