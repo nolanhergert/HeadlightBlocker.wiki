@@ -26,6 +26,9 @@ I have no clue on pricing. Others that might be low cost:
     * Can't simply take lens/bare chip off of another PCB, as need to do the FPC routing yourself and that's barely possible with current JLCPCB services.
       * PCBWay will do multi-layer flex PCB though
 
+  * PAC9001LT seems like a nice module. 36x16 resolution is low, but they implicitly claim 4X resolution (subpixel)
+    * Its tiny though, 2.5mm X 2.5mm, and is a small bga package with a 100 fov lens built in. And 70uW power draw, about 2X lower than the HM0360.
+    * Maybe later? You *have* something now. 
 Depending on how much time/power it takes to take a picture and sleep again, there's a small chance that LEDs as motion sensors aren't necessary!
 
 
