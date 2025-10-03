@@ -1,5 +1,3 @@
-
-
 # Customers
 Treat each customer like your neighbor or a friend of a friend. Win win relationship, honest, seek to have a long-term relationship.
   * Sold my old laptop to someone on facebook marketplace, and it turned out to be Liberty's band teacher's son. I feel mostly good about that, although the fan noise was the main thing annoying me, which I didn't mention, although it wasn't squeaking. Might be thermal paste degradation.
@@ -7,6 +5,10 @@ Treat each customer like your neighbor or a friend of a friend. Win win relation
 Show that you care personally about them.
   * Hotel example from e-myth book. Consistent personalized checklists
   * Jony Ive, every part of the customer process around the product has been thought about with care: acquisition, unboxing, cable management, support, etc.
+
+# Coordination
+There's a lot of intellectual friction that comes from big companies, good and bad. However, a lot of it is merely risk management, or CYA. Try to build systems that automate this as much as possible? I.E. you don't necessarily need a weekly big change request approval meeting when you have tests that cover regressions! (unlike other orgs I know)
+
 
 # Priorities
 I find Ikea much more meaningful society-wise than Ferrari. Well-optimized products that are designed to be affordable and bring joy. Anyone can make an expensive high-status product, let them. Harbor Freight might be too cheap of a vibe though, somewhat true of Dollar Tree too.
