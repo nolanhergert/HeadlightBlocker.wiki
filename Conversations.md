@@ -560,7 +560,6 @@ ISO 26262 standards:
   * -- No power. Default to clear lens with uv protection is probably fine.
   * -- Firmware bug. Is it possible to have the LCD be in an unsafe state? (All black while at daytime/nighttime) Need to prove/show.
 
-
 Public prototype was passive LCD, but they also investigated vertically aligned LCD.
 
 As soon as people had a prototype, people would instinctively stare at the sun (ooh cool solar eclipse!!!) and it'd be a problem since it wasn't dark enough to be safe. Needed it dark, so pursued VA instead.
@@ -632,6 +631,68 @@ How much money to go to production?
 
 Cap the downside risk with a high minimum number of orders.
 
+## Keith M. (Alannah's Dad)
+Keith Maher
+
+My intro:
+Not sure who I want to be in 10 years. Will I even enjoy the grass on the other side of wherever better than my current setup?
+
+Keith:
+Most people don't ask those questions! You are rare. Keep asking them.
+
+What's your *why*? Why would you pursue being an entrepreneur?
+What is success to you?
+
+Me:
+Pro entrepreneurship:
+  * If you can pull it off, it allows for a flexible-location lifestyle business, which sounds appealing.
+  • I sometimes get hit with the: "I want to learn about *that*" bug, and am freer to pursue it.
+  • Having agency to set my own schedule and location sounds really nice!
+  • I am able to help people by inventing a 10X solution to something that hasn't been done before and sell it profitably. As opposed to my current job, which feels quite incremental, not a loonshot. It's important, stabilizing, flexible, etc, (80% of what I want), but not quite 100% nor that exhilarating.
+
+Fears of entrepreneurship:
+  * That I won't be able to handle the loneliness and risk / depression of needing an idea to be useful for others and not having the motivation to work on it.
+  • That I won't be re-employable if I am working on my own projects. --> Why would you not be employable if you have something to show for it?
+
+Success to me:
+ 
+
+Keith's Why Entrepreneurship:
+  * He had an "innovative thinker" role for a while. The way he thought didn't fit into the machine. He ran out of mentors to look up to.
+  • Was almost laid off during 2008. Never again will he *depend* on a company for his employment or a paycheck. Be endlessly employable. Needed to develop other options. And he could work for himself if he wanted to.
+
+Success to him: Being able to say "no" to people. Fairly simple! (I think he means FI). To turn down jobs that don't make him happy, he doesn't need the money.
+
+
+He has updated his mantra of "Quit your job and follow your passions and you'll never work a day in your life" to "Assume a certain level of freedom and go all in." 
+  • Steve Jobs uses the former as it gets people to follow their passion against all else and work crazy hours for lower-ish pay for Apple and Apple/Steve Jobs gets to benefit from all that.
+
+Earn a base income to meet your needs and those of your dependents while using the rest of your time to pursue something that excites you. He is a bit like MMM in this way, driving old cars, etc, "ramen budget" gives you a lot of freedom to choose things in life?
+
+Then you'd work to create a life where you can say no to things that drain your energy. 
+
+I am not well versed on the business side, although arguably on the simple side it is not *that* complicated. Revenue - expenses = income.
+
+If you run your own business (or can sell it), you should not be doing the heavy lifting. You need to hire people who can do what you are doing (the programming / design side) at a 10th of the cost. But ... now, depending on what you want
+
+A good startup is going to have two cofounders with complimentary skills. 
+
+But do I want a startup or a lifestyle business? Can I get away with a lifestyle business for glasses tech?
+
+He was in fab technology transfer. Quite stressful at times.
+
+He is bigger into VC/angel funding. Running around raising funding and putting out fires.
+
+His vision for his company is what continues to motivate him. It doesn't help the bank account, but it's about making realistic but intense VR driver training. He got emails saying "thank you for your product" from people. How soul-filling! 
+  • Will I ever get an email like that from an Intel customer? I do save society money by making memory training happen faster. But ... uh ... doesn't quite balance all the overhead and complication either.
+  • It's what gets him through the hard times.
+
+The hero's journey is probably part of what drives *me* to look into new product ideas.
+
+
+4-hour-work-week. Keith has an auto-email that says "I'm busy" basically, so it frees him to do other things. You have to be the machine maker. If someone leaves on your team, then you haven't built a company. You've only built a group of people hanging out.
+
+If making a business isn't what you are interested in, then it's a lifestyle business, which is fine but a completely different animal. It's not an entrepreneur in the typical definition of the word.
 
 ## Chris M. (founder of Dynamic Eye)
 Similar to me, had fun working on the prototype.
