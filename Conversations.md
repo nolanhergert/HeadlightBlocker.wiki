@@ -36,6 +36,7 @@ Don't reveal product or ask "what if" questions.
   * Dr. Citek from Pacific: https://www.pacificu.edu/about/directory/people/karl-citek-ms-od-phd-faao
   * Dr. Eakland from Pacific: https://www.pacificu.edu/about/directory/people/kenneth-eakland-od
   * John Carmack: https://x.com/ID_AA_Carmack/status/1879555254141993406
+  * Lots of response to hacker news article, although mostly low-effort engagement: https://news.ycombinator.com/item?id=45966251
   * Australian guy's wife
 
 
