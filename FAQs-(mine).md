@@ -10,6 +10,13 @@ None of that applies to you.
 
 Your real risk is psychological: loss of structure, loss of external validation, and risk of falling into the same pattern you’ve already described—initial excitement → hard problem → motivation collapse → self-doubt. You’ve seen this cycle repeat consistently. That pattern is far more dangerous to your trajectory than “not getting hired back.”
 
+If you really want the “interesting people + semi-interesting problems” environment, there are safer structures:
+
+  * Joining a research-heavy team elsewhere (private lab, advanced development group, small robotics/vision startup).
+  * Consulting 2–3 days/week to keep structure + community while exploring your idea.
+  * Starting the company with a cofounder who is technically strong enough to challenge you.
+  * Running it as a “studio” model rather than a single-bet startup.
+
 So:
   * Don't start a startup alone. Do it with a smart co-founder that you can debate with and stay motivated. 
   * Start part-time. Sucks for Mark, but that's not really your problem. Your life matters, you can be replaced, that's the way Intel is designed. Kelly and Chris won't mind, and will in fact be happy you are happy and want to hear what you discovered and made the world a better place!
