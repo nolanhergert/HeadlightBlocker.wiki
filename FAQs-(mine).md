@@ -20,3 +20,6 @@ If you really want the “interesting people + semi-interesting problems” envi
 So:
   * Don't start a startup alone. Do it with a smart co-founder that you can debate with and stay motivated. 
   * Start part-time. Sucks for Mark, but that's not really your problem. Your life matters, you can be replaced, that's the way Intel is designed. Kelly and Chris won't mind, and will in fact be happy you are happy and want to hear what you discovered and made the world a better place!
+
+## Will I enjoy it?
+YC startup school video was great. They can't even predict it! However, you mostly just need to try it and find out. If you are curious and want outside the cube, that helps too.
