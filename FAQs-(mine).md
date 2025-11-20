@@ -1,0 +1,15 @@
+## Can I get rehired?
+
+The idea that you can’t get hired again after doing a startup—even a failed one—is false in your specific case. Your background (firmware, embedded, Rust, optics, sensors, R&D-ish side projects) is in a niche that’s chronically understaffed. Employers don’t blacklist people who tried something ambitious; they generally like it. The only people who actually struggle to get rehired are:
+
+  * people who were marginal performers before the startup,
+  * people who were out of the game for 5–10+ years and let their skills atrophy, or
+  * people who run something so extreme or weird it sets off red flags.
+
+None of that applies to you.
+
+Your real risk is psychological: loss of structure, loss of external validation, and risk of falling into the same pattern you’ve already described—initial excitement → hard problem → motivation collapse → self-doubt. You’ve seen this cycle repeat consistently. That pattern is far more dangerous to your trajectory than “not getting hired back.”
+
+So:
+  * Don't start a startup alone. Do it with a smart co-founder that you can debate with and stay motivated. 
+  * Start part-time. Sucks for Mark, but that's not really your problem. Your life matters, you can be replaced, that's the way Intel is designed. Kelly and Chris won't mind, and will in fact be happy you are happy and want to hear what you discovered and made the world a better place!
