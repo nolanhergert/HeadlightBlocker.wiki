@@ -29,3 +29,14 @@ Maybe I will enjoy helping run a small company of a product I think can help peo
 
 ## Will it even plausibly be successful?
 Consumer hardware is hard! (but not if you solve a real painful problem and are ok with not a billion dollar TAM)
+
+## Shouldn't I make an LCD prototype now instead of futzing with camera?
+Wait until talking with Himax guy at CES
+
+## Leave work? Ask Mark about working less time?
+Wait until after Christmas break. Over that time you'll get another decent feel for working on it 24/7 for two weeks.
+
+Also, you get a good bit of "free" thinking time at work that you don't have to pay for and it's not that stressful or taxing. Nice gig! But not growing much and don't want to answer Intel-level wicked problems and non-loonshotty, kinda waste of my interests
+
+
+## If an ODM "did" the hardware, would I still want to sell it?
