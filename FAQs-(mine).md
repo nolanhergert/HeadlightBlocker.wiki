@@ -26,3 +26,6 @@ So:
 YC startup school video was great. They can't even predict it! However, you mostly just need to try it and find out. If you are curious and want outside the cube, that helps too.
 
 Maybe I will enjoy helping run a small company of a product I think can help people. It seems more interesting and fulfilling than jet setting. Working remotely for a while is fun though.
+
+## Will it even plausibly be successful?
+Consumer hardware is hard! (but not if you solve a real painful problem and are ok with not a billion dollar TAM)
