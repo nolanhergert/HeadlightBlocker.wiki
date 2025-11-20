@@ -1,4 +1,5 @@
 ## Can I get rehired?
+PG: I asked managers at big companies, and they all said they'd prefer to hire someone who'd tried to start a startup and failed over someone who'd spent the same time working at a big company.
 
 The idea that you can’t get hired again after doing a startup—even a failed one—is false in your specific case. Your background (firmware, embedded, Rust, optics, sensors, R&D-ish side projects) is in a niche that’s chronically understaffed. Employers don’t blacklist people who tried something ambitious; they generally like it. The only people who actually struggle to get rehired are:
 
