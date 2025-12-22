@@ -34,6 +34,8 @@ A tradeoff of number of things:
   * How much light is let through (not a big issue) and refracted (see below) from ITO gaps. My 120X120 ronboe LCD is pretty ok, but could be better.
 
 In my experimenting today (Jan 14 2024) based on the existing Ronboe LCD I have, I think even up to 2mm is ok visually.
+## Opacity
+Mostly limited by pixel spacing (above), which is ~.05 mm for a passive LCD, from what I can tell. For a .6mm pixel, this makes it only 85% as opaque as the reference LCD darkness , which is about the same as wearing the dark polarized sunglasses shade, not great. What if I covered the traces with a black "mesh"? Give up some transparency for much more blocking. 
 
 # Clarity
 I don't *want* high res TFT screen, as it introduces visual artifacts like repeated prism thing and sorta astigmatism. I want a low resolution TFT screen to address this, which starts at a million dollars easy. So...go with FSTN for now, with maybe active addressing scheme if it helps / is necessary (since low information content).
