@@ -1,3 +1,10 @@
+# Must-Get-Right
+  * Camera resolution: Need enough to detect the difference between blindingly bright headlight from far away and something bright but wide (like a traffic sign).
+  * LCD contrast (it varies across the FOV as a function of driving frequency, resonance effects?), seems sufficient
+  * Camera interface to microcontroller SRAM (gotta be rock solid)
+  * 
+
+
 # Product Requirement Document Template
 
 This is a standard template for a Product Requirement Document, or a PRD.
@@ -10,6 +17,11 @@ The goal of a PRD is to explicitly define **what a product should be**, and impl
 <Pulled from Opulo's example.>
 
 <still kind of a guess right now, have only talked with a handful of people that aren't happy with existing options>
+
+
+
+
+
 
 ### Cloning protection
 I am leaning towards making firmware updates easy like Ben does. Just authenticate that it's a valid image I created, but don't make it encrypted or anything. Not sure why yet though.
