@@ -9,10 +9,16 @@ Main way to lessen the power draw is to switch as few columns/rows as possible. 
 
 I think this display (dimming LCD glasses) is an FSTN too. Long time to decay.
 
-# ITO trace placement
+# Pixel Sizing
+Whooo, boy. This gets deep. There are some interesting artifacts (sort of screen door / moire effects) that occur when you block light that close to your eyes! Here's a simulator that mostly reproduces what I see when I print out patterns to a clear transparency. 
+
+https://nolanhergert.github.io/HeadlightBlocker/pixel_pattern_blur_simulator.html
+
+
+# Different Styles with same pattern
 On the one hand, you can make 1000s of the same pattern and shape of LCD into a mass-produced sunglasses lens that goes into clip ons or full sunglasses.
 
-However, it's more convenient for glasses wearers to have a minimally weighted clip-on (magnetic?) that conforms to their existing glasses, and sunglasses wearers like having *styles* too.
+However, it's more convenient for glasses wearers to have a minimally weighted clip-on (magnetic?) that has the same shape as their existing glasses, and sunglasses wearers like having *styles* too.
 
 Ideally, cutting a custom lens out of an LCD should be as easy as what they do for existing glasses lenses: load a blank into a machine that traces the glasses and does all the cutting for you. But...LCDs are not simple pucks of polycarbonate! They have traces and epoxy and liquid crystal that you don't want leaking out! Also, you want the shading to go all the way to the edge if possible.
 
