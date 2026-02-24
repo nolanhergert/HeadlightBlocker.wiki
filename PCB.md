@@ -26,6 +26,10 @@ Great specs, but doesn't support DMA access to GPIO. I'm out.
 About the same price as STM32G03 and in QFN, but only has max sleep of .3uA
 
 # Power
+## Charger
+Sander uses TP4102. https://www.youtube.com/watch?v=6JB44BEusMw&list=PLWI-vat9iWwelkCKx7yM97yTY0G4xne3Q&index=27
+
+Hearing good things about aw32001. I2C sets everything. Lots of knobs including final charging voltage. And should be low quiescent current (<1ua) and provides a battery free power source too (doesn't discharge battery if you use it while plugged in). https://www.lcsc.com/product-detail/C5125890.html. There are beefier ones too.
 ## Battery
 ### Lithium Ion Capacitor
 Very size concious. I was able to get some 0613 (6mm x 13mm) LIC from CDA, but there are some companies that go down to 0307 apparently, half the size! Not sure what cost is yet, but maybe for rev 2. Same spec different companies.
@@ -34,6 +38,7 @@ Very size concious. I was able to get some 0613 (6mm x 13mm) LIC from CDA, but t
   * [YMin SLX LIC](https://github.com/user-attachments/files/18245539/ymin_slx_tiny_lic.pdf) (some are stocked at LCSC!)
 
 ### Lithium Ion Battery
+
 #### LIR series
 ![image](https://github.com/user-attachments/assets/c005de69-4733-4c48-b467-39b50ae57e9e)
 
