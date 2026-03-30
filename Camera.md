@@ -15,6 +15,7 @@ I have no clue on pricing. Others that might be low cost:
 | Smarts | ROI, Motion Detection | N/A | N/A | N/A |
 | Resolution | 640x480 with 4x subdivision | | | |
 | Monochrome | Yes | ?? | No | No |
+| Datasheet | [here](https://www.uctronics.com/download/Datasheet/HM0360-image-sensor-datasheet.pdf) | | | |
 
   * HM0360 can do motion sensing on whole image (but at only 16X12 resolution), then can do ROI measurements of relevant areas for <too much> more resolution. Main overhead of everything is transfer time, which this should reduce by a lot. Need to contact FAE for more details on 
     * SincereFirst is one supplier. $10 at quantity 1K, but they have 130 degree lens relatively off the shelf.
