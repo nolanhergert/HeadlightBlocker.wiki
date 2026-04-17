@@ -31,7 +31,8 @@ Sander uses TP4102. https://www.youtube.com/watch?v=6JB44BEusMw&list=PLWI-vat9iW
 
 Hearing good things about aw32001. I2C sets everything. Lots of knobs including final charging voltage. And should be low quiescent current (<1ua) and provides a battery free power source too (doesn't discharge battery if you use it while plugged in). https://www.lcsc.com/product-detail/C5125890.html. There are beefier ones too.
 
-Nice buck/boost synchronous one. Cheap, BGA package, 1.5A limit, I2C control! However, more parts required. https://www.lcsc.com/product-detail/C691404.html
+Nice buck/boost synchronous one. Cheap ($.05!?), BGA package, 1.5A limit, I2C control! However, more parts required. https://www.lcsc.com/product-detail/C691404.html. 
+  * More expensive one ($.50), similar. something something. https://www.lcsc.com/product-detail/C5162559.html
 ## Battery
 ### Lithium Ion Capacitor
 Very size concious. I was able to get some 0613 (6mm x 13mm) LIC from CDA, but there are some companies that go down to 0307 apparently, half the size! Not sure what cost is yet, but maybe for rev 2. Same spec different companies.
