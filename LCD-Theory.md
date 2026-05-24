@@ -126,6 +126,9 @@ Other things that are also important:
 Great intro app note from NXP: 
 [AN3219.pdf](https://github.com/user-attachments/files/17964150/AN3219.pdf)
 
+<img alt="image" src="https://github.com/user-attachments/assets/7348a20f-bff2-4ba0-9b4e-1c08a3426547" />
+
+
 Great basic diagram from New Vision Display:
 
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/fc8e2789-44e8-4a70-aaa1-b40679e14cb9)
