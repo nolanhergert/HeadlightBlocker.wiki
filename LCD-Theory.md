@@ -119,7 +119,7 @@ Great basic diagram from New Vision Display:
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/fc8e2789-44e8-4a70-aaa1-b40679e14cb9)
 https://www.newvisiondisplay.com/multiplex-addressing/
 
-Another great app note from Microchip on LCD bias resistors, etc.
+Another great app note from Microchip on LCD bias resistors, and power optimizations
 [AN1428_LCD_Biasing.pdf](https://github.com/user-attachments/files/28185829/AN1428_LCD_Biasing.pdf)
 
 
