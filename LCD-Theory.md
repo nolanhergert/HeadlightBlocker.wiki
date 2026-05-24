@@ -45,6 +45,8 @@ Instead of caring about the ratio V_ONRMS / V_OFFRMS, as voltage increases the r
   * better placement relative to threshold
   * more aggressive multiplex schemes
 
+## Number of bias levels
+Effectively, don't need a bunch as I am only driving <10 unique rows. So the trick that is in the ST7065C datasheet isn't necessary.
 
 # Connector Placement
 LCD module needs to ideally be the same for both sides, just flipped left to right to keep the cutout and rows the same. Columns flip, and zif connector is now on the bottom side of the LCD instead of the top.
