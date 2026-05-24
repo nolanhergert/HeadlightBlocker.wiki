@@ -29,6 +29,8 @@ Is it possible to have only one ITO pattern that I re-use for all lens shapes? T
   * <$1000 per ITO pattern is pretty cheap to make a few overall patterns and hide the traces in the glasses edges so it's less visible externally.
 
 # Voltages
+## Driving voltage (VCC)
+```
 This table also shows that as the multiplex of the LCD panel
 increases, the discrimination ratio decreases and in
 turn, the contrast of the panel will also decrease. This
@@ -36,8 +38,12 @@ relationship is shown graphically in Figure 30. In order
 to provide better contrast in these types of situations,
 the LCD voltages must be increased to provide greater
 separation between each level.
-
-So 
+```
+Instead of caring about the ratio V_ONRMS / V_OFFRMS, as voltage increases the realistic term V_ONRMS - V_OFFRMS matters more. So the larger the gap, the easier to mess with it. ChatGPT:
+  * designers can use different bias ratios
+  * larger absolute separation between waveform levels
+  * better placement relative to threshold
+  * more aggressive multiplex schemes
 
 
 # Connector Placement
