@@ -14,8 +14,9 @@
 | Lens Material | Needs to not yellow over time. Glass for prototype is fine, PC/PMMA might be preferable long term for impact resistance. Try flexible if possible.|
 | Tolerance | ± 0.50mm |
 | Connector | ~.3mm pitch is ideal. FH35C-9S-0.3SHW(50). It accepts connections from top and bottom somehow, so it allows left and right lens to use same one-sided FPC gold finger design. <br>Zebra elastomer strip disallows bending, which will happen in this form factor. |
-| Voltage | **TODO!** I am using 2.8V instead of 3.3V, can they do this easily? The "knee" voltage of display for FSTN. Needs to be able to work from 2.8V down to ~2.3V ideally. So you can run lic down to bottom without boosting. Any disadvantages to this voltage? <br> Need to do the math/simulation/real-life testing though, haven't done that yet! <br> The LCD glasses I have will go down to 2.0V no problem, so this probably just slows down responsiveness. |
 | Multiplex Ratio | 1/10 duty cycle worst-case |
+| Bias | 1/3 |
+| Voltage | **TODO!** I am using 2.8V instead of 3.3V, can they do this easily? The "knee" voltage of display for FSTN. Needs to be able to work from 2.8V down to ~2.3V ideally. So you can run lic down to bottom without boosting. Any disadvantages to this voltage? <br> Need to do the math/simulation/real-life testing though, haven't done that yet! <br> The LCD glasses I have will go down to 2.0V no problem, so this probably just slows down responsiveness. |
 | Polarizer | Standard polarizer. TODO: Confirm desired polarizer orientation on back and front before and after flipping horizontally when looking at other lcd screens and reflective glare **and viewing angle / direction**. <br>On your glasses the blocking flipped vertically when you flipped the lens horizontally. I bet that I can have ITO pattern the same on left and right, but need to tweak polarizer orientation between left and right. Need to confirm
 | ITO Trace Resistance | ~25 ohm per square. Good compromise between worst case required switching speed and visual artifacts from refraction (thicker traces) |
 
