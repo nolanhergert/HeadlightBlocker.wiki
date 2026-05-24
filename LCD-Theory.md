@@ -2,8 +2,8 @@
 This is a graph of current draw (blue) (1mA per division) vs opacity (orange) for FSTN "shutter" / dimming LCD glasses. Time is 10ms per division. It's crazy how little current the liquid crystal draws to eventually transition to opaque vs. the capacitance of the medium. I think I have that right.
 
 ![image](https://github.com/user-attachments/assets/70666f10-8321-4d7b-ada5-4ad61cf8edd2)
-
-So **8ms rise time**, **50ms decay time**. And can probably kill the driving voltage nearly immediately after the initial current draw, it just takes time for the LC to do its thing.
+* Electrical: For .25ms rise time, 1.3 mA max, 3.3V, the effective resistance is 2.5K and capacitance is 20nF.
+* Liquid Crystal: So **8ms rise time**, **50ms decay time**. And can probably kill the driving voltage nearly immediately after the initial current draw, it just takes time for the LC to do its thing.
 
 Main way to lessen the power draw is to switch as few columns/rows as possible. At some point, I could test lowering the inversion frequency, this would save a lot of power. Not sure if/when it's necessary though.
 
