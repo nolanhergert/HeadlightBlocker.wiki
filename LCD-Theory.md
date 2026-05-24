@@ -119,6 +119,10 @@ Great basic diagram from New Vision Display:
 ![image](https://github.com/nolanhergert/HeadlightBlocker/assets/377502/fc8e2789-44e8-4a70-aaa1-b40679e14cb9)
 https://www.newvisiondisplay.com/multiplex-addressing/
 
+Another great app note from Microchip on LCD bias resistors, etc.
+[AN1428_LCD_Biasing.pdf](https://github.com/user-attachments/files/28185829/AN1428_LCD_Biasing.pdf)
+
+
 Because my information density is pretty low (only a few big blocks), I can get a high resolution display with only a duty cycle for each "rectangle" I draw. So I need basically a static display driver with a large amount of outputs...
 
 ## 1/2 Bias
