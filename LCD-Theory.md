@@ -28,6 +28,18 @@ Is it possible to have only one ITO pattern that I re-use for all lens shapes? T
   * This would work, but the ratio of gap to trace is much higher as they are all close together (lets say 1:1). This is theoretically fine though, you just need to drive the trace "row" for 100% opacity and the rest of the glasses for 50% opacity, then at least from the viewers perspective the opacity is consistent. It'll still look kinda weird externally though.
   * <$1000 per ITO pattern is pretty cheap to make a few overall patterns and hide the traces in the glasses edges so it's less visible externally.
 
+# Voltages
+This table also shows that as the multiplex of the LCD panel
+increases, the discrimination ratio decreases and in
+turn, the contrast of the panel will also decrease. This
+relationship is shown graphically in Figure 30. In order
+to provide better contrast in these types of situations,
+the LCD voltages must be increased to provide greater
+separation between each level.
+
+So 
+
+
 # Connector Placement
 LCD module needs to ideally be the same for both sides, just flipped left to right to keep the cutout and rows the same. Columns flip, and zif connector is now on the bottom side of the LCD instead of the top.
 
