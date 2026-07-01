@@ -629,7 +629,6 @@ How much money to go to production?
 Cap the downside risk with a high minimum number of orders.
 
 ## Tim A.
-# Tim A. Interview
 ACAID in email
 
 Managed all of the architects in DCG. Wow?! What role is that called? "Director of Server Architecture" / Director of Innovation
