@@ -432,10 +432,6 @@ He also didn't take to Chamelo marketing, and was kind of confused with their Wi
 ## Murphie
 Local musician / designer / hardware person with friend that is truck driver annoyed with headlights at night.
 # Mentors
-## Keith Maher
-<extrapolating> Companies buy you because you have a machine that makes money (that doesn't need you). Although some buy for acqui-hire, I'm sure.
-
-*I'm not sure I want to do glasses for the rest of my life. 10 years? Maybe*
 ## Leslie Barry from Exponentially
 Pretotyping guru along with Alberto Savoia
 
@@ -632,8 +628,145 @@ How much money to go to production?
 
 Cap the downside risk with a high minimum number of orders.
 
+## Tim A.
+# Tim A. Interview
+ACAID in email
+
+Managed all of the architects in DCG. Wow?! What role is that called? "Director of Server Architecture" / Director of Innovation
+
+Intel is by far the slowest company he has ever worked at. If you want to work at Google, you had better find a halfway house so you can ramp up easier. 
+  * *Can he elaborate on various companies' slowness again? Why slow or not slow? Is it justified?*
+    * ChatGPT says part of it is organizational scar tissue from previous failures, like Nick Adams was talking about. The right solution is not a big review board process necessarily, but better validation that is hopefully cheap to run.
+  * He described Intel as 3X better, Dell 5X better, and his current stuff 10X better. I think it's *better* and not referring to slowness, but would be good to clarify.
+
+Maybe I *was* a bit like Quasimodo. Not in control, afraid of getting fired, wanting to do a good job. "yes boss" (although I generally had good managers). That part surprisingly carries me through the week! However, now that I am FI, that need has gone away and is replaced with a new one (thanks hedonic treadmill)! Connection, working with good coworkers, etc. Time to go higher on Maslow's heirarchy of needs!
+
+Some people don't wake up!
+
+The companies he invests in are:
+  * Companies that have a lot of unique data for AI. Do they have a good enough developer that can build the models and "vectors"?
+  * Franchises, which will be huge in Africa in his opinion (no franchises now)
+
+*Is he investing in hardware companies?* I might have misunderstood his emphasis on AI things.
+
+Two kinds of entrepreneur:
+  * "I must control everything" -> Can't be a franchisee very well! Very difficult road. He recommends *against* being an entrepreneur or a pastor/missionary if you are at all ok with something else. It's very difficult, and you have a lot of strikeouts when you are trying to hit home runs. If you're ok with a triple, do it. 
+  * The builder/finisher. The person that likes being productive and just *doing*. Jobs/Gates, etc, all had another person that did 90% of the work, of the product development. This person has to be sure they get enough ownership, get enough benefit from the transaction. Because the other entreprenuer type will be happy to take all your earnings.
+    * Tim slips into this mode because he likes to build things too. This contradicts what he says later, but whatever. He wrote the first C compiler?!
+
+
+He got hired within one day at Dell, Intel. They wanted him!
+
+Intel had great reference designs historically, to the point that all a customer had to do was slap their name on it and tweak one or two things and be done! They had 22 reference board designs  (unique to 1U, 2U, etc) and 61 red cover (confidential) boards. Nowadays it's bad (at least for DCG) Intel makes very few, if any reference boards now. I agree that there are probably *less*, but I only see the common configs internally. The customer has to step up and own everything, it's quite painful! 
+  * AMD has way better reference board support. Supports their sockets for 3 generations! Intel breaks their socket every generation! Yikes...*Perhaps there is a good reason for this, but I doubt it*
+
+Most of Intel's value now is the fab and not DCG. 
+
+## Patents
+He's a big fan of patents, I think.
+
+I am not, at least for my own personal projects. But I also don't have big hairy audacious company ambitions either. Me:
+  * I would rather it be used and not get credit than have to deal with spending time writing it all up and making it air tight and dealing with litigation. Just make the world a better place. 20 years is a short time in my book.
+
+Why is he seemingly insisting on getting a patent for the glasses project? Why pursue them so much? *Are there cases where it's not appropriate?* <-----
+  * "if you don't have this <nolo> book, you're going to get ripped off." (I think meaning cloned and not face-ripped-off)
+  * 
+
+### Vicious Patents
+* How few elements are in the root claims
+* How much are the major embodiments and the heirarchy ... to grab major penalties. How much can I detect it
+* Not doing anything dumb. Gave an example about the specifics of plastics.
+
+
+## Corporations and LLCs
+Stuff that I don't want to think about yet, or ideally, at all. Not entirely sure why yet. Simplicity.
+
+"So what can I work on while at Intel? Anything that's profitable, we want!" >.<
+
+## Entrepreneurship
+Wearing a lot of hats is miserable! A lot of work. But then he sort of goes back and says it's nice to be in the flow of the customer and the money too.
+
+## Inventor
+One option is that you become a racehorse for a university. "What have you done for me this month?"
+
+You end up always working for the person/people who took more risk. They get the upside, but they also get the risk! 
+
+So he tells people, with a little more effort, you're the owner, you have control, etc. 50 / 50 split is terrible in his opinion. You don't want two steering wheels.
+
+
+
+"If you had said quantum or AI algorithm optimization, I would have been very interested"  From an investor perspective? What is low hanging fruit? <-----
+
+
+
+Proabably 90% of our value is in communication and selling. If you aren't good at it, your manager is making money off of your skills. "All they are doing is putting some paint on the engine", you should be getting that value. 
+  * I am finding this hard to reconcile with the statement that being an entrepreneur is a lot of hard work! 
+
+He helps the companies that he invests in. He's a nicer investor. Often they need a bit of SEO or product painting advice and that can help a ton! Coaching helps a lot.
+
+Expects startup companies to double every 3 years. 24%. It's a lot easier if you are smaller, of course. It's quite doable if you are hitting it out of the park.
+
+
+I just don't like the lack of moat or innovation from just using NotebookLM. I can't put my finger on it. I bet it's just *me* though and I'm short-sighted and that customer acquisition is a bigger thing that kills small companies rather than lack of "true" innovation.  <-----
+
+## AI
+The only people he wants at a startup are 3 people. Innovator, finisher (which I seem to be) and the sales people / communicators. Everyone else he can automate with AI, at least for now. Once they have a stable-ish revenue then they can hire blind, disabled people.
+
+Believes in demo, sell, build! Start with business people vibe coding a prototype to show to customers, *then* hand over the wall to engineering to build better.
+
+One reason for notebookLM / gemma usage against a known good reference is that it grounds his responses. But it's also offline, doesn't require internet to work.
+
+
+
+He seems a lot more oriented around ... business as a means of making a lot of money.
+
+
+
+
+ACAID startup workbook is interesting...
+
+
+
+
+
+On the one hand, entrepreneurship in Africa has high potential and is fascinating from a number of perspectives. However, I'm not sure that is what I enjoy. It is funner for me to be on the technical side, the "building" of things that aren't people, at least not yet. In the US, there's a lot of work that has been put into the entrepreneurship side already, so technology development seems more ... useful? Not sure.
+
+
+
+
+
+
+We talked about a lot. 4-5 follow on questions from me in the car that I forgot:
+ •  Perhaps marriage is a hopeful outcome for me too?
+ 
+
+What makes his initial impression of me as being a a good *builder* as opposed to an innovator?
+
+
+
+I am currently in a builder role but I think I would be better suited for an innovator role. He is 80% innovator and 20% marketing / sales. Does not like building.
+
+Why does he only prefer businesses in AI or the other few categories?
+
+Why do a really difficult thing? He is almost encouraging it?
+
+Why focus on NotebookLM and the various things in the flow he drew? They seem useful but intellectually not that interesting. In addition, it sounds like there is no moat there! You can ask ChatGPT about the Trump gift thing too and you'll get a great (and probably better and better suited to the individual) answer!
+
+Did I understand him correctly that he doesn't feel I have a vision for what I want to do yet?
+
+
+What does he think about a lifestyle business? Flexibility is nice! But you lose other things too
+
+I feel like I have only a limited amount of time and energy per day. Where is it best for jjt spent? I can be wide, or deep, but not really both.
+
+My interests are pretty particular! I don't want to study datacenter stuff on my free time, or ... even my work time for that matter! Even client stuff, nope. Even designing Kickstart's pumps for africa. Useful, 10X better, even, great! But there's not a big technical insight?
+From ChatGPT conversation:
+1. Important problem.
+2. Deep technical insight. 
+3. Unique personal contribution.
+4. 10X better than status quo
+
 ## Keith M. (Alannah's Dad)
-Keith Maher
 
 My intro:
 Not sure who I want to be in 10 years. Will I even enjoy the grass on the other side of wherever better than my current setup?
