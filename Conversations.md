@@ -633,7 +633,7 @@ ACAID in email
 
 Managed all of the architects in DCG. Wow?! What role is that called? "Director of Server Architecture" / Director of Innovation
 
-Intel is by far the slowest company he has ever worked at. If you want to work at Google, you had better find a halfway house so you can ramp up easier. 
+Intel is by far the slowest company he has ever worked at. If you want to work at Google, you had better find a halfway house so you can ramp up easier.
   * *Can he elaborate on various companies' slowness again? Why slow or not slow? Is it justified?*
     * ChatGPT says part of it is organizational scar tissue from previous failures, like Nick Adams was talking about. The right solution is not a big review board process necessarily, but better validation that is hopefully cheap to run.
   * He described Intel as 3X better, Dell 5X better, and his current stuff 10X better. I think it's *better* and not referring to slowness, but would be good to clarify.
@@ -649,17 +649,17 @@ The companies he invests in are:
 *Is he investing in hardware companies?* I might have misunderstood his emphasis on AI things.
 
 Two kinds of entrepreneur:
-  * "I must control everything" -> Can't be a franchisee very well! Very difficult road. He recommends *against* being an entrepreneur or a pastor/missionary if you are at all ok with something else. It's very difficult, and you have a lot of strikeouts when you are trying to hit home runs. If you're ok with a triple, do it. 
+  * "I must control everything" -> Can't be a franchisee very well! Very difficult road. He recommends *against* being an entrepreneur or a pastor/missionary if you are at all ok with something else. It's very difficult, and you have a lot of strikeouts when you are trying to hit home runs. If you're ok with a triple, do it.
   * The builder/finisher. The person that likes being productive and just *doing*. Jobs/Gates, etc, all had another person that did 90% of the work, of the product development. This person has to be sure they get enough ownership, get enough benefit from the transaction. Because the other entreprenuer type will be happy to take all your earnings.
     * Tim slips into this mode because he likes to build things too. This contradicts what he says later, but whatever. He wrote the first C compiler?!
 
 
 He got hired within one day at Dell, Intel. They wanted him!
 
-Intel had great reference designs historically, to the point that all a customer had to do was slap their name on it and tweak one or two things and be done! They had 22 reference board designs  (unique to 1U, 2U, etc) and 61 red cover (confidential) boards. Nowadays it's bad (at least for DCG) Intel makes very few, if any reference boards now. I agree that there are probably *less*, but I only see the common configs internally. The customer has to step up and own everything, it's quite painful! 
+Intel had great reference designs historically, to the point that all a customer had to do was slap their name on it and tweak one or two things and be done! They had 22 reference board designs  (unique to 1U, 2U, etc) and 61 red cover (confidential) boards. Nowadays it's bad (at least for DCG) Intel makes very few, if any reference boards now. I agree that there are probably *less*, but I only see the common configs internally. The customer has to step up and own everything, it's quite painful!
   * AMD has way better reference board support. Supports their sockets for 3 generations! Intel breaks their socket every generation! Yikes...*Perhaps there is a good reason for this, but I doubt it*
 
-Most of Intel's value now is the fab and not DCG. 
+Most of Intel's value now is the fab and not DCG.
 
 ## Patents
 He's a big fan of patents, I think.
@@ -669,7 +669,7 @@ I am not, at least for my own personal projects. But I also don't have big hairy
 
 Why is he seemingly insisting on getting a patent for the glasses project? Why pursue them so much? *Are there cases where it's not appropriate?* <-----
   * "if you don't have this <nolo> book, you're going to get ripped off." (I think meaning cloned and not face-ripped-off)
-  * 
+  *
 
 ### Vicious Patents
 * How few elements are in the root claims
@@ -688,7 +688,7 @@ Wearing a lot of hats is miserable! A lot of work. But then he sort of goes back
 ## Inventor
 One option is that you become a racehorse for a university. "What have you done for me this month?"
 
-You end up always working for the person/people who took more risk. They get the upside, but they also get the risk! 
+You end up always working for the person/people who took more risk. They get the upside, but they also get the risk!
 
 So he tells people, with a little more effort, you're the owner, you have control, etc. 50 / 50 split is terrible in his opinion. You don't want two steering wheels.
 
@@ -698,8 +698,8 @@ So he tells people, with a little more effort, you're the owner, you have contro
 
 
 
-Proabably 90% of our value is in communication and selling. If you aren't good at it, your manager is making money off of your skills. "All they are doing is putting some paint on the engine", you should be getting that value. 
-  * I am finding this hard to reconcile with the statement that being an entrepreneur is a lot of hard work! 
+Proabably 90% of our value is in communication and selling. If you aren't good at it, your manager is making money off of your skills. "All they are doing is putting some paint on the engine", you should be getting that value.
+  * I am finding this hard to reconcile with the statement that being an entrepreneur is a lot of hard work!
 
 He helps the companies that he invests in. He's a nicer investor. Often they need a bit of SEO or product painting advice and that can help a ton! Coaching helps a lot.
 
@@ -717,9 +717,10 @@ One reason for notebookLM / gemma usage against a known good reference is that i
 
 
 
-He seems a lot more oriented around ... business as a means of making a lot of money.
+I'm probably incorrect, but he seems a lot more oriented around ... business as a means of making a lot of money. And not business for any number of other reasons: progress, providing good service, a solid moat, financial independence.
+Or maybe another way of putting it, I don't want to deal with non-technical innovation things. "Just" running a franchise, boorrring.
 
-
+I'm not against making a software / website company, as long as it's innovative. And that's harder to do now.
 
 
 ACAID startup workbook is interesting...
@@ -737,7 +738,7 @@ On the one hand, entrepreneurship in Africa has high potential and is fascinatin
 
 We talked about a lot. 4-5 follow on questions from me in the car that I forgot:
  •  Perhaps marriage is a hopeful outcome for me too?
- 
+
 
 What makes his initial impression of me as being a a good *builder* as opposed to an innovator?
 
@@ -761,9 +762,11 @@ I feel like I have only a limited amount of time and energy per day. Where is it
 My interests are pretty particular! I don't want to study datacenter stuff on my free time, or ... even my work time for that matter! Even client stuff, nope. Even designing Kickstart's pumps for africa. Useful, 10X better, even, great! But there's not a big technical insight?
 From ChatGPT conversation:
 1. Important problem.
-2. Deep technical insight. 
+2. Deep technical insight.
 3. Unique personal contribution.
 4. 10X better than status quo
+
+
 
 ## Keith M. (Alannah's Dad)
 
