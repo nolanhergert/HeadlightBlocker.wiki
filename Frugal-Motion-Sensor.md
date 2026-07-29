@@ -28,6 +28,15 @@ The current method I'm looking into now:
     * Can't make perfectly precise sizes for pinhole lenses. So some amount of nonlinearity (small motion in center of sensor with imprecise hole size does *not* produce a change in brightness level), but other sensors will pick up on it.
     * Only need to solve the problem of optical flow between two adjacent frames. (how much angle did it move?). It won't jump a bunch.
 
+### Required resolution
+One of the problems is that one needs to distinguish between bright point-light sources and wider not-significantly-bright sources (highway sign). If your resolution is too low (or you don't get enough information from sub-pixel translation), then they look the same at lower resolutions.
+
+As a reference, I took a 320x240 photo with my phone (90 degree FOV) of a AA flashlight about 15 feet away, focused on me, with minimum exposure. It shows up as a single point of value 200,200,200 (out of 255). Two of the nearby pixel values were 50,50,50, but the rest were 0s. 
+
+I'm not sure what it means yet. Probably I should test with a wider light source that is dimmer?
+
+
+
 ### Firmware/electrical
 #### GPIO reverse bias
 Nice, as you can wait for decay while the microcontroller is asleep. Also, it's fairly robust to noise as the electromagnetic noise average is 0 long-term but very much not 0 short-term.
