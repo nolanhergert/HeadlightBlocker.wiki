@@ -31,7 +31,9 @@ The current method I'm looking into now:
 ### Required resolution
 One of the problems is that one needs to distinguish between bright point-light sources and wider not-significantly-bright sources (highway sign). If your resolution is too low (or you don't get enough information from sub-pixel translation), then they look the same at lower resolutions.
 
-As a reference, I took a 320x240 photo with my phone (90 degree FOV) of a AA flashlight about 15 feet away, focused on me, with minimum exposure. It shows up as a single point of value 200,200,200 (out of 255). Two of the nearby pixel values were 50,50,50, but the rest were 0s. 
+As a reference, I took a 320x240 photo with my phone (90 degree FOV) of a AA flashlight about 15 feet away, focused on me, with minimum exposure. It shows up as a single point of value 200,200,200 (out of 255). Two of the nearby pixel values were 50,50,50, but the rest were 0s.
+
+Additionally, on the question of the required photodiode size, my phone has a ~1um pixel size at a full frame resolution of 4000x3000, and has rgb filters on top of each pixel. So, roughly 10um would be a reasonable minimum (assuming I can get to similar photodiode performance in a custom process).
 
 I'm not sure what it means yet. Probably I should test with a wider light source that is dimmer?
 
