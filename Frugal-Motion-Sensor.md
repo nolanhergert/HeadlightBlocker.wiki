@@ -37,6 +37,8 @@ Additionally, on the question of the required photodiode size, my phone has a ~1
 
 I'm not sure what it means yet. Probably I should test with a wider light source that is dimmer?
 
+I'm also not sure yet if blurring / overlapping the pixels FOV is required to lower resolution (kinda like an insects compound eye)
+
 
 
 ### Firmware/electrical
