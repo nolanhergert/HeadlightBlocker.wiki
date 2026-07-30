@@ -65,6 +65,9 @@ Mostly limited by pixel spacing (above), which is ~.05 mm for a passive LCD, fro
 
 Lux measurements are linear. I measure 15K lux -> 3K lux for dark polarized sunglasses, so 20% transparency. Two of them gives ~4% transparency, as expected. For some reason I am measuring the standard polarizer as 60% transparent, which doesn't make sense.
 
+# Drawn Shape
+Should it be a rectangle? Nice ChatGPT convesration: https://chatgpt.com/s/t_6a6b0259493c81919ad895d807f941cc
+
 # Clarity
 I don't *want* high res TFT screen, as it introduces visual artifacts like repeated prism thing and sorta astigmatism. I want a low resolution TFT screen to address this, which starts at a million dollars easy. So...go with FSTN for now, with maybe active addressing scheme if it helps / is necessary (since low information content).
 
