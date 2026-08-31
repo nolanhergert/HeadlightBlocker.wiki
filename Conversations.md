@@ -450,6 +450,10 @@ After a number of years of working in a big company, making his own two companie
 
 Frequently there are non-technical problems that prevent the use of an invention that does solve the problem. BBs in babies washable diapers, etc.
 
+He tried to patent a bunch of stuff, hit prior art on most of it, and patented the rest. This no doubt cost a lot of money!
+
+Most patents are not bought / used.
+
 ## Leslie Barry from Exponentially
 Pretotyping guru along with Alberto Savoia
 
