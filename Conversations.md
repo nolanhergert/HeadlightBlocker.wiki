@@ -432,6 +432,24 @@ He also didn't take to Chamelo marketing, and was kind of confused with their Wi
 ## Murphie
 Local musician / designer / hardware person with friend that is truck driver annoyed with headlights at night.
 # Mentors
+
+## Jacob Rabinow
+From his book Inventing for Fun and Profit (that ____________ recommended). Can read on internet archive.
+
+It's difficult to get managers at big companies to want to do the work to adopt a patent or an outside invention. They are measured on next quarter's results apparently, and don't want the risk and uncertainty of long timelines and expenses. Probably would rather buy a company that is already selling them.
+
+He did a headlight dimming invention as well. Spent a lot of time and money making prototypes and convincing automobile manufacturers to use them, but they wanted a better product for cheaper than what they already had (a simple light dependent resistor that had all sorts of false alarms). He couldn't make it cheaper, so they didn't buy. And the consumer lost out, basically, as they didn't know it existed? Car companies just shrug. 
+
+I'm probably not that brilliant of the inventing type, as least for mechanical things yet. But ... it is fun.
+
+Even for him, there was frequently people before him that had patented the thing already.
+
+Companies end up doing patents on boring things not to prosecute others, but to amass a war chest enough to encourage cross licensing and not paying anything for using anothers patents (like intel and amd cross-licensing x86-64, but letting no one else use it)
+
+After a number of years of working in a big company, making his own two companies but always being on the edge in terms of making payroll, he was happy to wind those things up and go back to working in the Bureau of Standards and Measurements, where there was no profit motive and he could happily noodle around on things occasionally while doing his main work. And he was happy with that, maybe would have chosen that originally?
+
+Frequently there are non-technical problems that prevent the use of an invention that does solve the problem. BBs in babies washable diapers, etc.
+
 ## Leslie Barry from Exponentially
 Pretotyping guru along with Alberto Savoia
 
