@@ -434,7 +434,7 @@ Local musician / designer / hardware person with friend that is truck driver ann
 # Mentors
 
 ## Jacob Rabinow
-From his book Inventing for Fun and Profit (that ____________ recommended). Can read on internet archive.
+From his book Inventing for Fun and Profit (that Dan Gelbart recommended). Can read on internet archive.
 
 It's difficult to get managers at big companies to want to do the work to adopt a patent or an outside invention. They are measured on next quarter's results apparently, and don't want the risk and uncertainty of long timelines and expenses. Probably would rather buy a company that is already selling them.
 
