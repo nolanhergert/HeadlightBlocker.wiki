@@ -16,6 +16,7 @@ https://claude.ai/share/64cca334-c386-47ca-a16a-22b1cc851f55
   * At minimum 5 phototransistors. It was saying 2x2 wasn't enough to disambiguate two sources moving ... vertically? Not sure.
   * Want independent sensors as much as possible. Not that it's necessary, but it gives you the most information density. So split the FOV into different non-overlapping sections and give them to each pixel. However, it won't be perfect..your aperture size won't be perfect, the smd parts will vary in final position slightly, there are internal reflections, etc.
   * It will require a forward-pass gradient descent sort of solution. If only one sources moves or they all move together, it'll figure that out too. Recommends Gauss-Newton, Levenberg Marquardt, or CLEAN algorithm. Although wikipedia page for CLEAN says they've moved to maximum likelihood estimation too, interesting.
+  * Minimize cross-talk between sensors by a black 3d print or some goop. Or physical spacing too...they don't need to be co-located.
 
 Older notes:
 
