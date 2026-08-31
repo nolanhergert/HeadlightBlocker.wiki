@@ -10,7 +10,15 @@ While #1, #2, and #3 are fairly easily solvable with one light sensor and a pinh
 What I want is a tiny, cheap, noise-resistant, sensitive (1-10 lux), high dynamic range (up to 100000 lux), and very-low-power method of sensing when the scene has moved in various ways. No big deal :)
 
 The current method I'm looking into now:
-  * Try to use LEDs instead of photodiodes. They are much smaller, cheaper, double as visible light emitters, and hopefully will be sensitive enough.
+https://claude.ai/share/64cca334-c386-47ca-a16a-22b1cc851f55
+  * The problem is avoiding false negatives, where N objects move and you don't detect anything moving.
+  * Run the cheap moment/IPR check every cycle as a fast pre-filter (near-zero cost), and only run the full Gauss-Newton fit (more cycles) when either (a) the moment check flags an anomaly, or (b) it's time for your periodic tracking update anyway. Trigger the camera when the converged fit residual stays above threshold, or when J_T_J's conditioning goes bad (a near-singular Jacobian is itself informative — it's telling you "there might be two sources here I can't currently disambiguate," which is a legitimate, distinct reason to want a picture, separate from "something moved unexpectedly").
+  * At minimum 5 phototransistors. It was saying 2x2 wasn't enough to disambiguate two sources moving ... vertically? Not sure.
+  * Want independent sensors as much as possible. Not that it's necessary, but it gives you the most information density. So split the FOV into different non-overlapping sections and give them to each pixel. However, it won't be perfect..your aperture size won't be perfect, the smd parts will vary in final position slightly, there are internal reflections, etc.
+  * It will require a forward-pass gradient descent sort of solution. If only one sources moves or they all move together, it'll figure that out too. Recommends Gauss-Newton, Levenberg Marquardt, or CLEAN algorithm. Although wikipedia page for CLEAN says they've moved to maximum likelihood estimation too, interesting.
+
+
+  * Try to use LEDs instead of photodiodes. They are much smaller, cheaper, double as visible light emitters, and hopefully will be sensitive enough. <they aren't, see below. 200ms is too short to detect a dim light from far away>
     * Great article: https://learnmaketeachshare.org/sensors%20and%20circuits/2018/10/30/using-leds-to-measure-narrow-spectral-bands.html
     * Not sure if I want phototransistors though. Only $.02 and much more sensitive. But not sure I want that necessarily.
   * Reverse bias 
