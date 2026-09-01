@@ -11,9 +11,12 @@ What I want is a tiny, cheap, noise-resistant, sensitive (1-10 lux), high dynami
 
 The current method I'm looking into now:
 https://claude.ai/share/64cca334-c386-47ca-a16a-22b1cc851f55
-  * The problem is avoiding false negatives, where N objects move and you don't detect anything moving.
+  * While being able to detect and track without the camera is nice, the problem is needing to avoid false negatives, where N objects move and you don't detect anything moving!
+    * One option is to disambiguate different lights using flicker frequency
+    * Might be able to use brightness as well, not sure.
+    * At minimum 5 phototransistors. It was saying 2x2 wasn't enough to disambiguate two sources moving ... vertically? Not sure. More (>= 3x3?) is better in the sense that you don't have to trigger the camera as much, but practically it takes much more space if you are using 0603 phototransistors :smile: So, maybe 5?
   * Run the cheap moment/IPR check (simple hadamard matrix or better) every cycle as a fast pre-filter (near-zero cost), and only run the full Gauss-Newton fit (more cycles) when either (a) the moment check flags an anomaly, or (b) it's time for your periodic tracking update anyway. Trigger the camera when the converged fit residual stays above threshold, or when $J^TJ$'s conditioning goes bad (a near-singular Jacobian is itself informative — it's telling you "there might be two sources here I can't currently disambiguate," which is a legitimate, distinct reason to want a picture, separate from "something moved unexpectedly").
-  * At minimum 5 phototransistors. It was saying 2x2 wasn't enough to disambiguate two sources moving ... vertically? Not sure. More (>= 3x3?) is better in the sense that you don't have to trigger the camera as much, but practically it takes much more space if you are using 0603 phototransistors :smile: So, maybe 5?
+
   * Want independent sensors as much as possible. Not that it's necessary, but it gives you the most information density. So split the FOV into different non-overlapping sections and give them to each pixel. However, it won't be perfect..your aperture size won't be perfect, the smd parts will vary in final position slightly, there are internal reflections, etc.
   * It will require a forward-pass gradient descent sort of solution. If only one sources moves or they all move together, it'll figure that out too. Recommends Gauss-Newton, Levenberg Marquardt, or CLEAN algorithm. Although wikipedia page for CLEAN says they've moved to maximum likelihood estimation too, interesting.
   * Minimize cross-talk between sensors by a black 3d print or some goop. Or physical spacing too...they don't need to be co-located.
